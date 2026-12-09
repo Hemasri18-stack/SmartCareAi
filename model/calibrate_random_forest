@@ -1,0 +1,322 @@
+
+import pandas as pd
+import numpy as np
+import joblib
+import matplotlib.pyplot as plt
+
+from pathlib import Path
+
+from sklearn.calibration import CalibratedClassifierCV
+from sklearn.metrics import (
+    accuracy_score,
+    f1_score,
+    brier_score_loss,
+    cohen_kappa_score,
+    classification_report
+)
+from sklearn.preprocessing import label_binarize
+
+# --------------------------------------------------
+# 1. PATHS
+# --------------------------------------------------
+
+DATA_DIR = Path(r"E:\zenith\data\processed")
+MODEL_DIR = Path(r"E:\zenith\models")
+
+# --------------------------------------------------
+# 2. LOAD DATA
+# --------------------------------------------------
+
+train = pd.read_csv(DATA_DIR / "model_train.csv")
+validation = pd.read_csv(DATA_DIR / "model_validation.csv")
+
+for dataset in [train, validation]:
+    dataset["pain_score"] = dataset["pain_score"].replace(
+        -1, np.nan
+    )
+
+target = "triage_acuity"
+
+y_train = train[target]
+y_validation = validation[target].to_numpy()
+
+# --------------------------------------------------
+# 3. LOAD ORIGINAL RANDOM FOREST
+# --------------------------------------------------
+
+original_model = joblib.load(
+    MODEL_DIR / "random_forest_baseline.joblib"
+)
+
+features = list(original_model.feature_names_in_)
+
+X_train = train[features]
+X_validation = validation[features]
+
+classes = np.array([1, 2, 3, 4, 5])
+
+# --------------------------------------------------
+# 4. ORIGINAL PROBABILITIES
+# --------------------------------------------------
+
+original_probabilities = original_model.predict_proba(
+    X_validation
+)
+
+# --------------------------------------------------
+# 5. SIGMOID CALIBRATION
+# --------------------------------------------------
+
+print("\nTraining calibrated Random Forest...")
+
+calibrated_model = CalibratedClassifierCV(
+    estimator=original_model,
+    method="sigmoid",
+    cv=3,
+    ensemble=False
+)
+
+calibrated_model.fit(X_train, y_train)
+
+calibrated_probabilities = calibrated_model.predict_proba(
+    X_validation
+)
+
+# --------------------------------------------------
+# 6. BRIER SCORE AND ECE
+# --------------------------------------------------
+
+y_binary = label_binarize(
+    y_validation,
+    classes=classes
+)
+
+def multiclass_brier(y_binary, probabilities):
+
+    return np.mean(
+        np.sum(
+            (probabilities - y_binary) ** 2,
+            axis=1
+        )
+    )
+
+
+def calculate_ece(y_true, probabilities, class_index, bins=10):
+
+    actual_binary = (
+        y_true == classes[class_index]
+    ).astype(int)
+
+    predicted_probability = probabilities[:, class_index]
+
+    edges = np.linspace(0, 1, bins + 1)
+
+    ece = 0.0
+
+    for i in range(bins):
+
+        if i == bins - 1:
+            mask = (
+                (predicted_probability >= edges[i])
+                & (predicted_probability <= edges[i + 1])
+            )
+        else:
+            mask = (
+                (predicted_probability >= edges[i])
+                & (predicted_probability < edges[i + 1])
+            )
+
+        if mask.sum() == 0:
+            continue
+
+        confidence = predicted_probability[mask].mean()
+
+        observed = actual_binary[mask].mean()
+
+        ece += (
+            mask.sum() / len(y_true)
+        ) * abs(confidence - observed)
+
+    return ece
+
+
+# --------------------------------------------------
+# 7. EVALUATE BOTH MODELS
+# --------------------------------------------------
+
+probability_results = []
+
+for name, probabilities in [
+    ("Original RF", original_probabilities),
+    ("Calibrated RF", calibrated_probabilities)
+]:
+
+    print(f"\n===== {name} =====")
+
+    brier = multiclass_brier(
+        y_binary,
+        probabilities
+    )
+
+    print("Multiclass Brier Score:", round(brier, 5))
+
+    for index, class_label in enumerate(classes):
+
+        ece = calculate_ece(
+            y_validation,
+            probabilities,
+            index
+        )
+
+        print(
+            f"Class {class_label} ECE:",
+            round(ece, 5)
+        )
+
+        probability_results.append({
+            "Model": name,
+            "Class": class_label,
+            "ECE": ece
+        })
+
+# --------------------------------------------------
+# 8. CLASSIFICATION PERFORMANCE
+# --------------------------------------------------
+
+predictions = calibrated_model.predict(X_validation)
+
+print("\n===== CALIBRATED MODEL CLASSIFICATION =====")
+
+print(
+    "Accuracy:",
+    round(accuracy_score(y_validation, predictions), 4)
+)
+
+print(
+    "Macro F1:",
+    round(f1_score(
+        y_validation,
+        predictions,
+        average="macro"
+    ), 4)
+)
+
+print(
+    "Quadratic Weighted Kappa:",
+    round(cohen_kappa_score(
+        y_validation,
+        predictions,
+        weights="quadratic"
+    ), 4)
+)
+
+print(
+    classification_report(
+        y_validation,
+        predictions,
+        labels=classes,
+        zero_division=0
+    )
+)
+
+# --------------------------------------------------
+# 9. RELIABILITY DIAGRAM COMPARISON
+# --------------------------------------------------
+
+fig, axes = plt.subplots(1, 5, figsize=(19, 4))
+
+for index, class_label in enumerate(classes):
+
+    actual_binary = (
+        y_validation == class_label
+    ).astype(int)
+
+    axes[index].plot(
+        [0, 1], [0, 1],
+        linestyle="--",
+        label="Perfect calibration"
+    )
+
+    for name, probabilities in [
+        ("Original RF", original_probabilities),
+        ("Calibrated RF", calibrated_probabilities)
+    ]:
+
+        predicted = probabilities[:, index]
+
+        mean_predicted = []
+        observed_frequency = []
+
+        edges = np.linspace(0, 1, 11)
+
+        for i in range(10):
+
+            if i == 9:
+                mask = (
+                    (predicted >= edges[i])
+                    & (predicted <= edges[i + 1])
+                )
+            else:
+                mask = (
+                    (predicted >= edges[i])
+                    & (predicted < edges[i + 1])
+                )
+
+            if mask.sum() > 0:
+
+                mean_predicted.append(
+                    predicted[mask].mean()
+                )
+
+                observed_frequency.append(
+                    actual_binary[mask].mean()
+                )
+
+        axes[index].plot(
+            mean_predicted,
+            observed_frequency,
+            marker="o",
+            label=name
+        )
+
+    axes[index].set_title(f"Class {class_label}")
+    axes[index].set_xlabel("Predicted probability")
+    axes[index].set_ylabel("Observed frequency")
+    axes[index].set_xlim(0, 1)
+    axes[index].set_ylim(0, 1)
+    axes[index].legend(fontsize=7)
+
+plt.suptitle("Original vs Calibrated Random Forest")
+plt.tight_layout()
+
+plt.savefig(
+    MODEL_DIR / "calibrated_rf_comparison.png",
+    dpi=300
+)
+
+plt.close()
+
+# --------------------------------------------------
+# 10. SAVE CALIBRATED MODEL
+# --------------------------------------------------
+
+joblib.dump(
+    calibrated_model,
+    MODEL_DIR / "random_forest_calibrated.joblib"
+)
+
+print("\nCalibrated model saved successfully.")
+
+print("\n===== ECE COMPARISON =====")
+
+comparison = pd.DataFrame(probability_results)
+
+print(
+    comparison.pivot(
+        index="Class",
+        columns="Model",
+        values="ECE"
+    ).round(5)
+)
+
+print("\nCALIBRATION EXPERIMENT COMPLETED")

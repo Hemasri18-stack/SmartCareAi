@@ -1,0 +1,4 @@
+Split,Total_Patients,Incomplete_Patients,Incomplete_Percentage
+Train,48000,4347,9.05625
+Policy_Development,16000,1519,9.493749999999999
+Final_Test,16000,1465,9.15625

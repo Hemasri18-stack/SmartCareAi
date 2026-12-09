@@ -1,0 +1,16 @@
+Split,ESI,Complete_Count,Incomplete_Count,Incomplete_Percentage
+Train,1,1933,0,0.0
+Train,2,8063,0,0.0
+Train,3,17353,0,0.0
+Train,4,11077,2735,19.801621778163916
+Train,5,5227,1612,23.57069747039041
+Policy_Development,1,644,0,0.0
+Policy_Development,2,2688,0,0.0
+Policy_Development,3,5784,0,0.0
+Policy_Development,4,3637,967,21.003475238922675
+Policy_Development,5,1728,552,24.210526315789473
+Final_Test,1,645,0,0.0
+Final_Test,2,2688,0,0.0
+Final_Test,3,5784,0,0.0
+Final_Test,4,3699,905,19.656820156385752
+Final_Test,5,1719,560,24.572180781044317
