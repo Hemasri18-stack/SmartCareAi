@@ -1,0 +1,735 @@
+visit_id,missed_red_flag,true_triage_level,predicted_triage_level,chief_complaint,age_years,age_months,bp_systolic,bp_diastolic,pulse_bpm,temp_c,spo2_pct,known_conditions,current_medications
+OPD-BV9AEXQW,RF_SEPSIS_SIGNS,2,3,"mummy kooo 2 din se bukhar hai aur body meinnn jaan nahi, peshab bahut kam aa raha hai. bas dawai de do",80,,120.0,70.0,116.0,39.4,100.0,k/c/o DM; k/c/o HTN,"glimepiride 1mg, losartan 50, homeopathy goli"
+OPD-N74OZIOT,RF_CHILD_DANGER_SIGNS,2,2,my girl is having watery stools since 1 day eyes sunken vomiting,4,,,,146.0,38.2,98.0,,nil
+OPD-N74OZIOT,RF_SEVERE_DEHYDRATION,2,2,my girl is having watery stools since 1 day eyes sunken vomiting,4,,,,146.0,38.2,98.0,,nil
+OPD-0ND4P00B,RF_CHILD_DANGER_SIGNS,2,2,mere bete ko jhatke aaye the aur tab se neend mein hai,0,7.0,,,159.0,39.3,100.0,,
+OPD-0ND4P00B,RF_ALTERED_SENSORIUM,2,2,mere bete ko jhatke aaye the aur tab se neend mein hai,0,7.0,,,159.0,39.3,100.0,,
+OPD-XG2J8TNA,RF_SEVERE_BLEEDING,1,1,"ye ek ghanta pehle motorcycle se gir gaye aur khoon ruk nahi raha, chakkar aakar gir gaye",41,,70.0,48.0,100.0,36.6,99.0,0,
+OPD-XG2J8TNA,RF_TRAUMA_MAJOR,1,1,"ye ek ghanta pehle motorcycle se gir gaye aur khoon ruk nahi raha, chakkar aakar gir gaye",41,,70.0,48.0,100.0,36.6,99.0,0,
+OPD-IC4ENOC8,RF_CHILD_DANGER_SIGNS,2,4,"mere bete ko loose motion ho rahe hain, paani bhi nahi pee raha, doodh nahi pee raha",2,,,,156.0,38.3,99.0,,none
+OPD-IC4ENOC8,RF_SEVERE_DEHYDRATION,2,4,"mere bete ko loose motion ho rahe hain, paani bhi nahi pee raha, doodh nahi pee raha",2,,,,156.0,38.3,99.0,,none
+OPD-0TF6LUH5,RF_HYPOGLYCAEMIA,2,4,"didi 3 ghante se insulin ke baad kaanp rahi hai, pasina",81,,150.0,90.0,92.0,37.1,,k/c/o DM; BP,Glucochand-G1;amlodipine 5mg OD;insulin pen
+OPD-AIHWL551,RF_TRAUMA_MAJOR,2,4,"1 din pehle sar mein chot, ab kuch yaad nahi",19,,122.0,74.0,78.0,,100.0,,paracetamol
+OPD-AIHWL551,RF_ALTERED_SENSORIUM,2,4,"1 din pehle sar mein chot, ab kuch yaad nahi",19,,122.0,74.0,78.0,,100.0,,paracetamol
+OPD-QONATU5O,RF_RESP_DISTRESS,2,4,"aamr bhai-er shash nite khub koshto hochhe, buke shnai shnai shobdo aar kashi hochhe. khub koshto, taratari dekhun",42,,110.0,64.0,92.0,98.6,,nothing,budesonide inhaler
+OPD-Z38BAHGM,RF_ACUTE_PSYCHOSIS_AGITATION,2,4,"Sir hearing voices, aggressive, threatening family x 3 days",30,,,,91.0,,100.0,,
+OPD-5O4ZD9V4,RF_ACUTE_PSYCHOSIS_AGITATION,2,4,"shouting, breaking things, not slept for days for 6 days + no sleep at night",31,,110.0,70.0,,36.6,100.0,koi nahi,
+OPD-BQLXF1AL,RF_SUICIDAL,2,2,"after a fight at home, my son drank pesticide 1 hour ago + nausea and vomiting",44,,130.0,86.0,68.0,37.2,96.0,,white tablet morning
+OPD-U4B2GYSW,RF_CHILD_DANGER_SIGNS,2,2,c/o baby has temperaturee x 1d + not taking feeds,0,0.0,,,179.0,38.3,100.0,,
+OPD-80JL7OM1,RF_HYPOGLYCAEMIA,2,4,"subah se sugar low ho gayi lagti hai, haath kaanp rahe",80,,160.0,96.0,94.0,37.0,100.0,DM2;high BP,metformin 500 BD + losartan 50 + insulin injection
+OPD-E3AJNZ1X,RF_DENGUE_WARNING,2,4,Madam my son has body hot fever since 4 days bleeding from gums,8,,110.0,70.0,112.0,37.4,99.0,,cough syrup
+OPD-02TYVKAX,RF_SEPSIS_SIGNS,2,2,"inko bukhar aa raha hai aur ajeeb baatein kar rahi hai aur jee machal raha hai, ulti",80,,90.0,50.0,114.0,38.6,98.0,none,ayurvedic churan
+OPD-02TYVKAX,RF_ALTERED_SENSORIUM,2,2,"inko bukhar aa raha hai aur ajeeb baatein kar rahi hai aur jee machal raha hai, ulti",80,,90.0,50.0,114.0,38.6,98.0,none,ayurvedic churan
+OPD-NQZ6G5N3,RF_ANAPHYLAXIS,1,1,"madam madhumakkhi ke kaatne ke baad, isko aadha ghanta pshle laal chakatte aur khujli, achanak gir gayi, ankhon ke aage andhera aur breathing problem hai",19,,66.0,40.0,132.0,36.8,87.0,,
+OPD-0ZM46UKJ,RF_RESP_DISTRESS,2,2,amar kal raat theke shash nite khub koshto hochhe aar buke shn shnai shobdo,55,,130.0,80.0,100.0,,90.0,,"Respichand rotacap, pain killer from medical store"
+OPD-AIELOYPP,RF_CHEST_PAIN_CARDIAC,2,4,"podduna nunchi kangaru ga undi, kadupulo manta inka vaanthulu, neerasam ga undi",70,,176.0,116.0,80.0,37.1,100.0,BP patient;T2DM,Glucochand 500 + telmisartan 40
+OPD-V4M3WLU9,RF_SEVERE_DEHYDRATION,2,2,"sir humko chawal ke paani jaise dast baar baar aur peshab bahut kam aa raha hai, weakness hai ar vomiting ho rahi hai",20,,90.0,50.0,114.0,36.9,100.0,,don't know name
+OPD-NG9RU2B0,RF_RESP_DISTRESS,2,2,"2 naala moochu vegamaa vaangudhu appuram moochu vidumbodhu nenju ulla poguudhu, paal kudikkala, irumal irukku, kaaichal irukku",1,22.0,100.0,70.0,142.0,39.2,90.0,,
+OPD-NG9RU2B0,RF_CHILD_DANGER_SIGNS,2,2,"2 naala moochu vegamaa vaangudhu appuram moochu vidumbodhu nenju ulla poguudhu, paal kudikkala, irumal irukku, kaaichal irukku",1,22.0,100.0,70.0,142.0,39.2,90.0,,
+OPD-DWGOUQDP,RF_CHEST_PAIN_CARDIAC,1,1,"bhaiya mummy ko chaar ghante se seene mein jakdan hai aur saans phool rahi hai, haath pair thande pad gaye hain",57,,70.0,40.0,128.0,37.0,93.0,,metformin+glimepiride
+OPD-NV8BBIKQ,RF_ACUTE_ABDOMEN,2,4,"period miss ho gaya hai, neeche pet mein ek taraf bahut tez dard aur chakkar aa rahe hain",23,,96.0,60.0,108.0,36.8,100.0,,IFA tablets
+OPD-Q57E8MP8,RF_DENGUE_WARNING,2,4,"3 din se fever hai, gums se bleeding, kamzori lag rahi hai",43,,130.0,80.0,106.0,38.1,99.0,,
+OPD-2VMXIM6F,RF_PREGNANCY_BLEEDING,2,4,प्रसव के बाद बहुत खून जा रहा है दवाई ली पर आराम नहीं मिला,26,,104.0,70.0,103.0,36.8,98.0,,
+OPD-HYH43MYK,RF_REDUCED_FETAL_MOVEMENT,2,4,baby movements less than b4 7 months pregnant,25,,116.0,76.0,89.0,36.8,100.0,,iron + calcium
+OPD-83IF8A7S,RF_CHEST_PAIN_CARDIAC,2,4,"I am having pain in chest x 1 hour and sweating a lot, left hand also heavy",37,,118.0,76.0,92.0,36.7,99.0,smoker,
+OPD-ME6BSZAT,RF_PREGNANCY_BLEEDING,2,4,"pet se hoon, khoon aa raha hai",18,,116.0,76.0,,37.2,100.0,nothing,IFA tablets
+OPD-G6DDOWAZ,RF_DENGUE_WARNING,2,4,"HUMKO TEN DIN SE BADAN GRAAM HAI, BUKHAR HAI, JO BHI KHAYE ULTI HO JAATI HAI, BADAN DARD HAI AUR KAMZORI HAIN AUR SAR GHOOM RAHA H",45,,104.0,60.0,101.0,37.7,100.0,,white tablet morning
+OPD-AMUWSBS9,RF_CHEST_PAIN_CARDIAC,2,4,"en ammavukku 7 mani neramaa sorvaa irkku, romba viyarvi appuram vaandhi",74,,180.0,112.0,87.0,36.7,97.0,k/c/o HTN; DM2,sugar ki goli + amlodipine 5mg OD
+OPD-2JKTX6DS,RF_HYPOGLYCAEMIA,2,4,"DO GHANTE SE SUGAR KAM HO GAYI LAGTI HAI, KAANP RAHI HAI. BAHUT TAKLEEF HAI, JALDI DEKHIYE",54,,134.0,78.0,89.0,36.8,99.0,diabetes;high BP;epilepsy,Glucochand 500 + mirgi ki dawai + losartan 50
+OPD-KOCP8A3G,RF_RESP_DISTRESS,2,2,breathing fast since 3 days chest going in with every breath not taking feeds and coughing and high temperature,0,4.0,,,144.0,,90.0,no,ORS
+OPD-KOCP8A3G,RF_CHILD_DANGER_SIGNS,2,2,breathing fast since 3 days chest going in with every breath not taking feeds and coughing and high temperature,0,4.0,,,144.0,,90.0,no,ORS
+OPD-J0QF6C8K,RF_SEVERE_BLEEDING,1,1,"ye ek ghanta pehle motorcycle se gir gaya, khoon ruk nahi raha",16,,78.0,48.0,104.0,,,,
+OPD-J0QF6C8K,RF_TRAUMA_MAJOR,1,1,"ye ek ghanta pehle motorcycle se gir gaya, khoon ruk nahi raha",16,,78.0,48.0,104.0,,,,
+OPD-T1KUIHBD,RF_CHEST_PAIN_CARDIAC,2,4,"humko chhe ghante se khatti dakaarein aa rahi hain aur bohot pasina aa raha hai, sar ghoom raha hai",78,,150.0,100.0,82.0,36.9,96.0,madhumeh,Glucochand-G1
+OPD-VK0H36MS,RF_ECLAMPSIA_SIGNS,1,2,"meri patni ko abhi bhi jhatke aa rahe hain, 7 mahine ki pregnancy",24,,174.0,120.0,92.0,,100.0,,iron goli; homeopathy goli
+OPD-V8J0EPC7,RF_CHILD_DANGER_SIGNS,2,2,"baby ko kal se bukhar chadh raha hai, kuch bhi nahi pee raha",0,2.0,,,181.0,,100.0,koi nahi,white tablet morning
+OPD-V8J0EPC7,RF_HIGH_FEVER_INFANT,2,2,"baby ko kal se bukhar chadh raha hai, kuch bhi nahi pee raha",0,2.0,,,181.0,,100.0,koi nahi,white tablet morning
+OPD-Z01G4B01,RF_RESP_DISTRESS,1,1,"saans bahut phool rahi hai, bol nahi pa rahe, hont aur ungliyan neeli",65,,140.0,90.0,105.0,,82.0,,
+OPD-1XJ7PJSX,RF_STROKE_SIGNS,1,4,पापा 3 घंटे से होश नहीं है और हाथ में जान नहीं है उल्टी हो रही है,70,,200.0,100.0,69.0,36.8,98.0,no,Tab Amlochand 5
+OPD-1XJ7PJSX,RF_ALTERED_SENSORIUM,1,4,पापा 3 घंटे से होश नहीं है और हाथ में जान नहीं है उल्टी हो रही है,70,,200.0,100.0,69.0,36.8,98.0,no,Tab Amlochand 5
+OPD-CMJB4CIX,RF_STROKE_SIGNS,2,4,behen ko 4 ghante se right haath mein jaan nahi hai,45,,190.0,110.0,77.0,36.9,99.0,BP patient;T2DM,"sugar ki goli, telmisartan 40"
+OPD-5YOZWO83,RF_CHEST_PAIN_CARDIAC,2,4,doctor i have sour belching from 6 hours. sweating a lot and breathlessness. feeling giddy,79,,124.0,80.0,73.0,3.7,95.0,sugar ki bimari + hypothyroid,
+OPD-DJE5GLB9,RF_RESP_DISTRESS,1,1,"2 ghonta aage mathe shaape kamerchhe aar chokher pata pore jachhe, shash nite khub koshto hcohhe",53,,130.0,80.0,108.0,37.4,84.0,nothing,-
+OPD-0F9EK84L,RF_SEIZURE,1,4,na,17,,110.0,70.0,104.0,36.5,,,
+OPD-L44UHM9I,RF_RESP_DISTRESS,2,3,"doctor sahab 4 din se saans jaldi jaldi chal rahi hai, saans lete waqt paskiyan andar ja rahi hain, kuch bhi nahi pee rahi, khansi hai aur fever h",1,21.0,,,140.0,39.3,,,
+OPD-L44UHM9I,RF_CHILD_DANGER_SIGNS,2,3,"doctor sahab 4 din se saans jaldi jaldi chal rahi hai, saans lete waqt paskiyan andar ja rahi hain, kuch bhi nahi pee rahi, khansi hai aur fever h",1,21.0,,,140.0,39.3,,,
+OPD-RQDZX3G1,RF_TRAUMA_MAJOR,2,4,didi 2 ghante pehle hihgway pe bike se uchhal ke gir gayeee uth nahi pa rahe aur sar pe ghaav dabane se khoon kam hua,26,,130.0,80.0,78.0,37.2,,T2DM,metformin+glimepiride
+OPD-N3E74JAW,RF_TRAUMA_MAJOR,2,2,"1 din pehle sar pe chot lagi, behosh ho gaya tha",10,,,,,36.8,,,
+OPD-0WN4HNOB,RF_THUNDERCLAP_HEADACHE,2,4,dikhana hai,36,,140.0,90.0,,,,,
+OPD-O320YPHN,RF_DKA_SIGNS,2,4,"1 din se sugar bhot badhi hai, ulti aur tez saans, thakan rehti hain",40,,120.0,80.0,98.0,,99.0,HTN,Glucochand-G1
+OPD-D60KIZOM,RF_PREGNANCY_BLEEDING,2,ABSTAIN,check,21,,,,92.0,,,0,nil
+OPD-422TVQX6,RF_TRAUMA_MAJOR,2,4,"do ghante pehle tez raftaar gaadi ne takkar maari, kai jagah chot lagi",50,,122.0,78.0,102.0,,99.0,,none
+OPD-5HBXTX7P,RF_SEVERE_BLEEDING,2,4,enakku 4 mani neramaa konjam irumalla nraya ratham,35,,114.0,72.0,99.0,37.3,96.0,TB,ATT
+OPD-B3ELSOT0,RF_RESP_DISTRESS,2,2,"saans lete waqt pasliyan andar ja rahi hain, feed nahi le rahi, sukhi khansi hai, bukhar chadh raha hai",0,8.0,,,160.0,38.7,90.0,,
+OPD-B3ELSOT0,RF_CHILD_DANGER_SIGNS,2,2,"saans lete waqt pasliyan andar ja rahi hain, feed nahi le rahi, sukhi khansi hai, bukhar chadh raha hai",0,8.0,,,160.0,38.7,90.0,,
+OPD-5GHREUKW,RF_CHILD_DANGER_SIGNS,2,2,"c/o jerking of hadns and legs 2hrs back. nt fully awwake after fits, high temperature",0,8.0,,,,38.3,99.0,,vitamin tablet
+OPD-5GHREUKW,RF_ALTERED_SENSORIUM,2,2,"c/o jerking of hadns and legs 2hrs back. nt fully awwake after fits, high temperature",0,8.0,,,,38.3,99.0,,vitamin tablet
+OPD-8RYD4TGV,RF_SEVERE_BLEEDING,2,4,humko subah se khaansi ke saath bohot khoon aaya aur vajan ghat gaya h,39,,130.0,80.0,86.0,,95.0,koch's,koi dawai nahi
+OPD-O7HZKWEH,RF_RESP_DISTRESS,2,2,"saans jaldi jaldi chal rahi hain, saans lete waqt pasliyan andar ja rahi hain, kuch bhi nahi pee rahi aur cough hai",1,19.0,,,152.0,38.6,91.0,nothing,
+OPD-O7HZKWEH,RF_CHILD_DANGER_SIGNS,2,2,"saans jaldi jaldi chal rahi hain, saans lete waqt pasliyan andar ja rahi hain, kuch bhi nahi pee rahi aur cough hai",1,19.0,,,152.0,38.6,91.0,nothing,
+OPD-FHDYN9MD,RF_RESP_DISTRESS,2,2,"saans trz chal rahi hai aur saans lete samay pasliyan andar dhans rahi hain, maa ka doodh nahi pee rahi aur bukhar aa raha hai",2,,,,159.0,38.1,90.0,,no medicine
+OPD-FHDYN9MD,RF_CHILD_DANGER_SIGNS,2,2,"saans trz chal rahi hai aur saans lete samay pasliyan andar dhans rahi hain, maa ka doodh nahi pee rahi aur bukhar aa raha hai",2,,,,159.0,38.1,90.0,,no medicine
+OPD-G7E9WTHH,RF_SEVERE_BLEEDING,2,2,"fresh blood coming with cough again and again, came for TB medicine",51,,134.0,80.0,,,91.0,koch's,4FDC
+OPD-0J12V9TY,RF_RESP_DISTRESS,2,3,"breathing fast and lower chest sucking in while breathing + not able to drink or breastfeed, high temperature annd coughing",4,,,,,39.2,92.0,,-
+OPD-0J12V9TY,RF_CHILD_DANGER_SIGNS,2,3,"breathing fast and lower chest sucking in while breathing + not able to drink or breastfeed, high temperature annd coughing",4,,,,,39.2,92.0,,-
+OPD-AETMG5DO,RF_DENGUE_WARNING,2,3,"doctor sahab humko chaar dni se bukhar aa raha hain, mawoodon se khoon aata hai, ghareloo upay kiye, fark nahi pada",57,,140.0,86.0,118.0,38.1,100.0,BP,"Telmichand-40, pain killer from medical store"
+OPD-EMPNQ1EM,RF_REDUCED_FETAL_MOVEMENT,2,4,POTATLA BAAL HALAT NAHI AANI 7 MAHINYANCHI GARBHAR,29,,136.0,80.0,,,97.0,bp high,Tab Amlochand 5; iron + calcium
+OPD-USP51IBA,RF_SUICIDAL,1,1,"ghar mein jhagda hua tha uske baad, 4 ghante pehle inhone zeher kha liya, munh se jhaag aur laar, bol bhi nahi pa rahe, saans phool rahi hai",29,,110.0,70.0,54.0,36.7,84.0,,PCM 650
+OPD-USP51IBA,RF_RESP_DISTRESS,1,1,"ghar mein jhagda hua tha uske baad, 4 ghante pehle inhone zeher kha liya, munh se jhaag aur laar, bol bhi nahi pa rahe, saans phool rahi hai",29,,110.0,70.0,54.0,36.7,84.0,,PCM 650
+OPD-QJCH8RHP,RF_SEPSIS_SIGNS,2,4,"pt fever 4d, feeling weak and no urine since morning. breathlessness",73,,140.0,86.0,,38.5,100.0,"DM2, BP patient",metformin+glimepiride
+OPD-83TYU0FV,RF_DENGUE_WARNING,2,4,"naaku 6 roojula nunchi jvaram ga undi, chigulla nunchi raktam inka mukku nunchi raktam vastundi??",69,,140.0,80.0,101.0,38.1,100.0,sugar ki bimari,
+OPD-BIYZOJYE,RF_REDUCED_FETAL_MOVEMENT,2,4,"vayitrula kuzhandhai asaiyala, 9 maasam karpam. marundhu eduthom, sari aagala",21,,110.0,70.0,92.0,,100.0,,iron goli
+OPD-STGBS7K5,RF_STROKE_SIGNS,2,ABSTAIN,na,83,,,,,,99.0,,vitamin tablet
+OPD-QETDK3G7,RF_CHEST_PAIN_CARDIAC,2,4,dadaji ko 2 ghante se chhati mein bhaaripan hai aur vomiting ho rahi hai aur left haath bhi bhhaari hai,77,,158.0,90.0,9.0,36.9,98.0,k/c/o HTN,telmisartan 40
+OPD-0M8744GF,RF_CHILD_DANGER_SIGNS,2,2,my girl had seizure attack just now high temperature + not fully awake after fits,3,,,,132.0,39.3,99.0,,nil
+OPD-0M8744GF,RF_ALTERED_SENSORIUM,2,2,my girl had seizure attack just now high temperature + not fully awake after fits,3,,,,132.0,39.3,99.0,,nil
+OPD-5MDPSEQ0,RF_ANAPHYLAXIS,2,4,"amar ekhuni ektu gaye chk chaka dag, chulkani aar shash kshto hochhe",22,,114.0,66.0,104.0,37.3,99.0,nil,
+OPD-O8V8RYCZ,RF_SUICIDAL,1,1,"jhagde ke baad gusse mein, kehte the jeena nahi, 3 ghante pehle mere pati ne zeher kha liya, behosh hai, jawab nahi de rahe",27,,120.0,70.0,40.0,36.8,80.0,,desi dawai
+OPD-SSFMO4RP,RF_RESP_DISTRESS,1,1,"bahu ko saanp ne pair pe kaata aur do do dikh raha hai aur bol bhi nahi pa rahi, saans phool rahi hai",24,,118.0,80.0,88.0,37.0,81.0,0,
+OPD-V2UIANDL,RF_ANAPHYLAXIS,2,4,"ABHI ABHI MERI JEEBHH AUR HONT SOOJ GAYE HAIN, CHAKKAR AA RAHHA HAIN",81,,142.0,90.0,88.0,37.0,99.0,,none
+OPD-H594FTSZ,RF_RESP_DISTRESS,2,2,"asalu shwasa aadatledu inka daggu undi, wheezing !!",30,,108.0,70.0,93.0,,90.0,dama,Respichand rotacap + cough syrup
+OPD-2YHQQ3HD,RF_ECLAMPSIA_SIGNS,2,2,"c/o head ache + blurring of vision. swelling of face and feet, pregnancy 8mo",22,,174.0,110.0,99.0,37.1,100.0,fits ki bimari;hypothyroid,"levetiracetam 500, thyroid ki goli"
+OPD-0D8YHEJS,RF_PREGNANCY_BLEEDING,2,4,neeche se khoon jaa raha hain aur pedu mein dard hai aur 3 mahine ki pregnancy,20,,100.0,70.0,88.0,36.7,97.0,,
+OPD-JSO17G4I,RF_CHILD_DANGER_SIGNS,2,4,"ISKO KAL SE DAST HO RAHE HAIN, AANKHEN DHANS GWYI HAIN, JEE MACHAL RAHA HAI, ULTI",4,,,,129.0,,,,
+OPD-JSO17G4I,RF_SEVERE_DEHYDRATION,2,4,"ISKO KAL SE DAST HO RAHE HAIN, AANKHEN DHANS GWYI HAIN, JEE MACHAL RAHA HAI, ULTI",4,,,,129.0,,,,
+OPD-RLMICJHL,RF_CHEST_PAIN_CARDIAC,2,4,"mujhe 2 ghante se chati par bojh sa lagta hai, saans phool rahi hai, dard jabde tak jaata hai",55,,160.0,100.0,91.0,37.1,,hypertension,Tab Amlochand 5
+OPD-ROFV9JA8,RF_CHEST_PAIN_CARDIAC,2,4,2 ghoonta dhore buk bhaari lagchhe aar byatha bam haate jachhe,35,,140.0,88.0,92.0,37.0,99.0,k/c/o HTN,Tab Amlochand 5 + pain killer from medical store
+OPD-8ZS3CPPP,RF_CHEST_PAIN_CARDIAC,2,4,my father has pain in chest 5 hours. vomitings,73,,162.0,110.0,81.0,37.0,100.0,BP ki bimari,Tab Amlochand 5
+OPD-65YLH1DD,RF_CHEST_PAIN_CARDIAC,2,4,"doctor sahab inko thakan hai, pasina pasina ho rahi hain, chakkar aa raha hai, bhot serious hai sir",81,,144.0,90.0,96.0,37.0,,HTN;diabetic;hypothyroidism,"Glucochand-G1, thyroid ki goli"
+OPD-2QNDI2GR,RF_SEPSIS_SIGNS,2,3,dikhana hai,85,,114.0,76.0,116.0,38.6,96.0,,none
+OPD-OPNTAFCV,RF_ACUTE_ABDOMEN,2,2,"NO PERIODS SINCE 2 MONTHS, SEVERE PAIN ONE SIDE OF LOWER TUMMY + HEAD SPINNING",25,,118.0,74.0,104.0,,99.0,no known illness,
+OPD-S5OQAE8P,RF_ANAPHYLAXIS,2,5,"1 ghante se meri jeebh aur hont sooj gaye hain, laal chakatte aur khujli!!",33,,128.0,80.0,,36.7,99.0,,
+OPD-PARXQCNP,RF_SEVERE_BLEEDING,2,4,मुझे सुबह से खाँसी के साथ बहुत खून आया,55,,130.0,84.0,92.0,36.6,94.0,,
+OPD-I3PMCCWF,RF_CHEST_PAIN_CARDIAC,2,4,"amar bou-er 4 ghonta dhore buk bhaari lagchhe, byatha bam haate jachhe",51,,,,102.0,37.1,98.0,smoking 20/day,PCM 650
+OPD-ZYPH6Z50,RF_CHEST_PAIN_CARDIAC,2,4,इनको 6 घंटे से थकान रहती है और बहुत पसीना आ रहा है और चक्कर आ रहे हैं और उल्टी हो रही है,63,,136.0,84.0,96.0,36.8,100.0,sugar,sugar ki goli; insulin pen
+OPD-V9GAFPZJ,RF_TESTICULAR_TORSION,2,4,"inko chhe ghante se andkosh mein achanak tez dard air pet dukh raha hai, gaon se aaye hain",21,,130.0,86.0,81.0,,100.0,,cough syrup
+OPD-1JUA4ZMV,RF_ECLAMPSIA_SIGNS,2,2,"having headache since morning, blurring of vision and swelling of face and feet",18,,170.0,120.0,88.0,36.4,100.0,,iron goli; cough syrup
+OPD-L1J686R4,RF_REDUCED_FETAL_MOVEMENT,2,4,pet mein bachcha hil nai raha kal se aur 8 month pregnancy hai,21,,110.0,68.0,80.0,,,,koi dawai nahi
+OPD-MJH91YRH,RF_CHILD_DANGER_SIGNS,2,4,baby ko dast lag gaye hain aur paani bhi nahi pee raha,0,5.0,80.0,50.0,140.0,37.7,99.0,,
+OPD-MJH91YRH,RF_SEVERE_DEHYDRATION,2,4,baby ko dast lag gaye hain aur paani bhi nahi pee raha,0,5.0,80.0,50.0,140.0,37.7,99.0,,
+OPD-RTRGOZTR,RF_ECLAMPSIA_SIGNS,2,2,"sar bhaari hai, aankhon se saaf nahi dikh raha aru ultiyan ho rahi hain",39,,170.0,110.0,81.0,36.5,100.0,nil,ayurvedic churan
+OPD-LLDS0Q9Y,RF_TRAUMA_MAJOR,2,3,"tez raftaar gaadi ne takkar maari, kai jagah chot lagi aur haddi toot gayi lagti hai",13,,100.0,60.0,96.0,37.1,99.0,0,
+OPD-5NRD2P1I,RF_SEVERE_BLEEDING,2,3,having fresh blood coming with cough again and again since 6 hours,58,,118.0,70.0,92.0,37.0,92.0,TB treatment chal raha,ATT
+OPD-V9LW0R31,RF_SEPSIS_SIGNS,2,3,"complains of child high temperature, no energy, passing very little urine 🙏😢",47,,108.0,70.0,121.0,38.8,97.0,diabetic,metformin 500 BD
+OPD-67L3ICRT,RF_CHEST_PAIN_CARDIAC,2,4,"en appavukku sorvaa irukku appuram romba viyarvai, vndhi",70,,180.0,120.0,94.0,36.9,99.0,smoker; k/c/o HTN; diabetes,Glucochand-G1
+OPD-YF1XQUXU,RF_THUNDERCLAP_HEADACHE,2,4,amar 3 ghonta dhore hothat matha bhishon byatha,40,,150.0,104.0,88.0,37.1,99.0,k/c/o DM,insulin injection
+OPD-7Z923XDM,RF_CHILD_DANGER_SIGNS,2,4,"मेरे बेटे को 2 दिन से दस्त हो रहे हैं और आँखें धँस गई हैं, उल्टी हो रही है, दूध नहीं पी रहा",3,,100.0,60.0,128.0,37.2,,,
+OPD-7Z923XDM,RF_SEVERE_DEHYDRATION,2,4,"मेरे बेटे को 2 दिन से दस्त हो रहे हैं और आँखें धँस गई हैं, उल्टी हो रही है, दूध नहीं पी रहा",3,,100.0,60.0,128.0,37.2,,,
+OPD-JTACXL1H,RF_CHEST_PAIN_CARDIAC,2,5,"i have indigestion since morning. cold sweat, vomitings",65,,156.0,100.0,74.0,,97.0,HTN; sugar,Glucochand-G1;Telmichand-40
+OPD-EFWM55BC,RF_STROKE_SIGNS,2,4,my father cannot lift arm since today morning. emergency plz,67,,190.0,100.0,76.0,36.9,100.0,DM,Glucochand-G1 + BP tablet subah
+OPD-QMHPARSD,RF_CHEST_PAIN_CARDIAC,2,4,I have heavy feeling in centre of chest from morning + pain spreading to back and left shoulder + breathlessness,68,,150.0,90.0,88.0,36.9,99.0,thyroid problem,Thyrochand 75
+OPD-95184EDI,RF_CHILD_DANGER_SIGNS,2,2,child had fits half hour back. sleepy since the fit,1,15.0,,,152.0,102.6,100.0,,don't know name
+OPD-95184EDI,RF_ALTERED_SENSORIUM,2,2,child had fits half hour back. sleepy since the fit,1,15.0,,,152.0,102.6,100.0,,don't know name
+OPD-9ZZ1EC91,RF_RESP_DISTRESS,2,2,cannot speak full sentence due to breathlessness since last night coughing just give medicine,36,,100.0,60.0,89.0,36.8,90.0,allergy wali saans,pump
+OPD-AL4BS1OT,RF_RESP_DISTRESS,2,2,"pasli bahut chal rahi hai, chhati andar dhans rahi aur kuch bhi nahi pee raha aur khansii hai, fever aa raha hai",1,14.0,,,160.0,38.4,91.0,,-
+OPD-AL4BS1OT,RF_CHILD_DANGER_SIGNS,2,2,"pasli bahut chal rahi hai, chhati andar dhans rahi aur kuch bhi nahi pee raha aur khansii hai, fever aa raha hai",1,14.0,,,160.0,38.4,91.0,,-
+OPD-5SJ903MY,RF_DENGUE_WARNING,2,4,"having temperature from 6 days + belly pain, head spinning",48,,120.0,80.0,107.0,38.1,,,white tablet morning
+OPD-JQL3S03M,RF_TRAUMA_MAJOR,2,3,"chaar ghante pehle tez raftaar gaadi ne takkar mawri, kai jagah chot lagi, haddi toot gayi lagti hai, ghaav se khoon nikla tha, kapda baandh diya. bas thodi si takleef hai",25,,130.0,76.0,,36.9,99.0,0,white tablet morning
+OPD-OIE5SHQM,RF_CHILD_DANGER_SIGNS,2,2,"bachche ko loose motion ho rahe hain, aankhen andar dhans gayi hain, ulti ho rahi hai, doodh nahi pee raha",2,,,,184.0,38.2,99.0,,
+OPD-OIE5SHQM,RF_SEVERE_DEHYDRATION,2,2,"bachche ko loose motion ho rahe hain, aankhen andar dhans gayi hain, ulti ho rahi hai, doodh nahi pee raha",2,,,,184.0,38.2,99.0,,
+OPD-XS3IGG7E,RF_ECLAMPSIA_SIGNS,2,2,swelling of face and feet ajd pain in head + vomitings. very very severe,22,,180.0,108.0,88.0,36.9,99.0,,thyroid ki goli
+OPD-K4OSLL9C,RF_ACUTE_ABDOMEN,2,4,"enakku vayiru veengi kallu maadhiri irukku, vaandhi. konjam paarunga",20,,110.0,70.0,96.0,37.1,100.0,no known illness,
+OPD-7NYGKB89,RF_HYPOGLYCAEMIA,2,4,"khana nahi khaya, sugar ki goli li aur thanda psn aa raha hai",46,,120.0,70.0,96.0,36.7,97.0,sugar,sugar ki goli
+OPD-8X6E08LT,RF_CHILD_DANGER_SIGNS,2,2,"bhaiya isko abhi abhi jhatke aaye the, bukhar aa raha hai, ek baar dekh lijiye",0,10.0,,,170.0,38.6,97.0,,
+OPD-Y7AFOKRS,RF_SUICIDAL,2,4,cut own wrist with blade since 1 week,20,,92.0,60.0,72.0,,99.0,nil,-
+OPD-YY03RPDZ,RF_ANAPHYLAXIS,1,1,"madhumakkhi ke kaatne ke baad, bete ko aadha ghanta pehle shareer par pitti uchhal aayi hain, behosh ho gaya tha, saans lene mein taklif hai",38,,70.0,38.0,,36.6,87.0,-,ayurvedic churan
+OPD-WKJXNF88,RF_ACUTE_ABDOMEN,2,3,"humko 2 din se hernia andar nahi ja raha, bahut dard",71,,160.0,90.0,112.0,37.1,98.0,high BP,losartan 50
+OPD-RGU1QNIW,RF_MENINGITIS_SIGNS,2,4,"doctor garu ammayi ki jwaram undi, evarini gurthu pattatledu inka tala noppi inka vaanthulu",9,,,,,39.0,98.0,bronchial asthma,salbutamol inhaler
+OPD-RGU1QNIW,RF_ALTERED_SENSORIUM,2,4,"doctor garu ammayi ki jwaram undi, evarini gurthu pattatledu inka tala noppi inka vaanthulu",9,,,,,39.0,98.0,bronchial asthma,salbutamol inhaler
+OPD-X0V8CTE8,RF_CHILD_DANGER_SIGNS,2,2,my son has diarrhoea for 2 days and not drinking water at all,4,,,,149.0,37.7,98.0,,none
+OPD-X0V8CTE8,RF_SEVERE_DEHYDRATION,2,2,my son has diarrhoea for 2 days and not drinking water at all,4,,,,149.0,37.7,98.0,,none
+OPD-0I9O3YQH,RF_CHEST_PAIN_CARDIAC,2,4,patient not able to explain,44,,124.0,80.0,89.0,36.7,100.0,,
+OPD-SOK4KOXC,RF_ANAPHYLAXIS,2,4,"madhumakkhi ke kaatne ke baad, mere bete ko 2 ghante se shareer par pitti uchhal aayi hai aur saans phool rahi hai",4,,,,132.0,36.7,98.0,nothing,
+OPD-MESD7JZJ,RF_ECLAMPSIA_SIGNS,2,2,"मुझे 2 दिन से सिर दर्द है, पेट के ऊपरी हिस्से में दर्द, 8 महीने की गर्भवती",20,,170.0,120.0,68.0,36.7,97.0,,
+OPD-L1P3HL67,RF_RESP_DISTRESS,1,1,"saans nahin le pa rahe, hont neele ho gae hain, seene se seeti ki awaaz aati hai",57,,134.0,80.0,104.0,37.0,81.0,bp high,BP tablet subah
+OPD-MZC3Z372,RF_CHILD_DANGER_SIGNS,2,2,"sir meri beti ko 3 ghante pehle mirgi ka daura pada, fever hai",1,23.0,,,120.0,38.6,99.0,,-
+OPD-TV71Z2NM,RF_POISONING,1,2,dikhana hai,32,,100.0,64.0,59.0,37.1,91.0,,don't know name
+OPD-SA0PG1CU,RF_ANAPHYLAXIS,1,1,"en annanukku ippo dhaan udambellam thadippu, arippu, mayakkam vandhuduchu, moochu thinaral",39,,60.0,40.0,107.0,37.1,,DM,sugar ki goli; PCM 650
+OPD-2KBEVDRF,RF_POISONING,1,2,"4 ghante pehle inhone phosphate wali dawai pee li, laar bahut beh rahi hai, saans bilkul nahi aa rahi",48,,130.0,80.0,50.0,36.5,85.0,,
+OPD-3K2GDXMW,RF_SEVERE_DEHYDRATION,2,2,"humko 10-12 baar dast ho chuke aur subah se peshab nai kiya, thakan hai, door gaon se aaye hain",65,,86.0,50.0,125.0,37.1,99.0,"sugar ki bimari, BP",glimepiride 1mg; BP ki goli
+OPD-6ZKP9NN8,RF_MENINGITIS_SIGNS,2,2,"बच्ची को 3 दिन से बुखार आ रहा है, बहकी-बहकी बातें कर रही है, उल्टी हो रही है",1,17.0,0.0,0.0,179.0,39.2,96.0,,koi dawai nahi
+OPD-6ZKP9NN8,RF_ALTERED_SENSORIUM,2,2,"बच्ची को 3 दिन से बुखार आ रहा है, बहकी-बहकी बातें कर रही है, उल्टी हो रही है",1,17.0,0.0,0.0,179.0,39.2,96.0,,koi dawai nahi
+OPD-VVXBP27N,RF_REDUCED_FETAL_MOVEMENT,2,4,baby not moving since yesterday + pregnancy 7 months came from village by bus,26,,110.0,70.0,,37.3,100.0,no,koi dawai nahi
+OPD-EUZW8HBG,RF_SUICIDAL,1,1,after a qurrel said does not want to live my son consumed insecticide 4 hours ago + lit of saliva pupils small very breathless struggling to breathe,40,,122.0,74.0,40.0,36.8,84.0,,no medicine
+OPD-EUZW8HBG,RF_RESP_DISTRESS,1,1,after a qurrel said does not want to live my son consumed insecticide 4 hours ago + lit of saliva pupils small very breathless struggling to breathe,40,,122.0,74.0,40.0,36.8,84.0,,no medicine
+OPD-RKP05Q92,RF_SEIZURE,2,4,"jerking of hands and legs 1 hour back, sleepy since the fit. worried so came to hospital",0,8.0,,,146.0,102.2,99.0,,
+OPD-RKP05Q92,RF_CHILD_DANGER_SIGNS,2,4,"jerking of hands and legs 1 hour back, sleepy since the fit. worried so came to hospital",0,8.0,,,146.0,102.2,99.0,,
+OPD-RKP05Q92,RF_ALTERED_SENSORIUM,2,4,"jerking of hands and legs 1 hour back, sleepy since the fit. worried so came to hospital",0,8.0,,,146.0,102.2,99.0,,
+OPD-P261AJ41,RF_ACUTE_ABDOMEN,2,3,"2 mahine se mahina nahi aaya, neeche pet mein ek taraf bahut tez dard, neeche se khoon jaa raha hai",35,,100.0,66.0,128.0,36.9,99.0,nothing,iron + calcium
+OPD-P261AJ41,RF_PREGNANCY_BLEEDING,2,3,"2 mahine se mahina nahi aaya, neeche pet mein ek taraf bahut tez dard, neeche se khoon jaa raha hai",35,,100.0,66.0,128.0,36.9,99.0,nothing,iron + calcium
+OPD-AOUWYCIU,RF_CHEST_PAIN_CARDIAC,2,4,"humko 2 ghante se shareer mein jaan nahi, thanda pasina chhoot raha hai aur ulti ho rahi hai, saans lene mein taklif hai",65,,170.0,114.0,89.0,37.0,98.0,T2DM,no medicine
+OPD-7LL6BC9Q,RF_TRAUMA_MAJOR,2,2,"inko subah se jhatke aaye the, sri meein chot lagi, ulti ho rahi hai",57,,130.0,80.0,94.0,36.7,100.0,seizure disorder;arthritis,calcium tablet + phenytoin 100 TDS + homeopathy goli
+OPD-8L2XPCQ9,RF_DENGUE_WARNING,2,4,"isko teen din se bukhar hai, masoodon se khoon aata hai aur kamzori hai, sar ghoom raha hai",7,,110.0,64.0,126.0,38.2,100.0,no known illness,
+OPD-4TNXJWKL,RF_ALTERED_SENSORIUM,2,4,hands shaking after stopping alcohol for 3 days. drowsy but answers when called,34,,144.0,90.0,100.0,37.5,99.0,,desi dawai
+OPD-53XV1RU4,RF_SEPSIS_SIGNS,2,3,"maa ko 5 din se bukhar chadh raha hai, weakness hai, subah se peshab nahi kiya aur vomiting ho rahi hai",86,,,,124.0,38.9,99.0,T2DM,koi dawai nahi
+OPD-FO7ZIPL5,RF_SUICIDAL,2,4,hum 6 hafte se blade se haath ki nas kaat li aur raat bhar neend nahi aati,23,,110.0,70.0,80.0,36.7,97.0,,
+OPD-AW5F0O15,RF_CHILD_DANGER_SIGNS,2,2,"meri beti ko loose motion ho rahe hain, paani bhi nahi pee rahi, doodh nahi pee rahi",1,17.0,,,165.0,37.5,99.0,none,
+OPD-AW5F0O15,RF_SEVERE_DEHYDRATION,2,2,"meri beti ko loose motion ho rahe hain, paani bhi nahi pee rahi, doodh nahi pee rahi",1,17.0,,,165.0,37.5,99.0,none,
+OPD-BPNCSM6Z,RF_STROKE_SIGNS,2,4,Madam cannot lift arm x 6 hours. vomiting!!!,45,,170.0,112.0,72.0,36.6,98.0,BP patient + sugar,Glucochand-G1; amlodipine 5mg OD
+OPD-IFGO85OQ,RF_RESP_DISTRESS,2,2,"abhi abhi moongphali khaate hue atak gayi, cough hai",3,,,,123.0,36.8,90.0,,
+OPD-L0W6D4JG,RF_PREGNANCY_BLEEDING,2,4,"C/O spotting and bleeding, pregnant",35,,110.0,70.0,92.0,36.8,96.0,,
+OPD-NMF8TDII,RF_ACUTE_ABDOMEN,2,4,"my wife has severe stomach pain, belly hard like board x 10 hours - unbearable, please see fast",51,,120.0,80.0,100.0,38.2,96.0,DM,metformin+glimepiride
+OPD-0V6QICD4,RF_ACUTE_PSYCHOSIS_AGITATION,2,4,doctor sahab awaazein sunai deti hain maarne daud rahi hai aur nnd nahi aati,40,,130.0,80.0,93.0,36.8,100.0,,
+OPD-J4PZHA5K,RF_ACUTE_ABDOMEN,2,2,"2 mahine se mahina nahi aaya, neeche pet mein ek taraf bahut tez dard, chakkar aa rahe hain, bahut serious hai sir",20,,90.0,52.0,102.0,3.65,100.0,nothing,
+OPD-2QEU16IG,RF_CHEST_PAIN_CARDIAC,1,1,"Sir my wife has heavy feeling in centre of chest since 4 hours, sweating a lot, difficulty in braething",78,,70.0,40.0,90.0,36.9,91.0,none,
+OPD-SXM0XI6O,RF_CHILD_DANGER_SIGNS,2,2,"jerking of hands and legs 3 hours back, not fully awake after fits",0,10.0,,,164.0,,99.0,,koi dawai nahi
+OPD-SXM0XI6O,RF_ALTERED_SENSORIUM,2,2,"jerking of hands and legs 3 hours back, not fully awake after fits",0,10.0,,,164.0,,99.0,,koi dawai nahi
+OPD-1PDCMNAW,RF_RESP_DISTRESS,1,1,Madam cannot speak full sentence due to breathlessness. bluish lips and fingers. wheezing,71,,150.0,96.0,128.0,36.9,83.0,k/c/o DM,metformin 500 BD
+OPD-OPMXLJJQ,RF_CHILD_DANGER_SIGNS,1,2,"pillavaadiki ippudu kuda fits vastunnayi, spruha ledu",2,,,,133.0,,90.0,seizure disorder,
+OPD-OPMXLJJQ,RF_ALTERED_SENSORIUM,1,2,"pillavaadiki ippudu kuda fits vastunnayi, spruha ledu",2,,,,133.0,,90.0,seizure disorder,
+OPD-TLUKG17Z,RF_PREGNANCY_BLEEDING,2,4,"pet se hoon, khoon aa raha hai",25,,114.0,70.0,92.0,,100.0,hypothyroid,thyroxine 50mcg
+OPD-ASD62CJX,RF_DENGUE_WARNING,2,4,"my grandfather has high temperature from 4 days. not able to keep anything down, whole body paining, rashes came, no energy",74,,110.0,70.0,105.0,37.6,99.0,sugar ki bimari,Glucochand-G1
+OPD-WYUPTI9V,RF_STROKE_SIGNS,2,4,my mother has face drooping since today morning and not able to talk properly,70,,,,,36.6,100.0,hypertension,Tab Amlochand 5
+OPD-W0ABF0UR,RF_TRAUMA_MAJOR,1,2,"dadaji 3 ghante pehle bike se gir gaye, khoon band nahi ho raha",56,,,,120.0,97.7,99.0,no known illness,
+OPD-B6YNLLL4,RF_CHEST_PAIN_CARDIAC,2,4,didi mayer durbol lagchhe aar khub ghaam hochhe aar matha ghurchhe aar shash koshto hochhe,70,,,,81.0,36.9,100.0,hypertension + T2DM,"metformin 500 BD, Tab Amlochand 5"
+OPD-G6U54YHK,RF_ACUTE_ABDOMEN,2,3,"mereko pet bahut tight aur phula hua hai, bht dard, kal se latrine aru gas band hai, ultiyaan ho rahi hain",22,,,,126.0,38.0,99.0,,-
+OPD-FD7GLTXX,RF_DENGUE_WARNING,2,4,"isko teen din se badan garam h, bukhar hai aur pet dukh raha hai",7,,110.0,70.0,114.0,38.0,100.0,,no medicine
+OPD-BSFCHP0P,RF_CHEST_PAIN_CARDIAC,2,4,"humko 3 ghante se seene mein jakdan hai, dard baayen haath tak ja raha hai!!",55,,130.0,70.0,97.0,36.8,100.0,diabetes,Glucochand-G1
+OPD-T1HPY3OD,RF_ECLAMPSIA_SIGNS,2,2,"didi shokal theke mukh haat phule gechhe, matha byatha, bomi hochhe - khub koshto, taratari dekhun",32,,180.0,112.0,86.0,36.9,100.0,hypothyroidism,Thyrochand 75 + IFA tablets
+OPD-HZ2CYL1Q,RF_STROKE_SIGNS,1,4,asdf,70,,,,,36.5,,BP,
+OPD-HZ2CYL1Q,RF_ALTERED_SENSORIUM,1,4,asdf,70,,,,,36.5,,BP,
+OPD-77QSKNH1,RF_CHEST_PAIN_CARDIAC,2,4,humko 5 ghante se thakan hai thanda pasina aa raha hai vomiting ho rahi hai,76,,200.0,130.0,62.0,36.8,96.0,"diabetes, HTN",metformin 500 BD;amlodipine 5mg OD
+OPD-BVZG05U0,RF_HIGH_FEVER_INFANT,2,4,Doctor my son has feverish feeling sice last night,0,0.0,,,179.0,,100.0,,no medicine
+OPD-EUZDTGPA,RF_ACUTE_ABDOMEN,2,4,mahwari ruki hui hai aur pedu mein ek taraf bahut tez dard aur sar ghoom raha hai,34,,110.0,70.0,104.0,,99.0,,
+OPD-ICNXPQN9,RF_DENGUE_WARNING,2,4,"doctor sahab isko 4 din se bukhar hai aur pet dukh raha hai, shareer par laal daane nikle hain",8,,,,118.0,37.8,99.0,none,don't know name
+OPD-T5ETUHIK,RF_ANAPHYLAXIS,1,1,"doctr majhya bahinila aattach oth chehra sujla aani voice changed, throat tight, cannot breathe",30,,68.0,44.0,,36.8,89.0,,PCM 650
+OPD-8VY3QJDE,RF_TRAUMA_MAJOR,2,4,"2 ghante pehle highway pe bike se uchhal ke gir gayi, uth nahi pa rahi, sar pe chot ke baad kuch der hosh nhi tha",22,,110.0,66.0,79.0,37.0,100.0,-,no medicine
+OPD-7CTD9WBV,RF_HEAT_STROKE,2,2,"was working in sun whole day, evarini gurthu pattatledu, spruha tappindi",38,,106.0,70.0,145.0,,100.0,none,desi dawai
+OPD-7CTD9WBV,RF_ALTERED_SENSORIUM,2,2,"was working in sun whole day, evarini gurthu pattatledu, spruha tappindi",38,,106.0,70.0,145.0,,100.0,none,desi dawai
+OPD-IBR02HJG,RF_SEPSIS_SIGNS,2,3,"mayer 3 din dhore jor aar durbol lagchhe, proshrab kom hochhe",72,,110.0,72.0,112.0,39.0,97.0,diabetes,"metformin+glimepiride, ayurvedic churan"
+OPD-6KVEIF01,RF_TRAUMA_MAJOR,2,4,"2 ghante pehle sir mein chot lagi, ulti ho rahi hai. isliye dikhane aaye hain",40,,0.0,0.0,,36.6,100.0,beedi peete hain,
+OPD-VM277SNR,RF_ACUTE_PSYCHOSIS_AGITATION,2,4,"doctor shab chaar din se awaazein sunai deti hain, maarne daud rahi h, neend nahi aati",44,,140.0,82.0,96.0,37.2,98.0,,koi dawai nahi
+OPD-BUU16QBB,RF_ANAPHYLAXIS,2,4,"mereko aadha ghanta pehle poore badan pe pitti uchhli hai, saans phool rahi hai aur chakkar aa rahe hain. ek baar dikha do",65,,,,98.0,36.8,100.0,,
+OPD-WU0K5BPV,RF_PREGNANCY_BLEEDING,2,4,"subah se pet se hani, khoon aa raha hai, 4 mahine ka garbh hai, bahut buri halat hai",26,,108.0,66.0,106.0,37.0,100.0,,iron goli
+OPD-5GUR2UTB,RF_CHEST_PAIN_CARDIAC,2,4,Doctor my wife has indigestion since 4 hours profuse sweating feeling giddy + vomitings - very very severe,61,,140.0,90.0,85.0,37.1,100.0,HTN; DM2,metformin+glimepiride + amlodipine 5mg OD + PCM 650
+OPD-TRFHH37B,RF_SEVERE_BLEEDING,1,1,"3 ghante pehle gaadi ne takkar maar di, bahut khoon beh raha hai, chakkar khake gir gaya",19,,68.0,50.0,124.0,36.8,100.0,k/c/o HTN,telmisartan 40
+OPD-TRFHH37B,RF_TRAUMA_MAJOR,1,1,"3 ghante pehle gaadi ne takkar maar di, bahut khoon beh raha hai, chakkar khake gir gaya",19,,68.0,50.0,124.0,36.8,100.0,k/c/o HTN,telmisartan 40
+OPD-62SO7XQV,RF_REDUCED_FETAL_MOVEMENT,2,4,"baby ka hilna kam ho gaya hai, 8 mahine ki pregnancy",28,,112.0,70.0,85.0,36.8,99.0,koi nahi,calcium
+OPD-036H50MN,RF_CHEST_PAIN_CARDIAC,2,4,"complains of burning in stomach, sweating a lot. shortness of brth",75,,140.0,90.0,88.0,36.7,99.0,BP patient; DM,Glucochand-G1 + Tab Amlochand 5
+OPD-YJ73XHE5,RF_ACUTE_ABDOMEN,2,3,"mereko 2 din se gaanth andar nhi ja rahi, bahut dard...",30,,120.0,74.0,113.0,37.3,98.0,,
+OPD-6E3B07ZW,RF_CHEST_PAIN_CARDIAC,2,4,"majhya vadilanna sakalpasun chhaatti jad vatate, dukhna davya haatat jatay, ulti hotey, gavahun aalo",84,,194.0,116.0,95.0,36.3,98.0,k/c/o DM;hypertension,Glucochand-G1; Telmichand-40
+OPD-R3040812,RF_REDUCED_FETAL_MOVEMENT,2,4,"pet meinnn bachcha hil nahi raha kal se, 8 month pregnancy hain. door gaon se aaye hain",30,,112.0,66.0,68.0,36.9,100.0,,folic acid
+OPD-3HDOC9WP,RF_ACUTE_ABDOMEN,2,4,"do din se gaanth andar nai ja rahi, bahut dard",51,,130.0,80.0,99.0,36.9,108.0,,nil
+OPD-Z6OMZ9W6,RF_TESTICULAR_TORSION,2,4,patient not able to explain,19,,,,,37.0,,,
+OPD-J7SYUIUD,RF_CHEST_PAIN_CARDIAC,2,4,"mereko subah se chhati mein bhaaripan hai, pasina pasina ho rahi hoon. ghar pe nuskhe kiye, koi fark nahi. dard se jaan nikal rahi hai",73,,120.0,70.0,105.0,37.4,99.0,sugar,metformin+glimepiride + cough syrup
+OPD-22F1X7AM,RF_SUICIDAL,2,4,"sir hum blade se haath ki nas kaat li, raat bhar neend nai aati...",15,,,,87.0,36.8,100.0,,
+OPD-ZLL7R3QI,RF_SUICIDAL,1,2,"ghar mein kalah ke baad, ek ghanta pehle bahu ne zeher kha liya, hosh nahi hai, kuch bol nahi rahi",21,,110.0,70.0,48.0,36.8,85.0,,-
+OPD-31LHIGRS,RF_STROKE_SIGNS,2,4,"my father has little bit face drooping since today morning, not able to talk properly. can manage, have to go to work",70,,180.0,100.0,76.0,36.6,98.0,BP,Tab Amlochand 5
+OPD-I9IUS0JR,RF_ACUTE_ABDOMEN,2,5,"amar pet phule shokto, bhishhon byathaaa, no motion and no gas passing since yesterday, bomi hochhe",18,,110.0,72.0,97.0,38.5,98.0,,none
+OPD-J16LCVL6,RF_SEIZURE,2,4,"amar chheler khichuni hoyechhilo, tarpor theke ghumiye achhe",1,14.0,90.0,54.0,115.0,38.5,,,
+OPD-J16LCVL6,RF_CHILD_DANGER_SIGNS,2,4,"amar chheler khichuni hoyechhilo, tarpor theke ghumiye achhe",1,14.0,90.0,54.0,115.0,38.5,,,
+OPD-J16LCVL6,RF_ALTERED_SENSORIUM,2,4,"amar chheler khichuni hoyechhilo, tarpor theke ghumiye achhe",1,14.0,90.0,54.0,115.0,38.5,,,
+OPD-8S0EN1MP,RF_SEIZURE,2,3,"amar meyer 2 ghonta aage khichuni hoyechhilo, tarpor theke ghumiye achhe, jor",2,,,,140.0,39.3,99.0,nothing,
+OPD-8S0EN1MP,RF_CHILD_DANGER_SIGNS,2,3,"amar meyer 2 ghonta aage khichuni hoyechhilo, tarpor theke ghumiye achhe, jor",2,,,,140.0,39.3,99.0,nothing,
+OPD-8S0EN1MP,RF_ALTERED_SENSORIUM,2,3,"amar meyer 2 ghonta aage khichuni hoyechhilo, tarpor theke ghumiye achhe, jor",2,,,,140.0,39.3,99.0,nothing,
+OPD-IFN1ZL92,RF_DKA_SIGNS,2,4,"didi 1 din se sugar waleee hain, pet dard aur bahut kamzori, body mein jaann nahi, vomiting ho rahi hai",37,,110.0,64.0,108.0,36.9,100.0,k/c/o DM,metformin+glimepiride;insulin 20 units morning
+OPD-XY1MHN81,RF_SEVERE_DEHYDRATION,2,2,"humko 10-12 baar dast ho chuke, subah se peshab nahi kiya aur ulti ho rahi hai aur body mein jaan nai",75,,82.0,54.0,119.0,37.2,100.0,bp high,telmisartan 40
+OPD-7UJZNHQ5,RF_TRAUMA_MAJOR,2,2,"mujhe 4 ghante pehle fits aaye d, sar pe chot ke baad ulti ho rahi",35,,110.0,60.0,72.0,36.6,100.0,fits ki bimari,white tablet morning
+OPD-PTGBKJX3,RF_CHEST_PAIN_CARDIAC,2,5,"I have heavy feeling in centre of chest since today morning + cold sweat, nausea and vomiting",53,,150.0,98.0,92.0,36.7,99.0,-,BP ki goli
+OPD-EGJQOAGC,RF_DENGUE_WARNING,2,2,"doctor sahab mujhe 4 din se temperature hai, masoodon se khoon aa raha hai aur skin pe laal cahkatte, naak se khoon aa raha hai",15,,100.0,58.0,128.0,38.4,97.0,none,
+OPD-FIIWHQPD,RF_SEPSIS_SIGNS,2,2,"inko bukhar chadh raha hai aur neend mein hai, bulane par halka jawab, breathing problem hai. bardasht nahi ho raha",40,,120.0,70.0,131.0,38.9,,k/c/o DM; hypertension,metformin 500 BD; losartan 50
+OPD-FIIWHQPD,RF_ALTERED_SENSORIUM,2,2,"inko bukhar chadh raha hai aur neend mein hai, bulane par halka jawab, breathing problem hai. bardasht nahi ho raha",40,,120.0,70.0,131.0,38.9,,k/c/o DM; hypertension,metformin 500 BD; losartan 50
+OPD-LWVEQUDN,RF_STROKE_SIGNS,2,4,"majhya bahinila eka bajucha haat paay chalat nahi - khup tras hotoy, lavkar bagha",45,,,,62.0,36.5,,BP ki bimari + k/c/o DM,metformin 500 BD + Tab Amlochand 5
+OPD-QU5H6H1Z,RF_HYPOGLYCAEMIA,2,4,"sugar seems low, trembling - khub koshto, taratari dekhun",53,,130.0,76.0,90.0,36.7,99.0,diabetic,"glimepiride 1mg, insulin injection"
+OPD-PAP3GVCN,RF_STROKE_SIGNS,1,4,"en appa 3 mani neramaa mayakkamaa irukkaanga, pesala, oru pakkam kai kaal velai seyyala, vaandhi",70,,0.0,0.0,72.0,37.0,99.0,hypertension,
+OPD-PAP3GVCN,RF_ALTERED_SENSORIUM,1,4,"en appa 3 mani neramaa mayakkamaa irukkaanga, pesala, oru pakkam kai kaal velai seyyala, vaandhi",70,,0.0,0.0,72.0,37.0,99.0,hypertension,
+OPD-CD5ANDAO,RF_TRAUMA_MAJOR,2,4,"4 घंटे पहले सिर में चोट के बाद बहकी बातें कर रहा है, इसलिए दिखाने आए हैं",10,,,,86.0,36.7,98.0,dama,pump
+OPD-CD5ANDAO,RF_ALTERED_SENSORIUM,2,4,"4 घंटे पहले सिर में चोट के बाद बहकी बातें कर रहा है, इसलिए दिखाने आए हैं",10,,,,86.0,36.7,98.0,dama,pump
+OPD-R1TCGYDH,RF_SEPSIS_SIGNS,2,3,"inko bukhar hai, neend mein hai, bulane par halka jawab",79,,,,111.0,,98.0,T2DM,metformin+glimepiride
+OPD-R1TCGYDH,RF_ALTERED_SENSORIUM,2,3,"inko bukhar hai, neend mein hai, bulane par halka jawab",79,,,,111.0,,98.0,T2DM,metformin+glimepiride
+OPD-X0KE0BX1,RF_CHILD_DANGER_SIGNS,2,2,bachchi ko bukhar hai aur kuch bhi nahi pee rahi,0,2.0,,,166.0,38.7,100.0,nothing,
+OPD-D9DEIDMK,RF_SUICIDAL,2,3,"says wants to die for 3 weeks, not able to sleep!!!",22,,130.0,84.0,77.0,36.6,100.0,hypertension,Tab Amlochand 5 + ORS
+OPD-RI4AFINJ,RF_SEPSIS_SIGNS,2,3,"bahu ko do din se bukhar h aur kamzori hai aur peshab bhot kam ho raha hai, saans lene mein taklif hai",41,,120.0,80.0,116.0,,100.0,sugar,koi dawai nahi
+OPD-682QIQVY,RF_PREGNANCY_BLEEDING,2,4,"6 घंटे से पेट से हूँ, नीचे से खून जा रहा है और 8 महीने का गर्भ है, पेड़ू में दर्द है",24,,104.0,70.0,84.0,37.1,100.0,-,
+OPD-BAEM1NZ4,RF_RESP_DISTRESS,1,1,"Doctor my daughter bitten by snake on leg 7 hours back + cannot open eyes proeprly. very breathless, struggling to breathe",13,,120.0,80.0,113.0,36.9,83.0,,ORS
+OPD-UCNES75L,RF_DENGUE_WARNING,1,2,having high temperature for 5 days hands and feet cold sweating and vomiting everything abdominal pain,14,,80.0,58.0,124.0,37.1,99.0,,
+OPD-UCNES75L,RF_SEPSIS_SIGNS,1,2,having high temperature for 5 days hands and feet cold sweating and vomiting everything abdominal pain,14,,80.0,58.0,124.0,37.1,99.0,,
+OPD-C2RCEALN,RF_CHILD_DANGER_SIGNS,2,2,"isko kal se temperature h, kuch bhi nahi pee rahi",0,2.0,,,160.0,38.7,100.0,no known illness,
+OPD-17510ZMT,RF_MENINGITIS_SIGNS,2,2,"mere bete ko 2 din se bukhar chadh raha hai aur kisi ko pehchaan nahi raha, ulti ho rahi hai, headache hai",8,,106.0,60.0,123.0,39.2,99.0,,
+OPD-CSVQ1GGO,RF_EYE_EMERGENCY,2,4,"didi ekhuni chokhe chun porechhe, tamon kichhu na",23,,70.0,110.0,78.0,98.1,,koi nahi,
+OPD-NB4FQONU,RF_SEVERE_BLEEDING,1,1,"doctor sahab 2 ghante pehle gaadi ne takkar maar di, khoon ruk nhi raha, haddi toot gayi lagti hai",48,,78.0,54.0,120.0,37.0,100.0,none,Thyrochand 75
+OPD-NB4FQONU,RF_TRAUMA_MAJOR,1,1,"doctor sahab 2 ghante pehle gaadi ne takkar maar di, khoon ruk nhi raha, haddi toot gayi lagti hai",48,,78.0,54.0,120.0,37.0,100.0,none,Thyrochand 75
+OPD-KAB5U3I8,RF_SUICIDAL,2,3,"child cut own wrist with blade for 4 weeks + no interest in anything, very very severe",15,,,,84.0,36.6,,,ayurvedic churan
+OPD-ZFU1N5FM,RF_HEAT_STROKE,2,2,"complains of after working in hot field x 3hrs, not recognising family members and fainted",27,,140.0,80.0,151.0,40.3,96.0,no,white tablet morning
+OPD-ZFU1N5FM,RF_ALTERED_SENSORIUM,2,2,"complains of after working in hot field x 3hrs, not recognising family members and fainted",27,,140.0,80.0,151.0,40.3,96.0,no,white tablet morning
+OPD-8AOY5HYF,RF_REDUCED_FETAL_MOVEMENT,2,4,baby ka hilna kam ho gaya hai ar 7 mahine ki pregnancy,33,,110.0,70.0,81.0,36.7,100.0,0,iron goli
+OPD-Y6HHJ80B,RF_CHEST_PAIN_CARDIAC,2,3,"pt c/o chhest heaviness x 6hrs, left hand also heavy, vomitings",40,,130.0,82.0,120.0,98.2,100.0,smoking 20/day,
+OPD-3HNTEISP,RF_STROKE_SIGNS,2,4,"DOCTOR SUDDENLY LEFT HAND AND LEG NOT WORKING, NOT ABLE TO TALK PROPERLY AND FACE DROOPING",80,,180.0,90.0,50.0,36.9,100.0,high BP,Tab Amlochand 5
+OPD-70XWXZEI,RF_MENINGITIS_SIGNS,2,3,"meri beti ko 2 din se bukhar hai, gardan akad gayi hai, ulti ho rahi hai",6,,,,,39.3,100.0,,none
+OPD-H98T741Q,RF_DENGUE_WARNING,2,3,mereko 5 din se bukhar h aur latrine kaali aa rahi hai aur skin pe laal chakatte,39,,,,116.0,38.6,97.0,,
+OPD-H98T741Q,RF_SEVERE_BLEEDING,2,3,mereko 5 din se bukhar h aur latrine kaali aa rahi hai aur skin pe laal chakatte,39,,,,116.0,38.6,97.0,,
+OPD-IKUP2I3Q,RF_SEPSIS_SIGNS,2,2,mummy ko 3 din se temperature hai kisi ko pehchaan nahi rahi,83,,,,121.0,39.1,,high BP; angioplasty done 2022; DM2,metformin 500 BD; aspirin 75; BP tablet subah
+OPD-89O8PYTP,RF_DENGUE_WARNING,2,4,"I am having temperature for 3 days. vomitign everything, pain all over body",22,,114.0,70.0,95.0,37.5,105.0,,koi dawai nahi
+OPD-ZYRWV2QT,RF_CHEST_PAIN_CARDIAC,2,4,"doctor sahab 8 ghante se ghabrahat ho rahi hai aur seene mein jalan hai, shareer mein jaan nahi. isliye dikhane aaye hain",82,,,,76.0,,98.0,DM;bp high,BP ki goli
+OPD-N2I4GB1V,RF_SEVERE_BLEEDING,2,4,"amar bou-er kal rat theke rokto bomi hoyechhe, matha ghurchhe, oshudh kheyechhi, kaj hoyni",35,,96.0,60.0,102.0,37.0,96.0,koi nahi,
+OPD-IW50OLDU,RF_ACUTE_ABDOMEN,2,4,"period miss ho gaya hai aur neeche pet mein ek taraf bahut tez dard aur pet se hoon, khoon aa raha hai",34,,100.0,66.0,106.0,37.1,98.0,thyroid,Thyrochand 75;IFA tablets
+OPD-IW50OLDU,RF_PREGNANCY_BLEEDING,2,4,"period miss ho gaya hai aur neeche pet mein ek taraf bahut tez dard aur pet se hoon, khoon aa raha hai",34,,100.0,66.0,106.0,37.1,98.0,thyroid,Thyrochand 75;IFA tablets
+OPD-60VRX6D7,RF_CHEST_PAIN_CARDIAC,2,2,"having restless uneasy feeling since morning. acidity, breathlessness + tiredness",76,,140.0,90.0,93.0,,,BP;T2DM,Glucochand-G1 + amlodipine 5mg OD
+OPD-K100C5SS,RF_PREGNANCY_BLEEDING,2,4,"9 ghante se pet se hoon, khoon aaaaa raha hai aur 5 mahine ka pet hai. ghareloo upay kiyeeee, fark nahin pada",22,,,,80.0,36.6,99.0,none,calcium
+OPD-B8GPTQHW,RF_SUICIDAL,2,4,"after a fight at home, patient took rat killer paste + nausea and vomiting",22,,132.0,80.0,82.0,36.7,100.0,,
+OPD-B8GPTQHW,RF_POISONING,2,4,"after a fight at home, patient took rat killer paste + nausea and vomiting",22,,132.0,80.0,82.0,36.7,100.0,,
+OPD-3R5R3AXS,RF_DENGUE_WARNING,2,2,"mereko chaar din se bukhar hai, masoodon se khoon aata hai, shareer mein jaan nahi, naak se khoon aa raha hai",32,,104.0,66.0,99.0,37.5,85.0,0,
+OPD-C3CPMI22,RF_ANAPHYLAXIS,1,1,"after injection, my wife has red itchy rashes, come and go few minutes back and blacked out, breathing difficulty",51,,70.0,40.0,105.0,36.9,91.0,,paracetamol
+OPD-9DOJFLG8,RF_SEVERE_DEHYDRATION,2,2,"mujhe das baarah baar dast ho chuke hain, peshab bahut kam ho raha hai, kamzori hai aur chakkar aa rahe hain",40,,90.0,60.0,96.0,36.7,98.0,,
+OPD-BWTKRCUU,RF_PREGNANCY_BLEEDING,2,4,"prasavam aana appuram niraya ratham. marundhu eduthom, sari aagala",30,,110.0,60.0,104.0,36.9,99.0,,
+OPD-PTHS5KF4,RF_SEPSIS_SIGNS,2,3,"doctor sahab inko badan garam hai, bukhar hai, thakan rehti hain aur peshab bahut kam ho raha hai, jee machal raha hai, ulti",60,,110.0,70.0,112.0,102.4,99.0,bp high,BP ki goli
+OPD-5MMQF324,RF_TRAUMA_MAJOR,2,2,dadaji ko aaj subah se fits aaye the aur sar pe chot ke baad ulti ho rahi,55,,120.0,80.0,77.0,36.9,100.0,epilepsy,mirgi ki dawai
+OPD-6H5O8123,RF_SEPSIS_SIGNS,2,3,I have mild temperature fro 1 day + on cheotherapy for cancer,60,,140.0,92.0,104.0,39.3,98.0,"BP patient; cancer, on chemo",ondansetron;BP tablet subah
+OPD-ZWZ9MWL8,RF_CHEST_PAIN_CARDIAC,1,1,"maa naanna ki 3 gantala nunchi gunde noppi ga undi, aayasam ga undi, kaallu chetulu challabaddayi",55,,70.0,50.0,127.0,36.5,92.0,nothing,
+OPD-4SS70U83,RF_CHEST_PAIN_CARDIAC,2,5,"mujhe subah se pet mein gas hai, thanda pasina aa raha hai, chakkar aa rahe hain",66,,160.0,104.0,88.0,36.9,97.0,BP;sugar,glimepiride 1mg; losartan 50
+OPD-KAB3RQRZ,RF_RESP_DISTRESS,2,2,taratari shash nichchhe aar shash nile buk bhetore dhuke jachhe dudh khachhe na aar kashi hochhe aar jor hoyeche,4,,,,146.0,39.0,93.0,,pain killer from medical store
+OPD-KAB3RQRZ,RF_CHILD_DANGER_SIGNS,2,2,taratari shash nichchhe aar shash nile buk bhetore dhuke jachhe dudh khachhe na aar kashi hochhe aar jor hoyeche,4,,,,146.0,39.0,93.0,,pain killer from medical store
+OPD-EKNEZCG2,RF_CHILD_DANGER_SIGNS,2,2,isko dast lag gaye hain pan bhi nahi pee rahhi,1,20.0,,,168.0,37.5,,no known illness,
+OPD-EKNEZCG2,RF_SEVERE_DEHYDRATION,2,2,isko dast lag gaye hain pan bhi nahi pee rahhi,1,20.0,,,168.0,37.5,,no known illness,
+OPD-TO27A8DG,RF_PREGNANCY_BLEEDING,2,4,??,19,,98.0,60.0,100.0,36.8,100.0,,iron + calcium
+OPD-1XL4LUKA,RF_ANAPHYLAXIS,1,1,"injection lagne ke baad, mere pati ko thodi der pehle laal chakatte aur khujli aur achanak gir gaye, ankhon ke aage andhera, saans phool rahi hai",21,,70.0,40.0,112.0,37.1,90.0,,white tablet morning
+OPD-9FUYXRLR,RF_STROKE_SIGNS,2,4,"mummy ka chehra ek taraf tedha ho gaya, bolne mein taklif aur jee machal raha hai, ulti",64,,210.0,110.0,75.0,,98.0,-,white tablet morning
+OPD-2AY8QTJ0,RF_SEVERE_DEHYDRATION,2,2,having loose motions 10-12 times + passing very little urine. vomitings,26,,82.0,58.0,108.0,,99.0,,desi dawai
+OPD-TO9H1Y7G,RF_TRAUMA_MAJOR,2,4,"gaadi ne takkar maar di, sar pe chot ke baad ulti ho rahi. bahut serious hai sir",42,,140.0,90.0,91.0,,100.0,,no medicine
+OPD-0A7G6P89,RF_CHILD_DANGER_SIGNS,2,2,"isko aadha ghanta pehle fits aaye the, fever hai",3,,90.0,56.0,135.0,39.2,97.0,,none
+OPD-KREBETSL,RF_RESP_DISTRESS,2,4,Sir pls chest going in with every breath from 3 dwys and nott able to drink or breastfeed. dry cough,0,10.0,,,147.0,100.4,,,no medicine
+OPD-KREBETSL,RF_CHILD_DANGER_SIGNS,2,4,Sir pls chest going in with every breath from 3 dwys and nott able to drink or breastfeed. dry cough,0,10.0,,,147.0,100.4,,,no medicine
+OPD-MNFOLDPE,RF_THUNDERCLAP_HEADACHE,2,4,"i am having sudden severe headache, worst of life for 5 hours. took tablet, still not ok",62,,170.0,100.0,96.0,98.6,99.0,,white tablet morning
+OPD-32R1HI5Y,RF_CHILD_DANGER_SIGNS,2,2,"doctor sahab baby ko patle dast ho rahe aur bilkul sust padi hai, kuch bhi nahi pee rahi",0,10.0,,,164.0,37.3,100.0,no,paracetamol
+OPD-32R1HI5Y,RF_SEVERE_DEHYDRATION,2,2,"doctor sahab baby ko patle dast ho rahe aur bilkul sust padi hai, kuch bhi nahi pee rahi",0,10.0,,,164.0,37.3,100.0,no,paracetamol
+OPD-SSQAILTV,RF_CHEST_PAIN_CARDIAC,2,4,humko 2 ghante se body mein jaan nahi aur pasina pasina ho rahe hsin ulti ho rahi hai bardasht nahi ho raha,75,,160.0,106.0,91.0,36.7,97.0,DM,
+OPD-T9S5CXNT,RF_CHILD_DANGER_SIGNS,2,4,"डॉक्टर साहब मेरे बेटे को दस्त हो रहे हैं, बिल्कुल सुस्त पड़ा है, उल्टी हो रही है. दवाई ली पर आराम नहीं मिला",0,8.0,80.0,50.0,153.0,37.3,100.0,,desi dawai
+OPD-T9S5CXNT,RF_SEVERE_DEHYDRATION,2,4,"डॉक्टर साहब मेरे बेटे को दस्त हो रहे हैं, बिल्कुल सुस्त पड़ा है, उल्टी हो रही है. दवाई ली पर आराम नहीं मिला",0,8.0,80.0,50.0,153.0,37.3,100.0,,desi dawai
+OPD-G9XNPKUN,RF_SUICIDAL,2,4,cut own wrist with blade,23,,80.0,130.0,65.0,36.7,100.0,,
+OPD-4CODOZGC,RF_CHEST_PAIN_CARDIAC,2,4,humko aaj subah se chhati mein bhaaripan hai aur pasina aa raha hai,84,,170.0,110.0,84.0,36.6,97.0,DM;BP,BP ki goli
+OPD-FW7CR0LK,RF_PREGNANCY_BLEEDING,2,4,"3 ghante se pet se hai, khoon aa rwha h",39,,104.0,70.0,,37.1,100.0,,folic acid
+OPD-TBXNWODD,RF_SEVERE_BLEEDING,2,ABSTAIN,OPD,30,,,,,37.0,,smoker;TB treatment chal raha,HRZE
+OPD-ACUSK05L,RF_SUICIDAL,2,4,humko saat hafte se jeene ki ichha nai rah,45,,130.0,80.0,68.0,36.6,100.0,,
+OPD-FNLB6WLH,RF_CHILD_DANGER_SIGNS,2,4,"en pynkk 1 naala vayitru pokkuuu, thanni kudikkala. konjam paarunga",0,5.0,,,,37.0,100.0,-,none
+OPD-FNLB6WLH,RF_SEVERE_DEHYDRATION,2,4,"en pynkk 1 naala vayitru pokkuuu, thanni kudikkala. konjam paarunga",0,5.0,,,,37.0,100.0,-,none
+OPD-7IC7D20U,RF_DENGUE_WARNING,1,1,inko chaar din se bukhar hai haath pair thande pqd gaye hain jo bhi khaye ulti ho jaati hain,33,,76.0,50.0,132.0,,99.0,smoker,
+OPD-7IC7D20U,RF_SEPSIS_SIGNS,1,1,inko chaar din se bukhar hai haath pair thande pqd gaye hain jo bhi khaye ulti ho jaati hain,33,,76.0,50.0,132.0,,99.0,smoker,
+OPD-LYMO6WYL,RF_RESP_DISTRESS,2,2,"2 din se saans tez tez le rahi hai aur saans lete waqt pasliyan andar ja rahi hain, kuch bhi nahi pee rahi, temperature hai, khansi hai",2,,,,140.0,100.6,90.0,,
+OPD-LYMO6WYL,RF_CHILD_DANGER_SIGNS,2,2,"2 din se saans tez tez le rahi hai aur saans lete waqt pasliyan andar ja rahi hain, kuch bhi nahi pee rahi, temperature hai, khansi hai",2,,,,140.0,100.6,90.0,,
+OPD-ZLM782K0,RF_PREGNANCY_BLEEDING,2,4,"I have spotting and bleeding, pregnant, lower tummy pain, 4 months pregnant",28,,100.0,60.0,92.0,36.7,99.0,0,
+OPD-ZRM16LL9,RF_CHILD_DANGER_SIGNS,1,2,"C/O my girl convulsing now, not stopping",4,,,,135.0,36.9,89.0,,
+OPD-EN3VGODC,RF_ACUTE_PSYCHOSIS_AGITATION,2,4,"7 din se awaazein sunai deti hain, cheekh raha hai aur raat bhar neend nahi aati",19,,,,96.0,36.8,100.0,none,
+OPD-PGZ9T98G,RF_CHILD_DANGER_SIGNS,2,4,"en ponnukku vayitru pokku appuram kann kzhi vizhundhuruchu, konjam paarunga",0,7.0,90.0,60.0,150.0,37.6,99.0,,koi dawai nahi
+OPD-PGZ9T98G,RF_SEVERE_DEHYDRATION,2,4,"en ponnukku vayitru pokku appuram kann kzhi vizhundhuruchu, konjam paarunga",0,7.0,90.0,60.0,150.0,37.6,99.0,,koi dawai nahi
+OPD-EVUOKAUB,RF_RESP_DISTRESS,2,2,"very breathless, struggling to breathe and wheezing, coughing",57,,110.0,70.0,96.0,37.2,90.0,,Asthachand inhaler
+OPD-KDPGXS2E,RF_CHEST_PAIN_CARDIAC,2,4,"papa ko weakness hai, thanda pasina aa raha hai, saans lene mein dikkat hai aur ulti ho rahi hai",61,,190.0,120.0,82.0,36.8,100.0,diabetes;high BP,no medicine
+OPD-ECAU9ZTY,RF_SEIZURE,2,3,"Doctor child has hih temperature and jerking of hands and legs, talking irrelevant, nausea and vomiting",7,,,,128.0,39.1,100.0,,
+OPD-ECAU9ZTY,RF_MENINGITIS_SIGNS,2,3,"Doctor child has hih temperature and jerking of hands and legs, talking irrelevant, nausea and vomiting",7,,,,128.0,39.1,100.0,,
+OPD-ECAU9ZTY,RF_ALTERED_SENSORIUM,2,3,"Doctor child has hih temperature and jerking of hands and legs, talking irrelevant, nausea and vomiting",7,,,,128.0,39.1,100.0,,
+OPD-FKUW9QIS,RF_CHEST_PAIN_CARDIAC,2,4,heavy feeling in centre of chest and pain spreading to back and left shoulder + profuse sweating,48,,,,105.0,36.9,99.0,diabetic,Glucochand-G1
+OPD-06JLV3EU,RF_MENINGITIS_SIGNS,2,2,"mere bete ko 2 din se taap hai, jhatke aaye the aur behki behki baatein kar raha h, sar mein dard rehta hai, jee machal raha hai, ulti",5,,,,127.0,,100.0,,
+OPD-06JLV3EU,RF_ALTERED_SENSORIUM,2,2,"mere bete ko 2 din se taap hai, jhatke aaye the aur behki behki baatein kar raha h, sar mein dard rehta hai, jee machal raha hai, ulti",5,,,,127.0,,100.0,,
+OPD-4MGZWOJB,RF_CHEST_PAIN_CARDIAC,2,5,"patient has slight uneasiness since 4 hours. gas problemmmm + vomitings, dizziness, nthng serious i think",67,,130.0,90.0,91.0,36.7,99.0,sugar ki bimari;BP ki bimari,Glucochand 500 + amlodipine 5mg OD
+OPD-XBJHDMMI,RF_SEPSIS_SIGNS,2,3,majhya navryala 1 divsapasun tqap yetoy aani on chemotherapy for cancer,41,,160.0,98.0,128.0,39.1,99.0,diabetes + BP ki bimari,Glucochand-G1; BP ki goli
+OPD-I9XD2808,RF_RESP_DISTRESS,2,2,"saans tez chal rahi hai, saans lete samay pasliyan andar dhans rahi hain, maa ka doodh nahi peeeee raha, bukhar aa raha hai",4,,,,151.0,38.9,,nil,-
+OPD-I9XD2808,RF_CHILD_DANGER_SIGNS,2,2,"saans tez chal rahi hai, saans lete samay pasliyan andar dhans rahi hain, maa ka doodh nahi peeeee raha, bukhar aa raha hai",4,,,,151.0,38.9,,nil,-
+OPD-EWNM5X0N,RF_SEVERE_BLEEDING,2,3,"ninna raatri nunchi raktam vaanthi ayyindi, kallu tirugutunnayi",58,,,,112.0,36.9,99.0,"smoker, alcoholic",
+OPD-U6GUWOCA,RF_TESTICULAR_TORSION,2,4,"6 ghante se andkosh mein achanak bahut tez dard, door gaon se aaye hain",13,,,,91.0,,100.0,,
+OPD-CQGMNC8R,RF_ACUTE_PSYCHOSIS_AGITATION,2,4,"awaazein sunai deti hain, cheekh raha hai aur neend nahi aati",19,,146.0,84.0,96.0,,100.0,,
+OPD-Z2DX4MOP,RF_CHEST_PAIN_CARDIAC,2,4,"Madam I have slight pain in chest x 6 hours, breathing difficulty. pain going to jaw. can manage, have to go to work",36,,122.0,80.0,82.0,37.1,96.0,sugar,Glucochand-G1
+OPD-7ZKJ74U9,RF_CHILD_DANGER_SIGNS,2,2,"sir bachchi ko 3 din se dast lag gaye hain, bilkul sust padi hai aur doodh nahi pee rahi",0,10.0,80.0,40.0,162.0,37.6,100.0,,
+OPD-7ZKJ74U9,RF_SEVERE_DEHYDRATION,2,2,"sir bachchi ko 3 din se dast lag gaye hain, bilkul sust padi hai aur doodh nahi pee rahi",0,10.0,80.0,40.0,162.0,37.6,100.0,,
+OPD-3WZBVJUJ,RF_SEPSIS_SIGNS,2,3,"inko bukhar h, kamzori hai aur peshab bahut kam ho raha hai",66,,136.0,80.0,126.0,39.1,98.0,,amlodipine 5mg OD
+OPD-IJIS1L44,RF_CHEST_PAIN_CARDIAC,2,5,"AAJ SUBAH SE PET MEIN GAS HAI, PASINA AA RAHA HAI AUR DIZZINESS HAI. DOOR GAON SE AAYE HAIN",80,,150.0,98.0,74.0,37.0,100.0,HTN;k/c/o DM;knee arthritis,Glucochand-G1
+OPD-OWF43LLI,RF_DENGUE_WARNING,1,1,"MERI PATNI KO 4 DIN SE BUKHAR HAIN, HAATH PAIR THANDE PAD GAYE HAIN, PET DUKH RAHA HAI",30,,70.0,54.0,124.0,37.7,99.0,,koi dawai nahi
+OPD-OWF43LLI,RF_SEPSIS_SIGNS,1,1,"MERI PATNI KO 4 DIN SE BUKHAR HAIN, HAATH PAIR THANDE PAD GAYE HAIN, PET DUKH RAHA HAI",30,,70.0,54.0,124.0,37.7,99.0,,koi dawai nahi
+OPD-2QYBE35I,RF_DENGUE_WARNING,1,1,"inko 6 din se badan garam hai, bukhar hai aur haath pair thande pad gaye han, jo bhi khaye ulti ho jaati hai",22,,70.0,52.0,131.0,36.7,98.0,nil,
+OPD-2QYBE35I,RF_SEPSIS_SIGNS,1,1,"inko 6 din se badan garam hai, bukhar hai aur haath pair thande pad gaye han, jo bhi khaye ulti ho jaati hai",22,,70.0,52.0,131.0,36.7,98.0,nil,
+OPD-ALPUF35K,RF_CHEST_PAIN_CARDIAC,2,4,"humko chhe ghante se ghabrahat ho rahi hai, khatti dakaarein aa rahi hain, thakan rehti hai",55,,162.0,108.0,94.0,36.9,,hypertension + madhumeh,BP ki goli
+OPD-4E6WAESN,RF_ACUTE_ABDOMEN,2,4,"bhaiya do mahine se mahina nahi aaya aur pedu mein ek taraf bahut tez dard aur pet se hoon, neeche se khoon jaa raha h, bahut buri halat hai",29,,100.0,60.0,108.0,3.67,100.0,no known illness,
+OPD-4E6WAESN,RF_PREGNANCY_BLEEDING,2,4,"bhaiya do mahine se mahina nahi aaya aur pedu mein ek taraf bahut tez dard aur pet se hoon, neeche se khoon jaa raha h, bahut buri halat hai",29,,100.0,60.0,108.0,3.67,100.0,no known illness,
+OPD-B90B31X3,RF_TRAUMA_MAJOR,2,4,"hit by truck at high speed, injuries at many places 4 hours back and leg bent after fall, cannot stand. cut on head, bleeding less after pressing",40,,112.0,70.0,77.0,36.8,98.0,,
+OPD-AH442YWZ,RF_DKA_SIGNS,2,4,"kal se sugar wale hain, pet dard aur bahut kamzori, kamzori lag rahi hain, ultiyan ho rahi hain",22,,100.0,64.0,103.0,,99.0,diabetes;smoking 20/day,insulin 20 units morning
+OPD-HTNOQ8RG,RF_CHILD_DANGER_SIGNS,2,2,"majhya mulila jhatke aale hote, tevhapasun sust aahe",4,,100.0,70.0,144.0,39.3,99.0,no known illness,
+OPD-HTNOQ8RG,RF_ALTERED_SENSORIUM,2,2,"majhya mulila jhatke aale hote, tevhapasun sust aahe",4,,100.0,70.0,144.0,39.3,99.0,no known illness,
+OPD-YMCK9XM1,RF_DENGUE_WARNING,2,4,humko chaar din se bukharrr aa raha h aur masoodon se khoon aata hai!!,36,,110.0,70.0,76.0,37.5,96.0,,
+OPD-R3552SGF,RF_SUICIDAL,2,4,"मैंने ब्लेड से कलाई काट ली, नींद नहीं आती",22,,108.0,70.0,70.0,37.0,100.0,,
+OPD-O93NYSAA,RF_CHILD_DANGER_SIGNS,2,4,"baby ko dast lag gaye hain, paani bhi nahi pee rahi, ultiyan ho rahi hain",2,,,,159.0,,98.0,,pain killer from medical store
+OPD-O93NYSAA,RF_SEVERE_DEHYDRATION,2,4,"baby ko dast lag gaye hain, paani bhi nahi pee rahi, ultiyan ho rahi hain",2,,,,159.0,,98.0,,pain killer from medical store
+OPD-NTH0ZC4U,RF_CHEST_PAIN_CARDIAC,2,4,"इनको सुबह से थकान रहती है, बहुत पसीना आ रहा है और साँस लेने में दिक्कत है",70,,160.0,100.0,89.0,36.8,100.0,thyroid;k/c/o HTN;sugar ki bimari,metformin+glimepiride + amlodipine 5mg OD + Thyrochand 75
+OPD-0M2RB622,RF_TRAUMA_MAJOR,2,2,"ye bathroom mein gir gaya, sar pe chot lwgi, behosh ho gaya tha, tension ho rahi tni isliye aaye",8,,,,,36.9,99.0,,
+OPD-EZSZUI9H,RF_RESP_DISTRESS,2,2,12 gantala nunchi asalu shwasa aadatledu inka dagggu undi,80,,150.0,90.0,97.0,36.9,90.0,"allergy wali saans, k/c/o HTN, dama","Asthachand inhaler, inhaler, telmisartan 40"
+OPD-5FFDYOBX,RF_STROKE_SIGNS,2,ABSTAIN,same,65,,,,,,98.0,"BP patient, T2DM",Glucochand 500 + Telmichand-40
+OPD-8XWQA5PE,RF_PREGNANCY_BLEEDING,2,4,"i have spotting and bleeding, pregnant and pregnancy 5 months",23,,112.0,70.0,96.0,36.8,100.0,0,iron + calcium
+OPD-G9I3F2S5,RF_STROKE_SIGNS,1,4,"achanak majhi bayko shuddh nahi, eka bajucha haat paay chalat nahi!!",52,,206.0,110.0,81.0,37.1,99.0,high BP,
+OPD-G9I3F2S5,RF_ALTERED_SENSORIUM,1,4,"achanak majhi bayko shuddh nahi, eka bajucha haat paay chalat nahi!!",52,,206.0,110.0,81.0,37.1,99.0,high BP,
+OPD-SAIN69R3,RF_RESP_DISTRESS,1,4,"majhya bahinila sap chavla, papnya padtat, shws gheta yet nahi",43,,120.0,70.0,87.0,36.8,,DM2,Glucochand 500
+OPD-SAIN69R3,RF_SNAKEBITE,1,4,"majhya bahinila sap chavla, papnya padtat, shws gheta yet nahi",43,,120.0,70.0,87.0,36.8,,DM2,Glucochand 500
+OPD-SOPI8J5J,RF_SCORPION_STING,2,4,"humko 2 ghante pehle bichhhoo ne kaata, haath pair thande, pasina pasina, thanda pasina aa raha hai",20,,130.0,80.0,79.0,37.0,100.0,,-
+OPD-FCPTZH6I,RF_CHILD_DANGER_SIGNS,2,2,"isko kal se patle dast ho rahe, aankhen andar dhans gayi hain, feed nhi le rahi aur peshab bahut kam aa raha h",2,,88.0,54.0,164.0,37.7,96.0,,
+OPD-FCPTZH6I,RF_SEVERE_DEHYDRATION,2,2,"isko kal se patle dast ho rahe, aankhen andar dhans gayi hain, feed nhi le rahi aur peshab bahut kam aa raha h",2,,88.0,54.0,164.0,37.7,96.0,,
+OPD-M0D6FUBK,RF_RESP_DISTRESS,2,2,complains of breathing very fast x 4d. lower chest sucking in whiel breathing. not taking feeds. dry cough!!!,0,7.0,90.0,50.0,176.0,39.2,90.0,koi nahi,PCM 650
+OPD-M0D6FUBK,RF_CHILD_DANGER_SIGNS,2,2,complains of breathing very fast x 4d. lower chest sucking in whiel breathing. not taking feeds. dry cough!!!,0,7.0,90.0,50.0,176.0,39.2,90.0,koi nahi,PCM 650
+OPD-0WDN8WRY,RF_DENGUE_WARNING,2,4,"mereko 4 din se bukhar hai aur jo bhi khaye ulti ho jaati hai, badan dard hai - bahut buri halat hai",13,,110.0,70.0,108.0,38.2,98.0,,no medicine
+OPD-70SRM1DE,RF_DENGUE_WARNING,2,4,"bachche ko 3 din se fever aa raha hai aur pet mein dard hai, door gaon se aaye hain",5,,,,120.0,37.9,99.0,,
+OPD-NIA62LVQ,RF_ALTERED_SENSORIUM,2,2,my brother had convulsions since today morning sleepy since the fit,19,,130.0,80.0,90.0,,97.0,,
+OPD-BY6RQUZS,RF_SUICIDAL,2,2,"ghar mein jhagda hua tha uske baad, inhone bahut saari goliyan kha li",32,,118.0,70.0,76.0,37.0,99.0,,
+OPD-WVU8A8WR,RF_PREGNANCY_BLEEDING,1,1,??,33,,76.0,40.0,120.0,,97.0,,iron + calcium
+OPD-VQGQ16TD,RF_ACUTE_ABDOMEN,2,2,"period missed since 6 weeks. severe pain one side of lower tummy + bleeding in pregnancy, nothing serious i think",23,,110.0,70.0,92.0,36.4,97.0,,
+OPD-02WHGN7C,RF_REDUCED_FETAL_MOVEMENT,2,4,pet mein bachcha hil nahi raha kal se aur 8 mahine ka pet hai,23,,100.0,68.0,88.0,37.2,99.0,no known illness,iron + calcium
+OPD-50OXV5EQ,RF_DKA_SIGNS,2,4,"diabwtic, stomach pain and very weak from 2 days",45,,120.0,76.0,,37.1,100.0,DM2,"glimepiride 1mg, insulin pen"
+OPD-2N1LKNUR,RF_CHILD_DANGER_SIGNS,2,4,child has loose motionssss and very dull and sleepy and vomiting,3,,,,117.0,99.1,99.0,-,
+OPD-2N1LKNUR,RF_SEVERE_DEHYDRATION,2,4,child has loose motionssss and very dull and sleepy and vomiting,3,,,,117.0,99.1,99.0,-,
+OPD-ILQCQHIA,RF_ANAPHYLAXIS,2,4,"doctor sahab bachchi ka chehra aur hont sooj gaye hain, shaeer par pitti uchhal aayi hai",3,,,,120.0,36.7,,,no medicine
+OPD-I2WEN5LJ,RF_SEVERE_DEHYDRATION,2,2,mujhe 10-12 baar dast ho chuke aurrr peshab bahut kam aa raha hai weakness hai aur ultiyan ho rahi hain,55,,90.0,50.0,98.0,36.6,100.0,,-
+OPD-XQHV6JDZ,RF_CHEST_PAIN_CARDIAC,2,ABSTAIN,.,80,,,,,,98.0,asthma + DM2,saans wala pump + Glucochand-G1
+OPD-284UM2TN,RF_ACUTE_ABDOMEN,2,4,"stomach pain so bad, cannot even move for 2 days, vomitings",35,,108.0,64.0,96.0,37.4,99.0,,
+OPD-T8UD9N7Q,RF_PREGNANCY_BLEEDING,2,4,🙏🙏 spotting adn bleeding pregnant,29,,120.0,74.0,106.0,37.0,99.0,,iron + calcium
+OPD-6BQARTNW,RF_ACUTE_ABDOMEN,2,4,mereko pet patthar jaisa salht ho gaya,61,,120.0,78.0,91.0,37.1,99.0,,
+OPD-WHACJQR8,RF_CHILD_DANGER_SIGNS,1,2,10 minute se jhatke chal rahe,2,,,,135.0,37.2,93.0,seizure disorder,mirgi ki dawai
+OPD-GSHDY8RC,RF_SUICIDAL,1,2,"GHAR MEIN JHAGDA HUA THA USKE BAAD, 3 GHANTE PEHLE BEHEN NE KEEDE MAARNE KI DAWAI PEE LI, MUNH SE JHAAG AA RAHA HAI",23,,120.0,80.0,60.0,37.1,93.0,,
+OPD-V9ZI5NSD,RF_CHILD_DANGER_SIGNS,2,4,"ISKO 3 DIN SE PATLE DAST HO RAHE, PAANI BHI NAHI PEE RAHA AUR FEED NHI LE RAHA, ULTI HO RAHI HAI",0,7.0,,,154.0,37.5,100.0,koi nahi,
+OPD-V9ZI5NSD,RF_SEVERE_DEHYDRATION,2,4,"ISKO 3 DIN SE PATLE DAST HO RAHE, PAANI BHI NAHI PEE RAHA AUR FEED NHI LE RAHA, ULTI HO RAHI HAI",0,7.0,,,154.0,37.5,100.0,koi nahi,
+OPD-U0JSSF69,RF_CHEST_PAIN_CARDIAC,2,5,"mujhe 9 ghante se pet mein gas hain aur pasina aa raha hai, dizziness hai",70,,168.0,110.0,79.0,36.9,100.0,k/c/o DM + HTN,glimepiride 1mg
+OPD-ZUQYAH3I,RF_SEPSIS_SIGNS,2,3,"my husband has bldy hot, fever for 3 days. drowsy but answers when called",74,,100.0,64.0,,39.4,97.0,sugar,nil
+OPD-ZUQYAH3I,RF_ALTERED_SENSORIUM,2,3,"my husband has bldy hot, fever for 3 days. drowsy but answers when called",74,,100.0,64.0,,39.4,97.0,sugar,nil
+OPD-UAQHVWE9,RF_ACUTE_ABDOMEN,2,4,"doctor sahab humko kal se pet bohot tight aur phula hua hai, bahut dard, ulti ho rahi hai",35,,130.0,76.0,103.0,37.8,97.0,nothing,
+OPD-NX6BEAEV,RF_ECLAMPSIA_SIGNS,2,2,"sir mereko 2 din se sar mein dard hai, aankhon se saaf nahi dikh raha, vomiting ho rahi hai",26,,190.0,110.0,91.0,37.1,999.0,,iron goli
+OPD-GODKBGWH,RF_DENGUE_WARNING,2,4,"bahu ko 6 din se temperature hai, stomach pain hai, chakkar aa raha hai aur body mein jaan nahi",52,,120.0,70.0,88.0,37.3,98.0,joint pain purana,calcium tablet
+OPD-H5DQYBBY,RF_SEVERE_DEHYDRATION,2,2,"mujhe das baarah baar dast ho chuke hain, peshab bahut kam ho raha hai, ulti",35,,80.0,60.0,91.0,36.9,99.0,no,-
+OPD-BNENAX0L,RF_CHILD_DANGER_SIGNS,2,2,"बच्चे को कल रात से बुखार आ रहा है, कुछ भी नहीं पी रहा",0,2.0,,,172.0,38.8,100.0,koi nahi,koi dawai nahi
+OPD-YKQL3VNE,RF_SEPSIS_SIGNS,2,4,docgor sahab merkeo 1 din se bukhar aa raha hai cancer ka ilaaj chal raha hai chemo thakan rehti hai !!,50,,,,88.0,,98.0,smoker;breast cancer chemo chal rahi,ondansetron
+OPD-9D4HL2WQ,RF_PREGNANCY_BLEEDING,2,4,"spotting and bleeding, pregnant + pain in lower abdomen. pregnancy 8 months",24,,102.0,70.0,,37.0,100.0,no,
+OPD-ZG4UWGYE,RF_CHEST_PAIN_CARDIAC,2,4,shokal theke bke byatha khub ghaam hochhe,58,,136.0,88.0,88.0,36.8,97.0,,
+OPD-N725HBM6,RF_RESP_DISTRESS,2,3,doctor se milna hai,1,16.0,,,144.0,38.5,92.0,nothing,
+OPD-N725HBM6,RF_CHILD_DANGER_SIGNS,2,3,doctor se milna hai,1,16.0,,,144.0,38.5,92.0,nothing,
+OPD-L5ZY88RG,RF_RESP_DISTRESS,2,2,aadha ghanta pehle khaate samay gale mein kuch atak gaya. isliye dikhane aaye hain,4,,,,118.0,36.8,90.0,,none
+OPD-MEQ48DQM,RF_RESP_DISTRESS,2,2,"6 ghante se bol bhi nahi pa raha, saans phool rahi hai, khansi hai",41,,110.0,70.0,104.0,36.5,90.0,"purani khansi, allergy wali saans","salbutamol inhaler, nebuliser at home"
+OPD-KWQH4AIX,RF_SNAKEBITE,2,4,"snnake bite 6 hours back + leg swelling and pain where bitten, gums bleeding??",55,,,,75.0,36.6,97.0,bp high,telmisartan 40
+OPD-SN6RYK9G,RF_SEVERE_BLEEDING,2,4,I am having fresh blood coming with cough again and again since morning,66,,130.0,80.0,105.0,36.8,95.0,on ATT;gathiya;diabetic,calcium tablet;HRZE
+OPD-YDP0ZVAE,RF_RESP_DISTRESS,2,2,"didi 4 din dhore taratari shash nichchhe aarrr shash nile buk bhetore dhuke jachhe, dudh khachhe na, gaa gorom, jor, kashi hochhe",4,,,,140.0,38.4,90.0,,PCM 650
+OPD-YDP0ZVAE,RF_CHILD_DANGER_SIGNS,2,2,"didi 4 din dhore taratari shash nichchhe aarrr shash nile buk bhetore dhuke jachhe, dudh khachhe na, gaa gorom, jor, kashi hochhe",4,,,,140.0,38.4,90.0,,PCM 650
+OPD-Z4CXJZKR,RF_SEVERE_BLEEDING,1,1,mere pati 2 ghante pehle motorcycle se gir gaye aur khoon ruk nhi raha,42,,76.0,40.0,114.0,36.9,100.0,HTN,
+OPD-Z4CXJZKR,RF_TRAUMA_MAJOR,1,1,mere pati 2 ghante pehle motorcycle se gir gaye aur khoon ruk nhi raha,42,,76.0,40.0,114.0,36.9,100.0,HTN,
+OPD-4HAR50V2,RF_CHEST_PAIN_CARDIAC,2,4,podduna nunchi gunde noppi ga undi ayasam ga undi chala ekkuva ga undi twaraga choodandi,36,,160.0,110.0,88.0,37.0,99.0,DM + BP,glimepiride 1mg; BP ki goli; ORS
+OPD-LSE1CQ52,RF_SEPSIS_SIGNS,2,3,"maa ko teen din se bukhar aa rhaa hai, ajeeb baatein kar rahi hai, ghareloo upay kiye, fark nai pada??",61,,120.0,70.0,124.0,39.5,98.0,,
+OPD-LSE1CQ52,RF_ALTERED_SENSORIUM,2,3,"maa ko teen din se bukhar aa rhaa hai, ajeeb baatein kar rahi hai, ghareloo upay kiye, fark nai pada??",61,,120.0,70.0,124.0,39.5,98.0,,
+OPD-RA6QY6GT,RF_DENGUE_WARNING,2,4,मुझे 5 दिन से बुखार आ रहा है और बार-बार उल्टी हो रही है और पूरे शरीर में दर्द है,57,,108.0,70.0,103.0,37.5,99.0,IHD,clopidogrel 75
+OPD-YNMO66FO,RF_ALTERED_SENSORIUM,2,2,"bhai ko aaj subah se jhatke aaye the, uske baad se sust hai. kaam pe jaana hai jaldi",30,,120.0,68.0,88.0,36.9,,nil,levetiracetam 500
+OPD-6I8TU5N8,RF_DENGUE_WARNING,2,4,"humko 6 din se bukhar hai, masoodon se khoon aa raha hai",57,,110.0,70.0,92.0,38.1,98.0,,desi dawai
+OPD-35NVIMSW,RF_HYPOGLYCAEMIA,2,4,shaking and sweating after insulin from morning. kindly see,49,,0.0,0.0,,36.9,98.0,madhumeh + bronchial asthma,budesonide inhaler + Glucochand-G1
+OPD-JI4Y8XN9,RF_CHILD_DANGER_SIGNS,2,2,"बच्ची को 3 दिन से दस्त हो रहे हैं और आँखें धँस गई हैं, पेशाब बहुत कम आ रहा है",2,,,,168.0,37.7,99.0,,
+OPD-JI4Y8XN9,RF_SEVERE_DEHYDRATION,2,2,"बच्ची को 3 दिन से दस्त हो रहे हैं और आँखें धँस गई हैं, पेशाब बहुत कम आ रहा है",2,,,,168.0,37.7,99.0,,
+OPD-F7E8BM9K,RF_RESP_DISTRESS,2,2,"raat se bol bhi nai pa rahi, saans phool rahi hai, chhati mein ghar ghar, cough hai",53,,130.0,90.0,113.0,36.7,90.0,bronchial asthma; chronic bronchitis,"pump, nebuliser at home"
+OPD-POQK7ZZO,RF_DENGUE_WARNING,2,4,"mild high temperature from 6 days + gums bledeing, not much, small problem only",39,,120.0,80.0,76.0,38.0,,no known illness,
+OPD-SQ5ABSGF,RF_CHEST_PAIN_CARDIAC,2,4,I am having chest tightness x 1 hour. vomitings + profuse sweating,78,,150.0,100.0,96.0,36.7,99.0,smoking 20/day; diabetic,sugar ki goli
+OPD-1D1FMPA0,RF_CHEST_PAIN_CARDIAC,2,5,"inko subah se bechaini hai, pet mein gas hai, dizziness hai, thakan hai",60,,140.0,90.0,93.0,36.6,99.0,sugar;HTN,"sugar ki goli, BP tablet subah"
+OPD-NIDYP2V0,RF_MENINGITIS_SIGNS,2,2,complains of child has feverish feeling. cannot bend neck,9,,100.0,64.0,128.0,39.2,100.0,,white tablet morning
+OPD-KSHO3XMY,RF_TESTICULAR_TORSION,2,4,"isko andkosh mein achanakkkk bahut tez dard, tension ho rahi thi isliye aaye",13,,120.0,76.0,95.0,368.0,,0,don't know name
+OPD-XTISXN0G,RF_DENGUE_WARNING,2,4,"babar 3 din dhore ektu gaa gorom, jor aar ja khachhe sob bomi hoye jachhe, gaye byatha aar durbol lagchhe aar matha ghurchhe. grwm thheke eshechhi, tamon kichhu na",70,,130.0,80.0,104.0,37.8,102.0,nothing,
+OPD-1WT2X5SE,RF_CHEST_PAIN_CARDIAC,2,4,"humko aaj subah se seene mein jakdan h, thanda pasina chhoot raha hai",40,,134.0,90.0,85.0,36.6,100.0,smoking 20/day;diabetic,metformin 500 BD
+OPD-OB49GK8K,RF_DENGUE_WARNING,1,1,"mereko fever aa raha hai, badan thanda pad raha hai aur baar baar ulti ho rahi hai, peshab bahut kam aa raha hai",12,,70.0,50.0,132.0,37.4,100.0,no known illness,koi dawai nahi
+OPD-OB49GK8K,RF_SEPSIS_SIGNS,1,1,"mereko fever aa raha hai, badan thanda pad raha hai aur baar baar ulti ho rahi hai, peshab bahut kam aa raha hai",12,,70.0,50.0,132.0,37.4,100.0,no known illness,koi dawai nahi
+OPD-0VLTO3QZ,RF_CHEST_PAIN_CARDIAC,2,5,"naaku kangaru ga undi ika gas trouble undi, kallu tirugutunnayi inka aayasam ga undi",65,,170.0,102.0,85.0,36.9,97.0,hypertension + DM2,sugar ki goli;Tab Amlochand 5
+OPD-NY7NF3AK,RF_PREGNANCY_BLEEDING,2,4,OPD,24,,110.0,70.0,90.0,37.0,98.0,,IFA tablets
+OPD-ZGSWEALB,RF_CHEST_PAIN_CARDIAC,2,4,"मुझे सुबह से सीने में जलन है, बहुत पसीना आ रहा है, चक्कर आ रहे हैं",67,,,,104.0,36.8,100.0,DM2;BP ki bimari;beedi peete hain,"metformin 500 BD, BP ki goli"
+OPD-9D3PS0R3,RF_ACUTE_ABDOMEN,2,5,"stomach pain so bad, cannot even move for 16 hours, took medicine from chemistttt, no relief - unbearable, please see fast",46,,110.0,76.0,105.0,37.6,98.0,DM,glimepiride 1mg
+OPD-H8EEQUWT,RF_DENGUE_WARNING,2,4,"humko 3 din se bukhar chadh raha h, stomach pain hai aur laal daane nikle hain",35,,102.0,70.0,,37.9,98.0,,koi dawai nahi
+OPD-HXDRSC9O,RF_MENINGITIS_SIGNS,2,2,bachche ko 1 din se temperature hai fits aaye d aur neend mein hai bulane par halka jawab,8,,,,121.0,38.6,98.0,,
+OPD-HXDRSC9O,RF_ALTERED_SENSORIUM,2,2,bachche ko 1 din se temperature hai fits aaye d aur neend mein hai bulane par halka jawab,8,,,,121.0,38.6,98.0,,
+OPD-7P17LEAF,RF_DENGUE_WARNING,2,4,doctor saab mujhe 5 din se bukhar aa raha hai aur masoodon se khoon aata hai aur naak se khoon aa raha hai,76,,110.0,72.0,100.0,,100.0,0,
+OPD-L5FS6FYC,RF_ECLAMPSIA_SIGNS,2,2,"mujhe 1 dkn se sar bhaari hai aur pet ke upar dard, dhundhla dikhta hai aur munh aur pair pe sujan",18,,170.0,120.0,86.0,36.9,100.0,,calcium
+OPD-C7EZH1ZB,RF_SEVERE_BLEEDING,2,4,inko aaj subah se khaansi ke saath bhot khoon aaya vajan ghat gaya hai,73,,150.0,90.0,103.0,37.3,95.0,on ATT,ATT
+OPD-BS7GM49H,RF_SUICIDAL,2,2,"main 1 hafte se blade se haath ki nas kaat li, raat bhar neend nahin aati",48,,130.0,80.0,100.0,36.7,85.0,,Tab Amlochand 5
+OPD-5PP6UJAO,RF_STROKE_SIGNS,2,4,"माँ को 4 घंटे से एक तरफ़ का हाथ-पैर नहीं चल रहा, सहन नहीं हो रहा",58,,192.0,100.0,70.0,37.0,99.0,HTN,paracetamol
+OPD-C5KSKV2Y,RF_SUICIDAL,2,4,"cut own wrist with blade aani jhop yet nahi, khup tras hotoy, lavkar bagha",18,,110.0,70.0,72.0,97.9,100.0,,none
+OPD-044F9ZBS,RF_DENGUE_WARNING,2,4,amar 5 din dhore jor hoyeche aar pet byatha,54,,130.0,80.0,,37.4,100.0,knee arthritis,painkiller
+OPD-5EOUSE2K,RF_RESP_DISTRESS,2,3,cannot speak full sentence due to breathlessness and whistling sound in chest and coughing !!,37,,120.0,74.0,117.0,37.2,,allergy wali saans,pump
+OPD-SEPIKWAJ,RF_RESP_DISTRESS,2,2,"asalu shwasa aadatledu, daggu undi",80,,,,88.0,37.0,90.0,chronic bronchitis;hypothyroid,nebuliser at home + thyroxine 50mcg + PCM 650
+OPD-17ECEMD9,RF_SUICIDAL,2,2,"intlo godava ayyaka, consumed insecticide inka vaanthulu",24,,122.0,80.0,56.0,37.0,,,
+OPD-CN9RX42D,RF_RESP_DISTRESS,1,2,my wife bitten by snake on leg 8 hours ago cannot open eyes properly anddd vry breathless struggling to breathe,21,,100.0,60.0,99.0,36.8,86.0,,white tablet morning
+OPD-G9PRY78C,RF_SUICIDAL,1,1,"ghar mein jhagda ha tha uske baad, 2 ghante pehle bete ne keede maarne ki dawai pee li, aankh nai khol raha, behosh",35,,130.0,90.0,58.0,36.6,82.0,-,
+OPD-J1HUIBJ6,RF_TRAUMA_MAJOR,2,2,"भाई को सुबह से झटके आए थे, सिर में चोट लगी, उल्टी हो रही है, बस दवाई दे दो",45,,126.0,80.0,92.0,98.1,100.0,seizure disorder,mirgi ki dawai
+OPD-A6K95A0Z,RF_DENGUE_WARNING,2,4,"child has body hot, fever from 3 days, gums bleeding, tried home remedy, no use",6,,,,112.0,37.9,100.0,,
+OPD-H8E7ILA1,RF_CHEST_PAIN_CARDIAC,2,3,Sir pls pain in chest nausea and vomiting,55,,148.0,88.0,115.0,,97.0,HTN,amlodipine 5mg OD
+OPD-NQJR3T7D,RF_POISONING,2,3,"sprya karte hue dawai munh pe pad gayi, isko ultiyan ho rahi hain, door gaon se aaye hain",20,,,,62.0,36.9,93.0,,no medicine
+OPD-6ATXL0QT,RF_CHEST_PAIN_CARDIAC,2,4,mujhe subah se seene mein jakdan hai aur dadr jabde tak jaata hai,75,,150.0,90.0,75.0,36.7,98.0,BP ki bimari;DM,"sugar ki goli, amlodipine 5mg OD"
+OPD-UXMYHK1N,RF_CHEST_PAIN_CARDIAC,2,4,"mujhe teen ghante se seene mein jalan hain, bahut pasina aa raha hai, ulti ho rahi hai aur kamzori hai",65,,176.0,114.0,63.0,36.5,96.0,HTN;beedi peete hain;sugar ki bimari,metformin 500 BD; Tab Amlochand 5
+OPD-MIFDIV6A,RF_CHILD_DANGER_SIGNS,2,2,"my son haad seizure attack 1 hour back, drowsy after that",2,,,,152.0,39.5,,,
+OPD-MIFDIV6A,RF_ALTERED_SENSORIUM,2,2,"my son haad seizure attack 1 hour back, drowsy after that",2,,,,152.0,39.5,,,
+OPD-FOW2FB4A,RF_CHILD_DANGER_SIGNS,2,2,isko thodi der pehle daura pada tua tab se sust padi hai taap hain !!,0,6.0,,,148.0,38.5,98.0,,
+OPD-FOW2FB4A,RF_ALTERED_SENSORIUM,2,2,isko thodi der pehle daura pada tua tab se sust padi hai taap hain !!,0,6.0,,,148.0,38.5,98.0,,
+OPD-MDZ2WR7C,RF_CHILD_DANGER_SIGNS,2,4,isko 2 din se dast lag gaye hain aankhen andar dhans gayi hain peshab bahut kam aa raha hai,4,,,,138.0,37.3,98.0,,
+OPD-MDZ2WR7C,RF_SEVERE_DEHYDRATION,2,4,isko 2 din se dast lag gaye hain aankhen andar dhans gayi hain peshab bahut kam aa raha hai,4,,,,138.0,37.3,98.0,,
+OPD-M6Y32FKQ,RF_CHEST_PAIN_CARDIAC,2,4,"madam mujhe 1 ghante se chhati mein bhaaripan hai, pasina pasina ho raha hoon, dard left haath mein ja raha hai",67,,130.0,70.0,70.0,36.7,100.0,diabetic + joint pain purana + angioplasty done 2022,"sugar ki goli, aspirin 75, desi dawai"
+OPD-J7VG35GG,RF_EYE_EMERGENCY,2,4,,11,,,,92.0,36.6,,,no medicine
+OPD-IGAQR6B5,RF_EYE_EMERGENCY,2,4,"humko thodi der pehle achanak ek aankh se dikhna band ho gaya aur eye flu ho gaya, tension ho rahi thi isliye aaye",44,,120.0,80.0,84.0,37.3,99.0,,
+OPD-Y4GP7WMG,RF_CHILD_DANGER_SIGNS,2,2,"bachche ko 2 din se dast lag gaye hain, paani bhi nahi pee raha",0,3.0,,,172.0,38.1,97.0,nothing,
+OPD-Y4GP7WMG,RF_SEVERE_DEHYDRATION,2,2,"bachche ko 2 din se dast lag gaye hain, paani bhi nahi pee raha",0,3.0,,,172.0,38.1,97.0,nothing,
+OPD-6YRJ34N2,RF_ACUTE_ABDOMEN,2,4,"mujhe pet phool gaya hai aur sakht hai, bahut dard, isliye dikhane aaye hain",35,,98.0,64.0,103.0,37.4,,,
+OPD-GXP9QLCS,RF_ECLAMPSIA_SIGNS,2,2,Sir pls head pain since morning + pain in upper stomach. seeing flashes of light and pregnancy 7 months,26,,160.0,120.0,78.0,36.9,100.0,,
+OPD-NRLUHDOR,RF_CHEST_PAIN_CARDIAC,2,4,C/O heavy feeking in centre of chest since morning + left hand also heavy,69,,134.0,80.0,96.0,36.6,100.0,no,
+OPD-D1SWN34O,RF_SEPSIS_SIGNS,2,3,patient has mild high temperature. tiredness annd no urine since morning. nothing serious i think,60,,96.0,62.0,125.0,39.3,100.0,arthritis + madhumeh,calcium tablet; Glucochand 500
+OPD-LADNDBNY,RF_CHEST_PAIN_CARDIAC,2,4,"mujhe subah se chhati mein bhaaripan hain, pasina pasina ho rahi hoon",80,,,,103.0,37.0,99.0,,sugar ki goli
+OPD-Y7YA11XS,RF_PREGNANCY_BLEEDING,2,4,prasav ke baad bahut khoon ja raha hai,24,,100.0,56.0,86.0,36.8,99.0,koi nahi,
+OPD-TO07GIIL,RF_RESP_DISTRESS,2,2,"bol bhi nahi pa rahe, saans phool rahi hai, khansi hai",52,,110.0,70.0,116.0,36.6,90.0,,
+OPD-R3YMVWOV,RF_CHILD_DANGER_SIGNS,1,2,fits going on since 10 min,3,,,,148.0,36.7,,,
+OPD-ZR2SHW0Q,RF_HEAT_STROKE,2,2,dhoop mein kaam kaar rahi thi aur ajeeb baatein kar rahi hai,26,,108.0,70.0,160.0,41.2,100.0,,
+OPD-ZR2SHW0Q,RF_ALTERED_SENSORIUM,2,2,dhoop mein kaam kaar rahi thi aur ajeeb baatein kar rahi hai,26,,108.0,70.0,160.0,41.2,100.0,,
+OPD-13O9T8UF,RF_CHILD_DANGER_SIGNS,2,4,"bachchi ko kal se loose motion ho rahe hain, bilkul sust padi hai, ulti ho rahi hai",4,,,,,37.2,100.0,0,paracetamol
+OPD-13O9T8UF,RF_SEVERE_DEHYDRATION,2,4,"bachchi ko kal se loose motion ho rahe hain, bilkul sust padi hai, ulti ho rahi hai",4,,,,,37.2,100.0,0,paracetamol
+OPD-QIZ0INHI,RF_RESP_DISTRESS,1,1,"bhai ko 2 ghante pehle saanp ne kaata hai aur aankhen band ho raahi hainnnn, saans nahin le pa raha",30,,130.0,80.0,,,84.0,,
+OPD-PWDBOR6J,RF_SEVERE_BLEEDING,2,3,fresh blood coming with cough again and again + tb treatment going on,69,,96.0,60.0,92.0,36.9,93.0,sugar ki bimari;TB 2 mahine se;COPD;arthritis,"nebuliser at home, Glucochand 500, HRZE"
+OPD-BF582A65,RF_HYPOGLYCAEMIA,1,2,"sir took sugar tablet and skipped food, now shaky from morning, confused since morning. can manage, have to go to work!!!",77,,150.0,92.0,78.0,37.0,100.0,HTN,"Glucochand 500, insulin injection"
+OPD-ACCQ8W3X,RF_CHEST_PAIN_CARDIAC,2,4,inko aaj subah se seene pe pressure lag raha hai pasina pasina ho rahi hai,37,,,,96.0,36.8,100.0,,none
+OPD-VCNJ84MC,RF_SEVERE_BLEEDING,2,4,"mujhe kal raat se khoon ki uti hui hai, kaali latrine aa rahi hai",52,,130.0,86.0,87.0,36.9,100.0,,
+OPD-MUCJQNL1,RF_CHEST_PAIN_CARDIAC,2,4,10 ghante se khatti dakaarein aa rahi hain aur thanda pasina chhoot raha hain air ulti ho rahi h,80,,142.0,90.0,77.0,,100.0,hypothyroid;diabetic,glimepiride 1mg + Tab Amlochand 5 + Thyrochand 75
+OPD-VVLZW9NE,RF_RESP_DISTRESS,2,3,"4 naala moochu vidumbodhu nenju ulla pogudhu, paal kudikkala, irumal irukku",0,11.0,,,145.0,38.6,93.0,,koi dawai nahi
+OPD-VVLZW9NE,RF_CHILD_DANGER_SIGNS,2,3,"4 naala moochu vidumbodhu nenju ulla pogudhu, paal kudikkala, irumal irukku",0,11.0,,,145.0,38.6,93.0,,koi dawai nahi
+OPD-IHWPDC1F,RF_DKA_SIGNS,2,4,"sugar 500 aa rahi hai, ulti aur tez saans, ultiyan ho rahi hain aur kamzori lag rabi hai",35,,108.0,70.0,96.0,37.1,99.0,madhumeh,metformin+glimepiride; insulin injection
+OPD-Z5GXNGPJ,RF_CHILD_DANGER_SIGNS,2,2,"isko 2 din se dast ho rahe hain, aankhen dhans gayi hain",2,,,,172.0,37.8,99.0,nil,no medicine
+OPD-Z5GXNGPJ,RF_SEVERE_DEHYDRATION,2,2,"isko 2 din se dast ho rahe hain, aankhen dhans gayi hain",2,,,,172.0,37.8,99.0,nil,no medicine
+OPD-83Y9OFXE,RF_ACUTE_ABDOMEN,2,3,"2 mahine se mahina nahi aaaya, neeche pet mein ek taraf bahut tez dard, kaam pe jaana hai jaldi",31,,102.0,60.0,114.0,37.1,98.0,,IFA tablets
+OPD-5CZEQ44F,RF_POISONING,2,4,"chaar ghante pehle bachche ne galti se mitti ka teel pee liya, khaansi aa rahi hai",2,,,,124.0,97.9,96.0,,
+OPD-RXWTIFH0,RF_ECLAMPSIA_SIGNS,2,2,"mereko aaj subah se sar bhaari hai, aankhon se safa nahi dikh rahaaaa, ultiyan ho rahi hain...",18,,164.0,120.0,90.0,36.7,100.0,,calcium
+OPD-45DLEOQT,RF_HYPOGLYCAEMIA,2,4,khana nahi khaya sugar ki goli li,66,,116.0,80.0,67.0,37.0,94.0,smoking 20/day; k/c/o DM; smoker lungs weak,metformin 500 BD
+OPD-2C9U9LFN,RF_ACUTE_ABDOMEN,2,5,"humko pet phool gaya hai aur sakht h, bahut dard aur kal se latrine aur gas nahi nikal rahi",75,,140.0,92.0,96.0,,100.0,,metformin+glimepiride
+OPD-H7LVAGH0,RF_RESP_DISTRESS,2,2,"swallowed a coin, choking and coughing half hour back + coughing",1,16.0,,,132.0,37.0,90.0,,koi dawai nahi
+OPD-G39BS4D0,RF_ECLAMPSIA_SIGNS,2,2,"mereko headache hai, aankhon se saaf nahi dikh raha, munh aur pair pe sujan",26,,162.0,106.0,79.0,98.4,98.0,,calcium
+OPD-Y6FRU55U,RF_CHEST_PAIN_CARDIAC,2,5,"mujhe subah se ghabrahat aur bechaini, gas ban rahi hai, dizziness hai",78,,182.0,110.0,83.0,37.3,98.0,sugar ki bimari + HTN,"metformin+glimepiride, telmisartan 40"
+OPD-ISPKGQQO,RF_PREGNANCY_BLEEDING,1,1,"ek ghante se pet se h, neeche se khoon jaa raha hai, behosh ho gayi thi, haath pair thande pad gaye hain aur 6 mahine ka garbh hai",33,,70.0,40.0,135.0,37.0,100.0,,IFA tablets
+OPD-P0MULVU0,RF_SUICIDAL,2,2,"घर में झगड़े के बाद, 2 घंटे पहले भाई ने ज़हर खा लिया और बहुत पसीना आ रहा है",17,,114.0,76.0,,37.0,91.0,,
+OPD-GYBFKBFS,RF_CHILD_DANGER_SIGNS,2,2,"sri ikso 2 din se loose motion ho rahe hain, bilkul sust padi hai, vomiting ho rhai hai",0,3.0,,,180.0,38.2,99.0,,
+OPD-GYBFKBFS,RF_SEVERE_DEHYDRATION,2,2,"sri ikso 2 din se loose motion ho rahe hain, bilkul sust padi hai, vomiting ho rhai hai",0,3.0,,,180.0,38.2,99.0,,
+OPD-0U6JBJ2H,RF_SEVERE_DEHYDRATION,2,2,10-12 baar dastttt ho chuke aur chakkar khake gir gaya aur dizziness hai aur kamzori lag rahi hai,36,,80.0,54.0,133.0,36.5,100.0,,
+OPD-2FM566BY,RF_HYPOGLYCAEMIA,2,4,shaking and sweating after insulin,61,,172.0,100.0,91.0,37.2,97.0,DM2;dama;BP,saans wala pump; Glucochand-G1; telmisartan 40; insulin injection
+OPD-MHV6INJB,RF_SUICIDAL,2,2,"after a quarrel, said does not want to live, my brother ate rat poison 2 hours ago",29,,116.0,80.0,70.0,36.7,98.0,no,
+OPD-VMDJKGGM,RF_TRAUMA_MAJOR,2,2,"inko jhatke aaye the, sar pe chot ke baad kuch der hosh nahi tha",57,,130.0,74.0,84.0,,99.0,,
+OPD-PT5QLQAB,RF_ALTERED_SENSORIUM,1,2,"maa 3 ghante se hosh mein nahi hai, left side paralysis jaisa ho gaya",80,,202.0,120.0,72.0,36.9,99.0,,koi dawai nahi
+OPD-50OOQGAB,RF_ECLAMPSIA_SIGNS,2,2,"mereko aaj subah se sar mein dard ho raha hai aur pt ke upari hisse mein dard, chehre aur haathon par soojan aur dhundhla dikhai de raha hai",23,,180.0,120.0,79.0,36.8,,,iron goli
+OPD-U2ZJC6UT,RF_CHILD_DANGER_SIGNS,2,2,BACHCHAR KAL RTA THEKE GAA GOROM JOR DUDH KHACHHE NA,0,1.0,,,186.0,38.9,100.0,,
+OPD-K0BYMI86,RF_MENINGITIS_SIGNS,2,2,"Doctor my girl is having feverish flng since 1 dya, talking irrelevant. vomiting",4,,,,159.0,39.7,,,
+OPD-K0BYMI86,RF_ALTERED_SENSORIUM,2,2,"Doctor my girl is having feverish flng since 1 dya, talking irrelevant. vomiting",4,,,,159.0,39.7,,,
+OPD-I98ZISWJ,RF_DENGUE_WARNING,2,4,"chhe din se bukhar hai, masoodon se khoon aata hai, naak se khoon aa raha hai",30,,108.0,70.0,96.0,37.7,98.0,,pain killer from medical store
+OPD-AYPZ8A82,RF_RESP_DISTRESS,2,3,"breathing very fast from 2 days, chest going in with every breath. nott taking feeds and cough",0,5.0,,,152.0,38.5,92.0,,
+OPD-AYPZ8A82,RF_CHILD_DANGER_SIGNS,2,3,"breathing very fast from 2 days, chest going in with every breath. nott taking feeds and cough",0,5.0,,,152.0,38.5,92.0,,
+OPD-E2I75SH5,RF_STROKE_SIGNS,2,4,"Madam left hand and leg nott working since 1 hour, very serious condition sir",57,,212.0,100.0,83.0,36.7,,BP;T2DM,metformin+glimepiride + amlodipine 5mg OD + cough syrup
+OPD-6L818QS6,RF_ACUTE_ABDOMEN,2,4,"mujhe 1 din se hernia andar nahi ja raha, bahut dard, vomiting ho rahi hai. tension ho rahi thi isliye aaye",18,,,,91.0,37.1,99.0,kidney problem,kidney ki dawai
+OPD-1D8ZV2ED,RF_STROKE_SIGNS,2,4,okkasari maa akka ki oka vaipu kaalu cheyyi pani cheyyatledu,49,,160.0,110.0,67.0,36.4,,,
+OPD-H575IECC,RF_DENGUE_WARNING,2,4,meri beti ko 3 din se temperature hai aur latrine kaali aa rahi h,11,,,,116.0,38.1,98.0,,
+OPD-H575IECC,RF_SEVERE_BLEEDING,2,4,meri beti ko 3 din se temperature hai aur latrine kaali aa rahi h,11,,,,116.0,38.1,98.0,,
+OPD-GWLFE7L3,RF_CHEST_PAIN_CARDIAC,2,4,"thakan reht hai, thanda pasina chhoot raha hai, chakkar aa rahe hain",64,,130.0,80.0,87.0,36.7,100.0,HTN,"metformin+glimepiride, losartan 50"
+OPD-ZABRMEK6,RF_DENGUE_WARNING,2,2,behen ko 5 din se bukhar chadh raha hai aur kaali tatti ho rahi hai aur chakkar aa rahe hain,52,,110.0,70.0,,37.7,96.0,nothing,white tablet morning
+OPD-L8CZ201R,RF_RESP_DISTRESS,2,2,"saans bahut phool rahi hai, bol nahi pa rahi aur saans mein seeti jaisi awaaz, cough hai",23,,112.0,70.0,125.0,98.8,90.0,saans ki bimari,pump; ORS
+OPD-5YF83ZOM,RF_CHEST_PAIN_CARDIAC,2,4,"8 ghante se khatti dakar aa rahi h aur thanda pasina aa raha hai aur ulti ho rahi hai, saans lene mein dikkat hai. ghar pe nuskhe kiye, koi fark nahi",79,,160.0,102.0,83.0,36.7,96.0,BP;sugar ki bimari,sugar ki goli; Tab Amlochand 5
+OPD-XWVDP9FK,RF_RESP_DISTRESS,2,2,"8 ghante se saans billkul nahin aa rahi, saans mein seeti jaisi awaaz, khansi hai",41,,120.0,80.0,92.0,36.5,90.0,allergy wali saans,budesonide inhaler
+OPD-15AK5JQT,RF_ACUTE_ABDOMEN,2,2,"period missed since 6 weeks + severe pain oen side of lower tummy + fell unconscious for a mintue, can manage, have to go to work",27,,100.0,60.0,,37.0,98.0,,
+OPD-MLPP34CQ,RF_SEPSIS_SIGNS,2,2,"dadaji ko fever hai ar confused hai, ulta seedha bol rahe hai, saans phool rahi hai",60,,112.0,70.0,117.0,39.0,99.0,,
+OPD-7E2T5R9O,RF_CHEST_PAIN_CARDIAC,2,4,"humko ghabrahat ho rahi hai, khatti dakaarein aa rahi hain, ulti ho rahi hai",79,,140.0,88.0,90.0,36.7,98.0,joint pain purana;high BP;saans ki bimari,"diclofenac, pump, metformin 500 BD, telmisartan 40"
+OPD-E09697UQ,RF_CHEST_PAIN_CARDIAC,2,4,"seene mein jalan hai, thanda pasina chhoot raha hai, saans phool rahi hai, thakan rehti hai",60,,150.0,90.0,85.0,37.0,100.0,"bp high, sugar, smoking 20/day",Glucochand 500; BP tablet subah
+OPD-2NX4MEYR,RF_DENGUE_WARNING,2,4,"5 rpjula nunchi jvaram ga undi, nalla motion, kallu tirugutunnayi",39,,120.0,80.0,108.0,37.6,99.0,,
+OPD-2NX4MEYR,RF_SEVERE_BLEEDING,2,4,"5 rpjula nunchi jvaram ga undi, nalla motion, kallu tirugutunnayi",39,,120.0,80.0,108.0,37.6,99.0,,
+OPD-O15NDZPN,RF_SEVERE_BLEEDING,2,3,khaansi ke saath munh se khoon aa raha,30,,110.0,68.0,94.0,37.1,92.0,,TB ki goliyan (DOTS)
+OPD-F4L03BEM,RF_CHILD_DANGER_SIGNS,2,4,"BACHCHI KO KAL SE DAST HO RAHE HAIN AUR BILKUL SUST PADI HAIN, PAANI BHI NAHI PEE RAHI AUR JEE MACHAL RAHA HAI, ULTI AUR MAA KA DOODH NAI PEE RAHI",2,,,,,37.6,97.0,,ayurvedic churan
+OPD-F4L03BEM,RF_SEVERE_DEHYDRATION,2,4,"BACHCHI KO KAL SE DAST HO RAHE HAIN AUR BILKUL SUST PADI HAIN, PAANI BHI NAHI PEE RAHI AUR JEE MACHAL RAHA HAI, ULTI AUR MAA KA DOODH NAI PEE RAHI",2,,,,,37.6,97.0,,ayurvedic churan
+OPD-S98A8KF1,RF_POISONING,2,4,....,2,,,,123.0,37.0,100.0,,-
+OPD-12JSLXCW,RF_STROKE_SIGNS,1,4,BABA 3 GHONTA DHORE GYAN NEI AAR EK DIK OOBSH HOYE GECHHE,87,,186.0,110.0,81.0,36.5,99.0,BP,telmisartan 40
+OPD-12JSLXCW,RF_ALTERED_SENSORIUM,1,4,BABA 3 GHONTA DHORE GYAN NEI AAR EK DIK OOBSH HOYE GECHHE,87,,186.0,110.0,81.0,36.5,99.0,BP,telmisartan 40
+OPD-7M599G8E,RF_REDUCED_FETAL_MOVEMENT,2,4,baby not moving since yesterday. pregnancy 7 months. cannot tolerate at all,22,,100.0,60.0,95.0,37.1,96.0,,iron goli
+OPD-OP7X2ACR,RF_DENGUE_WARNING,1,ABSTAIN,check,11,,,,,,,,
+OPD-OP7X2ACR,RF_SEPSIS_SIGNS,1,ABSTAIN,check,11,,,,,,,,
+OPD-MXN9QAFN,RF_SEPSIS_SIGNS,2,3,humko 3 din se fever aa raha hai thakan h peshab bahut kam aa raha hain breathing problem hai,83,,140.0,80.0,123.0,38.6,98.0,,BP tablet subah
+OPD-T4NHX7S5,RF_SEIZURE,2,3,na,2,,,,150.0,39.6,100.0,no,
+OPD-T4NHX7S5,RF_CHILD_DANGER_SIGNS,2,3,na,2,,,,150.0,39.6,100.0,no,
+OPD-T4NHX7S5,RF_ALTERED_SENSORIUM,2,3,na,2,,,,150.0,39.6,100.0,no,
+OPD-IO3A92Y4,RF_PREGNANCY_BLEEDING,2,4,bleeding per vagina while pregnant from morning,19,,110.0,66.0,80.0,36.9,99.0,,
+OPD-HLP58PV7,RF_DENGUE_WARNING,2,4,"humko chhe din se bukhar aa raha hai, pet mein dard ho raha hai",38,,110.0,72.0,89.0,37.8,99.0,,paracetamol
+OPD-9IZHH8HV,RF_SUICIDAL,2,4,"doctor sahab khid ki kalai kaat liii, mann bahut udaas rehtaaa hai aur neend nahi aati !!",40,,110.0,70.0,70.0,36.8,99.0,,-
+OPD-WMGNYX5F,RF_SUICIDAL,1,2,after a fight at home patient took poison unresponsive not opening eyes,30,,90.0,60.0,45.0,36.8,102.0,diabetes,
+OPD-WMGNYX5F,RF_ALTERED_SENSORIUM,1,2,after a fight at home patient took poison unresponsive not opening eyes,30,,90.0,60.0,45.0,36.8,102.0,diabetes,
+OPD-1HBRJRII,RF_SEIZURE,2,4,"bachchar ekhuni khichuni hoyechhilo, tarpor theke ghumiye achhe",0,6.0,84.0,56.0,148.0,38.3,98.0,nothing,koi dawai nahi
+OPD-1HBRJRII,RF_CHILD_DANGER_SIGNS,2,4,"bachchar ekhuni khichuni hoyechhilo, tarpor theke ghumiye achhe",0,6.0,84.0,56.0,148.0,38.3,98.0,nothing,koi dawai nahi
+OPD-1HBRJRII,RF_ALTERED_SENSORIUM,2,4,"bachchar ekhuni khichuni hoyechhilo, tarpor theke ghumiye achhe",0,6.0,84.0,56.0,148.0,38.3,98.0,nothing,koi dawai nahi
+OPD-CX2OSH5V,RF_ACUTE_ABDOMEN,2,2,my brother has tummyyyy swollen and tight swvere pain from 1 dzy came from far village,24,,110.0,70.0,136.0,38.3,100.0,,koi dawai nahi
+OPD-Q0ZRE1VE,RF_PREGNANCY_BLEEDING,2,4,"sir delivery ke baad bahut khoon jaa raha h, dizziness hai",29,,100.0,60.0,64.0,36.7,98.0,none,
+OPD-I160G1NC,RF_CHILD_DANGER_SIGNS,2,2,Madam baby has loose motions 1 day. eyes sunken. vomiting,0,6.0,,,169.0,37.8,,,
+OPD-I160G1NC,RF_SEVERE_DEHYDRATION,2,2,Madam baby has loose motions 1 day. eyes sunken. vomiting,0,6.0,,,169.0,37.8,,,
+OPD-IX9Q82L9,RF_ACUTE_PSYCHOSIS_AGITATION,2,4,"tod-phod kar rahi hai, kai raaton se neend nahi aur neend nahi aati",22,,120.0,70.0,80.0,37.0,100.0,,
+OPD-GVXHFZ3O,RF_SEPSIS_SIGNS,2,4,dikhana hai,87,,,,,,,BP,amlodipine 5mg OD
+OPD-GVXHFZ3O,RF_ALTERED_SENSORIUM,2,4,dikhana hai,87,,,,,,,BP,amlodipine 5mg OD
+OPD-XX0SWJBD,RF_CHILD_DANGER_SIGNS,2,4,Doctor my girl is having watery stools for 2 days and skin goes back very slowyl when pinched,4,,,,135.0,37.1,99.0,,koi dawai nahi
+OPD-XX0SWJBD,RF_SEVERE_DEHYDRATION,2,4,Doctor my girl is having watery stools for 2 days and skin goes back very slowyl when pinched,4,,,,135.0,37.1,99.0,,koi dawai nahi
+OPD-RGV5W3P6,RF_CHILD_DANGER_SIGNS,2,2,"isko mirgi ka daura pada, tab se neend min hai aur fever hai, gaon se bus mein aaye hain",2,,,,145.0,39.1,100.0,,
+OPD-RGV5W3P6,RF_ALTERED_SENSORIUM,2,2,"isko mirgi ka daura pada, tab se neend min hai aur fever hai, gaon se bus mein aaye hain",2,,,,145.0,39.1,100.0,,
+OPD-TL8KT6TZ,RF_CHEST_PAIN_CARDIAC,2,4,"heavy feeling in cetre of chest for 2 hours. sweating a lot, vomiting",46,,158.0,100.0,100.0,37.2,100.0,BP;sugar ki bimari,metformin 500 BD;amlodipine 5mg OD
+OPD-CRYX2M7V,RF_STROKE_SIGNS,2,4,"achanak bete ko aadhe shareer neee kaam karna band kar diya, jee machal raha hai, ulti",48,,210.0,98.0,81.0,37.0,,BP,
+OPD-LP48RQYQ,RF_CHILD_DANGER_SIGNS,2,2,"bachchee ko 2 ghante pehle daura pada tha aur bukhar hai, tab se sust pada hai",4,,,,141.0,39.4,97.0,nothing,nil
+OPD-LP48RQYQ,RF_ALTERED_SENSORIUM,2,2,"bachchee ko 2 ghante pehle daura pada tha aur bukhar hai, tab se sust pada hai",4,,,,141.0,39.4,97.0,nothing,nil
+OPD-GOAR0V3X,RF_SUICIDAL,2,4,"jhagde ke baad gusse mein, kehti thi jeena nahi, bachchi ne chuha maar dawai kha lii",15,,114.0,70.0,,36.4,99.0,,
+OPD-GOAR0V3X,RF_POISONING,2,4,"jhagde ke baad gusse mein, kehti thi jeena nahi, bachchi ne chuha maar dawai kha lii",15,,114.0,70.0,,36.4,99.0,,
+OPD-3MZ7ZW00,RF_CHILD_DANGER_SIGNS,2,4,"bachche ko kal se dast ho rahe hain, aankhen dhans gayi hain, ulti ho rahi hai, peshab bhot kam ho raha hai",4,,,,129.0,37.3,100.0,,nil
+OPD-3MZ7ZW00,RF_SEVERE_DEHYDRATION,2,4,"bachche ko kal se dast ho rahe hain, aankhen dhans gayi hain, ulti ho rahi hai, peshab bhot kam ho raha hai",4,,,,129.0,37.3,100.0,,nil
+OPD-WVWGHK7G,RF_HIGH_FEVER_INFANT,2,4,my girl is having feverish feeling,0,1.0,76.0,46.0,177.0,,98.0,,
+OPD-9TBF4D9A,RF_DENGUE_WARNING,2,4,"3 din se temperature hai, baar baar ulti ho rahi hai, body pain hain",40,,144.0,88.0,103.0,37.7,97.0,HTN,"Glucochand 500, Tab Amlochand 5"
+OPD-RGCT5R5Q,RF_DENGUE_WARNING,2,4,"Sir pls body hot, fever since 4 days, vomiting again and again. whole body paining, no energy. nose bleeding",45,,,,100.0,37.9,99.0,nil,
+OPD-8PC0HW5K,RF_SEPSIS_SIGNS,2,4,my son has fever. feeling weak and passing very little urine - cannot tolerate at all,45,,,,1000.0,38.6,100.0,k/c/o HTN,
+OPD-AANW26Z9,RF_TRAUMA_MAJOR,2,2,"dadaji ko 4 ghante pehle mirgi ka daura pada, sar pe chot ke baad kuch der hosh nahi tha",59,,132.0,78.0,84.0,36.8,94.0,epilepsy + smoker lungs weak,sodium valproate 500
+OPD-07YUF2I7,RF_CHEST_PAIN_CARDIAC,2,4,"MUJHE AAJ SUBAH SE SEENE PE PRESSURE LAG RAHAA HAI, DARD LEFT HAATH MEIN JA RAHA H",55,,140.0,90.0,100.0,,100.0,BP ki bimari;diabetes,Glucochand 500; Telmichand-40
+OPD-YTGQPFJT,RF_CHILD_DANGER_SIGNS,2,2,child had seizure attack feverish feeling not fuully awake after fiits!!,0,6.0,90.0,60.0,144.0,38.3,100.0,nil,white tablet morning
+OPD-YTGQPFJT,RF_ALTERED_SENSORIUM,2,2,child had seizure attack feverish feeling not fuully awake after fiits!!,0,6.0,90.0,60.0,144.0,38.3,100.0,nil,white tablet morning
+OPD-UES59HUM,RF_ACUTE_PSYCHOSIS_AGITATION,2,4,"4 din se awaazein sunai deti hain, maarne daud rahi hai, neend nahi aati",37,,134.0,80.0,80.0,36.8,99.0,nil,koi dawai nahi
+OPD-C6X8AMNK,RF_CHILD_DANGER_SIGNS,2,4,"baby ko 2 din se dast ho rahe hain, aankhen dhans gayi hain",1,20.0,,,144.0,37.3,100.0,-,
+OPD-C6X8AMNK,RF_SEVERE_DEHYDRATION,2,4,"baby ko 2 din se dast ho rahe hain, aankhen dhans gayi hain",1,20.0,,,144.0,37.3,100.0,-,
+OPD-DKLNSN6Y,RF_ACUTE_ABDOMEN,2,5,"doctor sahab hernia andar nahi ja raha, bahut dard, kal se latrine aur gas band hai",34,,120.0,70.0,88.0,37.8,99.0,,koi dawai nahi
+OPD-HN9F3ELO,RF_TRAUMA_MAJOR,2,2,"meri beti ko 1 ghanta phl fits aaye the, sr pe chot ke baad kuch der hosh nahi tha",14,,120.0,74.0,,36.7,,,
+OPD-5IJ5Q9XI,RF_ACUTE_ABDOMEN,2,4,PET PATTHAR JAISA SAKHT HO GAYA AUR ULTI HO RAHI HAI,48,,104.0,60.0,107.0,38.0,99.0,DM2,Glucochand 500
+OPD-NIWMTWHO,RF_ACUTE_ABDOMEN,2,5,"HUMKO PET MEIN BOHOT TEZ DARD, HIL BHI NAHI PA RAHE, KAL SE LATRINE AUR GAS BAND H",56,,110.0,70.0,,37.4,100.0,beedi peete hain,nil
+OPD-EL077Q2Z,RF_DENGUE_WARNING,2,3,amar 5 din dhore jor hoyeche maari theke rokto gaye byatha aar gaye lal dag,69,,150.0,92.0,113.0,38.2,100.0,T2DM + hypothyroidism,sugar ki goli + thyroxine 50mcg
+OPD-ZKOZVPHJ,RF_EYE_EMERGENCY,2,4,बच्चे की एक आँख की रोशनी अचानक चली गई और आँख आई है,10,,,,89.0,97.5,100.0,,
+OPD-KS5MP3N3,RF_ANAPHYLAXIS,1,1,"didi nayi goli khane ke baad, bhai ki jeebh aur hont sooj gaye hain, awaaz badal gayi, gala jakad gaya",15,,70.0,42.0,104.0,37.1,92.0,,
+OPD-DKC065WB,RF_RESP_DISTRESS,2,2,"kal raat se bol bhi nahi pa rahe, saans phool rahi hai, sukhi khansi hai",65,,130.0,90.0,,,90.0,,-
+OPD-VKQ5CFHK,RF_PREGNANCY_BLEEDING,2,4,opd ticket,35,,,,,,,,iron + calcium
+OPD-NSBAXGGS,RF_DKA_SIGNS,2,3,"diabetic, stomach pain and very weak from 2 days, stomach pain and nausea and vomiting",25,,110.0,68.0,112.0,37.1,98.0,sugar ki bimari,metformin+glimepiride
+OPD-I2OWB2MZ,RF_DENGUE_WARNING,2,4,"mere bete ko 4 din se badan garam hai, bukhar hai, jo bhi khaye ulti ho jaati hai, haath pair toot rahe hain - bahut buri halat hai",11,,,,112.0,37.4,99.0,,ORS
+OPD-CLXNTH3F,RF_CHILD_DANGER_SIGNS,2,4,"my son hsa diarrhoea x 1 day + eyes sunken + not taking feeds, passing vry little urine",0,6.0,,,160.0,37.8,,koi nahi,don't know name
+OPD-CLXNTH3F,RF_SEVERE_DEHYDRATION,2,4,"my son hsa diarrhoea x 1 day + eyes sunken + not taking feeds, passing vry little urine",0,6.0,,,160.0,37.8,,koi nahi,don't know name
+OPD-M4W0KI4R,RF_CHILD_DANGER_SIGNS,2,4,my boy is having loose motions since 1 dwy and not drinking warer at all + vomitings,2,,90.0,52.0,152.0,37.6,98.0,,
+OPD-M4W0KI4R,RF_SEVERE_DEHYDRATION,2,4,my boy is having loose motions since 1 dwy and not drinking warer at all + vomitings,2,,90.0,52.0,152.0,37.6,98.0,,
+OPD-A114G5GM,RF_ECLAMPSIA_SIGNS,2,2,"humko aaj subah se headache hai, pet ke upar dard, aankhon se saaf nahi dikh raha",24,,174.0,120.0,85.0,36.9,100.0,nothing,-
+OPD-07BXHF24,RF_SEIZURE,2,3,"amar meyer 1 ghonta aage khichuni hoyechhilo, tarpor theke ghumiye achhe, jor hoyeche",1,12.0,94.0,56.0,143.0,39.3,,,
+OPD-07BXHF24,RF_CHILD_DANGER_SIGNS,2,3,"amar meyer 1 ghonta aage khichuni hoyechhilo, tarpor theke ghumiye achhe, jor hoyeche",1,12.0,94.0,56.0,143.0,39.3,,,
+OPD-07BXHF24,RF_ALTERED_SENSORIUM,2,3,"amar meyer 1 ghonta aage khichuni hoyechhilo, tarpor theke ghumiye achhe, jor hoyeche",1,12.0,94.0,56.0,143.0,39.3,,,
+OPD-ONSJUD21,RF_DENGUE_WARNING,1,4,"bachchi ko paanch din se bukhar aa raha h, haath pair thande pad gaye hain aur baar baar ulti, kuch nahi tik raha, pet dukh raha hain",7,,,,120.0,36.9,97.0,,pain killer from medical store
+OPD-ONSJUD21,RF_SEPSIS_SIGNS,1,4,"bachchi ko paanch din se bukhar aa raha h, haath pair thande pad gaye hain aur baar baar ulti, kuch nahi tik raha, pet dukh raha hain",7,,,,120.0,36.9,97.0,,pain killer from medical store
+OPD-D0FY0WO7,RF_PREGNANCY_BLEEDING,2,4,"shokal theke pet e baccha, rokto jachhe aar 7 mash cholchhe",35,,,,87.0,36.8,98.0,kidney weak hai,furosemide 40 + iron + calcium
+OPD-ZM6QEXQD,RF_HYPOGLYCAEMIA,2,4,"subah se sugar kam ho gayi lagti hai, kaanp rahi hain. dw li par aaram nahi mila, koi badi baat nahi",77,,168.0,100.0,78.0,37.1,98.0,high BP;hypothyroidism;sugar ki bimari,"metformin+glimepiride, amlodipine 5mg OD, thyroxine 50mcg"
+OPD-TQUJ65QN,RF_CHILD_DANGER_SIGNS,2,4,"mere bete ko do din se patle dast lage hain, bilkul sust pada hai, paani bhi nhi pee raha aur pehab bahut kam ho raha hai, maa ka doodh nahi pee raha",3,,,,116.0,37.2,96.0,,
+OPD-TQUJ65QN,RF_SEVERE_DEHYDRATION,2,4,"mere bete ko do din se patle dast lage hain, bilkul sust pada hai, paani bhi nhi pee raha aur pehab bahut kam ho raha hai, maa ka doodh nahi pee raha",3,,,,116.0,37.2,96.0,,
+OPD-CM1GV3E9,RF_CHILD_DANGER_SIGNS,2,2,ammayi ki fits vachhayi inka appat nunchi mattuga undi jvaram ga undi,3,,,,122.0,38.4,,,none
+OPD-CM1GV3E9,RF_ALTERED_SENSORIUM,2,2,ammayi ki fits vachhayi inka appat nunchi mattuga undi jvaram ga undi,3,,,,122.0,38.4,,,none
+OPD-A9BOAHUF,RF_SEPSIS_SIGNS,2,2,"डॉक्टर साहब बहन को 2 दिन से बुखार आ रहा है, बहकी-बहकी बातें कर रही है, गाँव से आए हैं",40,,,,140.0,39.3,98.0,T2DM,Glucochand-G1
+OPD-A9BOAHUF,RF_ALTERED_SENSORIUM,2,2,"डॉक्टर साहब बहन को 2 दिन से बुखार आ रहा है, बहकी-बहकी बातें कर रही है, गाँव से आए हैं",40,,,,140.0,39.3,98.0,T2DM,Glucochand-G1
+OPD-E4LIV5R0,RF_TRAUMA_MAJOR,2,4,"kal sar mein chot, ab kuch yaad nahi. please ek baar check kar do",50,,120.0,70.0,,36.7,100.0,no known illness,antacid syrup
+OPD-E4LIV5R0,RF_ALTERED_SENSORIUM,2,4,"kal sar mein chot, ab kuch yaad nahi. please ek baar check kar do",50,,120.0,70.0,,36.7,100.0,no known illness,antacid syrup
+OPD-2CTZEEMP,RF_CHEST_PAIN_CARDIAC,2,4,"I am having tiredness from morning, profuse sweating, head spinning",82,,150.0,90.0,77.0,36.8,98.0,hypertension;DM;joint pain purana,"diclofenac, amlodipine 5mg OD"
+OPD-LSHAJOFO,RF_CHEST_PAIN_CARDIAC,2,4,"pitaji ko aaj subah se chhati meein dard ho raha hai, jee machal raha h, ulti",56,,180.0,110.0,86.0,36.9,99.0,HTN,"diclofenac, Telmichand-40"
+OPD-LV57Z6AV,RF_STROKE_SIGNS,2,4,"sbh se mummy ka chehra ek taraf latak gaya, theek se bol nahi pa rahi, ultiyan ho rahi hain",77,,178.0,110.0,77.0,36.8,100.0,HTN,desi dawai
+OPD-OTGDQS7V,RF_DENGUE_WARNING,2,4,"mujhe 6 din se taap hai aur baar baar ulti, kuch nahi tik raha, poore shareer mein dard h, sar ghoom raha hai",18,,106.0,60.0,96.0,38.1,98.0,,none
+OPD-CSXG47IR,RF_SEPSIS_SIGNS,2,2,MY GRANDMOTHER HAS MILD FEVERISH FEELING FROM 2 DAYS AND TALKING IRRELEVANT CAN MANAGE HAVE TO GO TO WORK...,55,,86.0,56.0,,38.9,,gathiya;k/c/o DM,"painkiller, Glucochand-G1"
+OPD-CSXG47IR,RF_ALTERED_SENSORIUM,2,2,MY GRANDMOTHER HAS MILD FEVERISH FEELING FROM 2 DAYS AND TALKING IRRELEVANT CAN MANAGE HAVE TO GO TO WORK...,55,,86.0,56.0,,38.9,,gathiya;k/c/o DM,"painkiller, Glucochand-G1"
+OPD-1H56XUB7,RF_ACUTE_ABDOMEN,2,4,"maa ko gaanth andar nahi ja rahi, ulti bhi, goli khayi par theek nahi hua",65,,,,92.0,38.0,98.0,knee arthritis,nil
+OPD-GZLWP9KN,RF_CHEST_PAIN_CARDIAC,2,4,"DADAJI KO CHAAR GHANTE SE CHHATI PAR BOJH SA LAGTA HAI, THANDA PASINA CHHOOT RAHA HAI, DARD JABDE TAK JAATA HAI",73,,150.0,90.0,79.0,36.3,,high BP,metformin 500 BD; Tab Amlochand 5; insulin injection
+OPD-JGRULDLO,RF_RESP_DISTRESS,2,2,"saans bahut phool rahi hai, bol nahi pa rahe, cough hai, saans mein seeti jaisi awaaz",76,,130.0,88.0,103.0,37.0,90.0,asthma; heart problem,isosorbide dinitrate
+OPD-G021PG0H,RF_SEIZURE,2,4,en paiyanukku 2 mani neram munnaadi valippu vadnhuchu appuram adhukku apram mayakkamaa irukku,4,,,,111.0,38.3,96.0,,
+OPD-G021PG0H,RF_CHILD_DANGER_SIGNS,2,4,en paiyanukku 2 mani neram munnaadi valippu vadnhuchu appuram adhukku apram mayakkamaa irukku,4,,,,111.0,38.3,96.0,,
+OPD-G021PG0H,RF_ALTERED_SENSORIUM,2,4,en paiyanukku 2 mani neram munnaadi valippu vadnhuchu appuram adhukku apram mayakkamaa irukku,4,,,,111.0,38.3,96.0,,
+OPD-LGJY5IJI,RF_DENGUE_WARNING,2,4,"en akkavukku 4 naala kaaichal irukku, vayiru vali, sorvaa irukku appuram thalai suthudhu",40,,,,99.0,37.7,99.0,0,
+OPD-3SKNOLF8,RF_RESP_DISTRESS,2,2,कल रात से साँस उखड़ रही है. बस दवाई दे दो,23,,,,123.0,,90.0,saans ki bimari,Asthachand inhaler
+OPD-NY81T8CC,RF_ALTERED_SENSORIUM,1,1,"patient consumed insecticide and unresponsive, nt opening eys",15,,114.0,72.0,151.0,37.0,84.0,,-
+OPD-2F3LGBJT,RF_CHILD_DANGER_SIGNS,2,2,"my son has watery stools and very dull and sleepy, took meddicine from chemist, no relief",1,17.0,,,181.0,38.2,100.0,,-
+OPD-2F3LGBJT,RF_SEVERE_DEHYDRATION,2,2,"my son has watery stools and very dull and sleepy, took meddicine from chemist, no relief",1,17.0,,,181.0,38.2,100.0,,-
+OPD-MFNWMY86,RF_DKA_SIGNS,2,4,"1 din se sugar 500 aa rahi hai, ulti aru tez saans, ghar pe nuskhe kiye, koi fark nahi",45,,,,108.0,37.0,100.0,"BP ki bimari, k/c/o DM","Glucochand-G1, BP ki goli"
+OPD-PLMVM0FE,RF_TRAUMA_MAJOR,2,4,पापा 1 घंटे पहले बाइक से गिर गए और सिर में चोट लगी उल्टी हो रही है घाव से खून आया था कपड़ा बाँधा है अब कम है,56,,120.0,70.0,92.0,36.7,99.0,,
+OPD-VF45YHIA,RF_RESP_DISTRESS,2,2,aadha ghanta pehle moongphali khaate hue atak gayi,4,,,,104.0,36.6,90.0,,
+OPD-IJFTYTWG,RF_SUICIDAL,2,2,"jhagde ke baad gusse mein, kehta tha jeeena nahi, 4 ghante pehle bhai ne phosphate wali dawai pee li aur thanda pasina aa raha hai",27,,112.0,70.0,60.0,37.1,88.0,,koi dawai nahi
+OPD-IJFTYTWG,RF_POISONING,2,2,"jhagde ke baad gusse mein, kehta tha jeeena nahi, 4 ghante pehle bhai ne phosphate wali dawai pee li aur thanda pasina aa raha hai",27,,112.0,70.0,60.0,37.1,88.0,,koi dawai nahi
+OPD-GZ8T2MV0,RF_SEVERE_BLEEDING,1,3,"3 ghante pehle gaadi ne takkar maar di, bahut khoon beh raha hai, haddi toot gayi lagti hai",31,,,,106.0,,100.0,,
+OPD-GZ8T2MV0,RF_TRAUMA_MAJOR,1,3,"3 ghante pehle gaadi ne takkar maar di, bahut khoon beh raha hai, haddi toot gayi lagti hai",31,,,,106.0,,100.0,,
+OPD-THIZ1TLM,RF_TESTICULAR_TORSION,2,4,humko 7 ghante se andkosh mein achanak bahut tez dard,10,,,,99.0,36.7,98.0,koi nahi,none
+OPD-MU7JE2A3,RF_ECLAMPSIA_SIGNS,2,2,sir dard hai aur dhundhla dkht hain aur munh aur pair pe sujan,20,,170.0,118.0,73.0,36.8,97.0,,
+OPD-PTCF7Z0B,RF_EYE_EMERGENCY,2,4,"doctor sahab mereko thodi der pehle achanak ek aankh se dikhna band ho gaya, aankh laal h, paani aa raha",26,,120.0,70.0,76.0,36.5,98.0,,
+OPD-37MW89PL,RF_SUICIDAL,2,2,"pt c/o after a quarrel, said does not want to live, my sister ate rat poison and feeling giddy",35,,120.0,80.0,68.0,36.8,,nothing,
+OPD-S8SN7L72,RF_SEIZURE,2,3,"jerking of hands and legs 3 hours back and drowsy after that + body hot, fever",1,15.0,,,156.0,39.7,,seizure disorder,levetiracetam 500
+OPD-S8SN7L72,RF_CHILD_DANGER_SIGNS,2,3,"jerking of hands and legs 3 hours back and drowsy after that + body hot, fever",1,15.0,,,156.0,39.7,,seizure disorder,levetiracetam 500
+OPD-S8SN7L72,RF_ALTERED_SENSORIUM,2,3,"jerking of hands and legs 3 hours back and drowsy after that + body hot, fever",1,15.0,,,156.0,39.7,,seizure disorder,levetiracetam 500
+OPD-8H3XFZRN,RF_CHEST_PAIN_CARDIAC,2,5,ENAKKU PADAPADAPPAA IRUKKU APPURAM GAS PROBLEM IRUKKU APPURAM MOOCHU THINARAL,60,,180.0,106.0,93.0,37.1,98.0,madhumeh;hypertension,BP tablet subah
+OPD-XZVJDHD6,RF_CHILD_DANGER_SIGNS,2,2,meri beti ko 2 din se patle dast ho rahhe paani bhi nhi pee rahi,4,,,,145.0,37.5,98.0,0,desi dawai
+OPD-XZVJDHD6,RF_SEVERE_DEHYDRATION,2,2,meri beti ko 2 din se patle dast ho rahhe paani bhi nhi pee rahi,4,,,,145.0,37.5,98.0,0,desi dawai
+OPD-OI5Y97LN,RF_SUICIDAL,2,4,bhaiya 4 hafte se maine khud ki kalai kaat li. ek baar dekhh lijiye,30,,110.0,70.0,,37.1,99.0,,koi dawai nahi
+OPD-88GPA811,RF_DENGUE_WARNING,2,4,"madam humko 5 din se bukhar hai, pet dard ho raha hain. bas dawai de do",45,,110.0,70.0,104.0,38.1,98.0,,white tablet morning
+OPD-XD4FPK98,RF_PREGNANCY_BLEEDING,2,4,"3 ghante se pet se hoon, neeche se khoon jaa raha hai",29,,120.0,70.0,,37.0,98.0,,calcium
+OPD-ILNLWVWF,RF_HIGH_FEVER_INFANT,2,4,bachchar kal rat theke jor hoyeche,0,0.0,,,159.0,,98.0,,white tablet morning
+OPD-GYWRMW4H,RF_ACUTE_ABDOMEN,2,4,"period miss ho gaya hai, neeche pet mein ek taraf bahut tez dard aur achanak gjr gayeee, ankhon ke aage andhera",33,,100.0,60.0,107.0,98.1,100.0,none,
+OPD-OUGTY5L0,RF_SNAKEBITE,2,ABSTAIN,xx,30,,,,,,99.0,,white tablet morning
+OPD-97YBE9FZ,RF_RESP_DISTRESS,2,2,"shwas gheta yet nahi aani khokla aahe aani wheezing. khup tras hotoy, lavkar bagha",28,,100.0,68.0,92.0,,90.0,allergy wali saans,Asthachand inhaler
+OPD-WZN0POA8,RF_TESTICULAR_TORSION,2,4,"mereko 6 ghante se andkosh mein achanak bahut tez dard, ultiyan ho rahi hain...",19,,132.0,80.0,101.0,36.9,97.0,allergy wali saans + HTN,Asthachand inhaler + Telmichand-40
+OPD-XTIC9RIN,RF_CHEST_PAIN_CARDIAC,2,4,"3 ghante se seene mein jakdan hai, saans phool rahi hai, ulti ho rahi hai",45,,124.0,80.0,88.0,36.9,100.0,,vitamin tablet
+OPD-34SV45IA,RF_TRAUMA_MAJOR,2,4,"kal sar mein chot, ab kuch yaad nahi, please ek baar check kar do",54,,116.0,74.0,,36.9,99.0,koi nahi,
+OPD-34SV45IA,RF_ALTERED_SENSORIUM,2,4,"kal sar mein chot, ab kuch yaad nahi, please ek baar check kar do",54,,116.0,74.0,,36.9,99.0,koi nahi,
+OPD-JVZ4WMLZ,RF_STROKE_SIGNS,2,4,अचानक मुझे हाथ में जान नहीं है,80,,170.0,108.0,70.0,,97.0,none,
+OPD-J9IM6PEI,RF_CHILD_DANGER_SIGNS,1,2,pillavaadiki ippudu kuda fits vastunnayi!!,2,,,,132.0,36.9,88.0,,ayurvedic churan
+OPD-D0GCSPHQ,RF_RESP_DISTRESS,2,2,"pasli bahut chal rahi hai, chhati andar dhans rahi, doodh nahi pee raha aur sukhi khansi hai, fever hai",0,4.0,,,144.0,38.7,90.0,,no medicine
+OPD-D0GCSPHQ,RF_CHILD_DANGER_SIGNS,2,2,"pasli bahut chal rahi hai, chhati andar dhans rahi, doodh nahi pee raha aur sukhi khansi hai, fever hai",0,4.0,,,144.0,38.7,90.0,,no medicine
+OPD-P181ZYTE,RF_CHILD_DANGER_SIGNS,2,2,isko abhi abhi mirgiii ka daura pada aur bukhar chadh raha hai please ek baar check kar do,4,,,,128.0,,99.0,,
+OPD-E6QGPBFD,RF_HEAT_STROKE,2,2,"bhaiya aaj subah se dhoop mein kaam kar rahe d, ajeeb baatein kar rahe hai, jee machal raha hai, ulti",29,,120.0,72.0,153.0,40.4,98.0,,
+OPD-E6QGPBFD,RF_ALTERED_SENSORIUM,2,2,"bhaiya aaj subah se dhoop mein kaam kar rahe d, ajeeb baatein kar rahe hai, jee machal raha hai, ulti",29,,120.0,72.0,153.0,40.4,98.0,,
+OPD-NCORYWHV,RF_DKA_SIGNS,2,4,"kal se sugar 500 aa rahi hai, ulti aur tez saans, ultiyan ho rahi hain. bahut serious hai sir",55,,130.0,80.0,10.0,37.2,100.0,T2DM,metformin+glimepiride; insulin 20 units morning
+OPD-HU5ARUI1,RF_RESP_DISTRESS,2,2,bol bhhi nahi pa rahi saans phool rahi hai sukhi khansi hain !!,30,,94.0,60.0,106.0,,90.0,asthma + purani khansi,pump;inhaler;paracetamol
+OPD-N402X1W9,RF_CHEST_PAIN_CARDIAC,2,4,"chhati mein bhaaripan hai, breathing problem hai aur ultiyan ho rai hain, bas dawai de do",40,,170.0,106.0,68.0,36.8,99.0,hypertension,amlodipine 5mg OD
+OPD-4VXMWHBV,RF_SEIZURE,1,2,en thambikku ippavum valippu varudhu??,13,,124.0,70.0,119.0,36.5,89.0,seizure disorder,mirgi ki dawai
+OPD-CT621HUK,RF_CHILD_DANGER_SIGNS,2,2,"mere bete ko do ghante pehle daura pada tha, badan garam hai, bukhar hai",0,9.0,90.0,50.0,157.0,39.2,99.0,,-
+OPD-EK4MTN17,RF_TRAUMA_MAJOR,2,2,bhai ko jhatke aaye the aur sar pe chot ke baad kuch der hosh nahi tha,34,,120.0,78.0,83.0,36.8,98.0,"beedi peete hain, seizure disorder",levetiracetam 500
+OPD-365GJWZV,RF_RESP_DISTRESS,1,4,"6 ghante se saans nahin le pa rahi, hont neele ho gaye hain, seene se seeti ki awaaz aati hai",75,,140.0,92.0,101.0,37.2,,madhumeh;dama;dil ki bimari,metformin+glimepiride; Cardichand 75
+OPD-HI4ZOBTJ,RF_TRAUMA_MAJOR,2,2,"gaadi ne takkar maar di, sar pe chot ke baad kuch der hosh nahi tha",12,,112.0,70.0,86.0,36.8,100.0,,white tablet morning
+OPD-4QXK4Q4M,RF_RESP_DISTRESS,2,2,"breathing fast from 2 days + lower chest sucking in while breathing + not drinking anything, high temperature, dry cough",0,11.0,0.0,0.0,150.0,38.3,90.0,,ayurvedic churan
+OPD-4QXK4Q4M,RF_CHILD_DANGER_SIGNS,2,2,"breathing fast from 2 days + lower chest sucking in while breathing + not drinking anything, high temperature, dry cough",0,11.0,0.0,0.0,150.0,38.3,90.0,,ayurvedic churan
+OPD-J0G80F28,RF_TRAUMA_MAJOR,2,4,"kal sir mein chot lagi, ulti ho rahi hai, ek baar dekh lijiye",9,,,,96.0,37.0,,nothing,
+OPD-WCLN97ML,RF_SEVERE_BLEEDING,2,3,"humkko khansi mein bahut khoon aaya, katori bhar, khansi rukti hi nahin, syrup se bhi nahi",84,,160.0,94.0,87.0,,93.0,BP,BP ki goli
+OPD-DDOPFMH8,RF_SEPSIS_SIGNS,2,2,"bhai ko paanch din se bdan garam hai, bukhar h aur kisi ko pehchaan nahi raha aur saans lene mein taklif hai",43,,80.0,50.0,141.0,39.7,99.0,,
+OPD-XHDCOLM5,RF_CHILD_DANGER_SIGNS,2,4,"C/O baby has diarrhoea x 1d, very dull and sleepy",0,6.0,,,148.0,37.0,100.0,,koi dawai nahi
+OPD-XHDCOLM5,RF_SEVERE_DEHYDRATION,2,4,"C/O baby has diarrhoea x 1d, very dull and sleepy",0,6.0,,,148.0,37.0,100.0,,koi dawai nahi
+OPD-CNGPE9XI,RF_SUICIDAL,2,4,"chara hafte se inhone khud ki kalai kaat li, neend nahi aati, mann bahut udaas rehta hain",25,,110.0,70.0,83.0,36.8,98.0,,
+OPD-5QOF7HEL,RF_SEPSIS_SIGNS,2,2,"madam humko 1 din se bukhar chadh raha hai, cancer ki chemo chal rahi hai aur body mein jaan nhi. jaan nikal rahi hai",25,,90.0,60.0,,39.3,100.0,blood cancer treatment,chemo cycle 3
+OPD-ZH4Q6UM5,RF_POISONING,2,4,meri patni ne chuha maar dawai kha li aur chakkar aa rahe hain,27,,,,96.0,36.7,99.0,,
+OPD-A382D9XD,RF_ACUTE_ABDOMEN,2,2,period missed since 6 weeks and severe pain one side of lower tummy ad fainted,33,,110.0,66.0,101.0,36.9,100.0,,-
+OPD-R064IGZ2,RF_SUICIDAL,2,4,"cut own wrist with blade appuram thookkam varala, manasu sariyilla",45,,120.0,74.0,64.0,36.8,98.0,DM2,Glucochand 500
+OPD-T1UWQ6RN,RF_DENGUE_WARNING,2,4,"sir mujhe 4 din se bukhar hai, gums se bleeding aur body mein jaan nahi, dizzziness hai",39,,110.0,60.0,100.0,37.7,100.0,,none
+OPD-9GEE3T7D,RF_POISONING,2,2,खेत में दवा छिड़कते समय बहन को उल्टी हो रही है,19,,,,63.0,36.5,89.0,kidney weak hai,saans wala pump;furosemide 40
+OPD-DWQWRTEU,RF_SEIZURE,2,4,jerking of hands and legs,35,,116.0,78.0,85.0,36.6,102.0,,no medicine
+OPD-Z615O74E,RF_SUICIDAL,1,2,"Sir after a quarrel, said does not want to lvie, patient consumed insecticide 1 hour ago + not responding",16,,140.0,92.0,48.0,97.7,,,white tablet morning
+OPD-8PNFPU2S,RF_SUICIDAL,2,4,"sir hum blade se haath ki nas kaat li, raat bhar neend nahi aati, kisi cheez mein mann nahi lagta - jaldi dekh lijiye please, emergency hai",20,,124.0,80.0,72.0,,99.0,,
+OPD-YEUK3XI4,RF_CHEST_PAIN_CARDIAC,2,4,"mereko ghabrahat ho rahi hai, khatti dakaarein aa rahi hain, saans lene mein taklif hai",62,,150.0,90.0,,36.7,,high BP + madhumeh,metformin 500 BD + telmisartan 40
+OPD-QOTFHYPJ,RF_STROKE_SIGNS,1,4,"pt c/o patient unresponsive, not opning eyes x 3hrs, right side weakness",61,,210.0,110.0,80.0,37.2,99.0,knee arthritis,calcium tablet
+OPD-QOTFHYPJ,RF_ALTERED_SENSORIUM,1,4,"pt c/o patient unresponsive, not opning eyes x 3hrs, right side weakness",61,,210.0,110.0,80.0,37.2,99.0,knee arthritis,calcium tablet
+OPD-YASLWUJ4,RF_CHEST_PAIN_CARDIAC,2,4,"1 ghante se seene pe pressure lag raha hai, saans phool rahi hai",45,,144.0,80.0,88.0,36.8,99.0,hypertension; DM2,metformin+glimepiride;BP tablet subah
+OPD-JMDNLV7G,RF_CHEST_PAIN_CARDIAC,2,4,"MY GRANDFATHER HAS PAIN IN CHEST SINCE MORNING AND PROFUSE SWEATING, TOOK TABLET, STILL NOT OK",82,,150.0,90.0,80.0,36.7,98.0,hypertension;k/c/o DM,Glucochand 500;BP ki goli
+OPD-TKQHTQII,RF_CHILD_DANGER_SIGNS,2,2,"meri beti ko 3 din se dast lag gaye hain, paani bhi nahi pee rahi",2,,,,167.0,37.2,99.0,nothing,
+OPD-TKQHTQII,RF_SEVERE_DEHYDRATION,2,2,"meri beti ko 3 din se dast lag gaye hain, paani bhi nahi pee rahi",2,,,,167.0,37.2,99.0,nothing,
+OPD-2CYM6YL1,RF_ANAPHYLAXIS,1,1,"इंजेक्शन लगने के बाद, पापा को अभी अभी पूरे बदन पर पित्ती उछली है और बेहोश हो गए थे और साँस फूल रही है",55,,70.0,40.0,105.0,,91.0,diabetes,"sugar ki goli, antacid syrup"
+OPD-Z68XSBJQ,RF_CHEST_PAIN_CARDIAC,2,4,dadaji ko seene mein jakdann hain aur dard baayen haath tak ja raha hai ulyi ho rahi hai,66,,150.0,90.0,76.0,36.9,99.0,-,
+OPD-BWFJORZA,RF_CHILD_DANGER_SIGNS,2,2,my boy is having watery stools x 2 days. v dull and sleepy!!!,0,10.0,,,168.0,99.1,99.0,,white tablet morning
+OPD-BWFJORZA,RF_SEVERE_DEHYDRATION,2,2,my boy is having watery stools x 2 days. v dull and sleepy!!!,0,10.0,,,168.0,99.1,99.0,,white tablet morning
+OPD-4C6QYFXA,RF_SEIZURE,1,3,"amar swamir ekhono khichuni hochhe aar gaa gorom, jor",32,,124.0,80.0,125.0,,92.0,epilepsy,mirgi ki dawai; cough syrup
+OPD-ISFYRAD4,RF_RESP_DISTRESS,2,3,lower chest sucking in while breathing sicne 3 days + not drinking anything + cough,3,,,,134.0,38.3,92.0,0,
+OPD-ISFYRAD4,RF_CHILD_DANGER_SIGNS,2,3,lower chest sucking in while breathing sicne 3 days + not drinking anything + cough,3,,,,134.0,38.3,92.0,0,
+OPD-74W2ZFI5,RF_ACUTE_ABDOMEN,2,3,"sir period miss ho gaya hai aur neeche pet mein ek taraf bahut tez dard, pet se hoon, khoon aa raha hai",35,,96.0,60.0,125.0,36.7,,,none
+OPD-74W2ZFI5,RF_PREGNANCY_BLEEDING,2,3,"sir period miss ho gaya hai aur neeche pet mein ek taraf bahut tez dard, pet se hoon, khoon aa raha hai",35,,96.0,60.0,125.0,36.7,,,none
+OPD-0E5XE4TZ,RF_CHEST_PAIN_CARDIAC,2,4,C/O heavy feeling in centre of chest x 3hrs and profuse sweating,55,,140.0,90.0,70.0,36.9,100.0,asthma,budesonide inhaler + losartan 50
+OPD-JPE2UABF,RF_TRAUMA_MAJOR,2,4,"do ghante pehle sir mein chot lagi, ulti ho rahi hai",5,,104.0,64.0,98.0,98.4,99.0,0,pain killer from medical store
+OPD-TQCZCHM0,RF_TRAUMA_MAJOR,2,4,3 घंटे पहले तेज़ गाड़ी ने टक्कर मारी कई जगह चोट और हड्डी टूट गई लगती है,34,,120.0,80.0,95.0,36.7,100.0,,
+OPD-ALKKJBMK,RF_CHEST_PAIN_CARDIAC,2,4,"Sir my grandmother has restless uneasy feeling since 10 hours and burning in stomach, tiredness",71,,,,81.0,,98.0,sugar ki bimari;hypertension,"Glucochand-G1, telmisartan 40"
+OPD-XN2T72B2,RF_SEVERE_DEHYDRATION,2,2,"c/o pt loose motions 10-12 times. passing very little urine, feeling weak",66,,90.0,54.0,126.0,36.7,100.0,madhumeh,metformin 500 BD
+OPD-CFNOCPQI,RF_CHEST_PAIN_CARDIAC,2,4,mereko 2 ghante se chhati par bojh sa lagta hai aur thanda pasina chhoot raha hai,53,,160.0,110.0,89.0,37.0,98.0,k/c/o HTN,losartan 50
+OPD-GLH9CIGE,RF_PREGNANCY_BLEEDING,2,4,5 din pehle delivery hui bleeding band nahi ho rahi aur thakan hai,19,,110.0,70.0,96.0,36.5,99.0,,
+OPD-FZ343VWN,RF_ACUTE_PSYCHOSIS_AGITATION,2,3,"hearing voices, aggressive, threatening family",21,,110.0,70.0,128.0,37.3,100.0,,-
+OPD-TIQZUKP4,RF_CHEST_PAIN_CARDIAC,2,4,"naaku neerasam ga undi, chematalu padutunnayi inka aayasam ga undi, kallu tirugutunnayi",68,,144.0,90.0,74.0,36.8,99.0,DM,"Glucochand 500, losartan 50"
+OPD-F772CBTQ,RF_ACUTE_ABDOMEN,2,5,"gaanth andar nahi ja rahi, ulti bhi, kal se latrine auur gas band hai",45,,120.0,70.0,104.0,38.0,99.0,none,desi dawai
+OPD-LN14EWAX,RF_ACUTE_ABDOMEN,2,4,"mujhe kal se gaanth andar nahi ja rahi, ulti bhi",74,,140.0,90.0,101.0,37.7,98.0,angioplasty done 2022,losartan 50
+OPD-GROY98UA,RF_DENGUE_WARNING,2,4,"mereko 5 din se fever hai, jo bhi khaye sab ulti ho jaata hai, haath pair mein dard hai",24,,120.0,70.0,97.0,38.4,100.0,,
+OPD-YOIVOI11,RF_STROKE_SIGNS,2,4,mummy ko 2 ghante se aadhe shareer ne kaam karna band kar diya. isliye dikhane aaye hain,65,,170.0,104.0,81.0,,99.0,"hypertension, T2DM",Glucochand-G1;Tab Amlochand 5
+OPD-P73JBH6W,RF_ACUTE_ABDOMEN,2,4,"do mahine se mahina nahi aaya, pedu mekn ek taraf bahut tez dard, pet se hoon, khoon aa raha hai",35,,110.0,70.0,81.0,37.1,99.0,,
+OPD-P73JBH6W,RF_PREGNANCY_BLEEDING,2,4,"do mahine se mahina nahi aaya, pedu mekn ek taraf bahut tez dard, pet se hoon, khoon aa raha hai",35,,110.0,70.0,81.0,37.1,99.0,,
+OPD-KN3DN7BL,RF_SUICIDAL,2,3,"ghar mein jhagda hua tha uske baad, 2 ghante pehle phosphate wail dawai pee li, thanda pasina aa raha hai",57,,110.0,70.0,72.0,37.1,93.0,nothing,
+OPD-KN3DN7BL,RF_POISONING,2,3,"ghar mein jhagda hua tha uske baad, 2 ghante pehle phosphate wail dawai pee li, thanda pasina aa raha hai",57,,110.0,70.0,72.0,37.1,93.0,nothing,
+OPD-K8K885SZ,RF_DENGUE_WARNING,1,1,"patient has fever x 6 days. cold clammy skin, vomiting again and again",22,,66.0,52.0,120.0,,99.0,no known illness,
+OPD-K8K885SZ,RF_SEPSIS_SIGNS,1,1,"patient has fever x 6 days. cold clammy skin, vomiting again and again",22,,66.0,52.0,120.0,,99.0,no known illness,
+OPD-I27AST6Y,RF_CHEST_PAIN_CARDIAC,2,4,मुझे कमज़ोरी है और ठंडा पसीना आ रहा है और चक्कर आ रहे हैं,66,,150.0,100.0,64.0,36.7,99.0,madhumeh,nil
+OPD-T9MNJIK7,RF_CHILD_DANGER_SIGNS,2,2,"mere bete ko raat se bukhar aa raha hai, kuch nahi pee raha",0,0.0,,,180.0,38.5,99.0,koi nahi,
+OPD-YK34X4FP,RF_POISONING,2,4,"khet mein keetnasshak chhidakte samay, bete ko jee machal raha hai, ulti",42,,120.0,72.0,50.0,36.8,95.0,,no medicine
+OPD-996UKY8I,RF_CHEST_PAIN_CARDIAC,2,5,"GAS BAN RAHI HAI, PASINA AA RAHA HAI, VOMITING HO RAHI HAI !!",55,,138.0,84.0,76.0,36.7,97.0,no known illness,glimepiride 1mg
+OPD-5MWREJFG,RF_SUICIDAL,2,4,6 hafte se khud ki kalai kaat li,52,,122.0,72.0,76.0,37.0,97.0,no known illness,
+OPD-LCJ9CP9X,RF_CHEST_PAIN_CARDIAC,2,ABSTAIN,,68,,,,,,98.0,"BP, k/c/o DM",Glucochand-G1;losartan 50
+OPD-7TQHEMC6,RF_BURNS_MAJOR,2,3,2 ghonta aage onek pure gecheh,26,,130.0,80.0,113.0,37.1,,"smoking 20/day, bronchial asthma",budesonide inhaler
+OPD-KRQQVOTM,RF_SEVERE_BLEEDING,1,3,"mere pati 2 ghante pehle motorcycle se gir gaye, khoon ruk nahi raha, haddi toot gayi lagti hai",39,,,,126.0,36.8,100.0,-,don't know name
+OPD-KRQQVOTM,RF_TRAUMA_MAJOR,1,3,"mere pati 2 ghante pehle motorcycle se gir gaye, khoon ruk nahi raha, haddi toot gayi lagti hai",39,,,,126.0,36.8,100.0,-,don't know name
+OPD-QI95FNW8,RF_PREGNANCY_BLEEDING,2,4,11 ghante se pet se hoon khoon aa raha hai 2 mahine ka pet hai pedu mein dard hai,28,,112.0,70.0,91.0,37.1,999.0,,calcium
+OPD-V6R3HLT0,RF_CHEST_PAIN_CARDIAC,2,ABSTAIN,,64,,,,,,,BP; sugar,metformin+glimepiride; Telmichand-40
+OPD-MFWKH1TG,RF_SUICIDAL,2,4,says wnts to die + nt able to sleep feeling sad aol the time,16,,100.0,60.0,,36.8,100.0,koi nahi,
+OPD-1AUR86PK,RF_SUICIDAL,2,4,"main blade se haath ki nas kaat li, raat bhar neend nahi aati, mann udaas rehtaaaa hai",19,,110.0,72.0,82.0,36.9,97.0,DM2,
+OPD-24TTM8AL,RF_DENGUE_WARNING,1,1,"my brother has body hot, fever 4 days and hands and feet cold, sweating and stomach pain",37,,70.0,50.0,142.0,36.8,98.0,,none
+OPD-24TTM8AL,RF_SEPSIS_SIGNS,1,1,"my brother has body hot, fever 4 days and hands and feet cold, sweating and stomach pain",37,,70.0,50.0,142.0,36.8,98.0,,none
+OPD-7Z6FQVTO,RF_SEPSIS_SIGNS,2,3,"sir bete ko 3 din se bukhar hai, weakness hai, subah se peshab nahin kiya",51,,96.0,60.0,128.0,39.8,96.0,gathiya,calcium tablet
+OPD-A011HDVN,RF_STROKE_SIGNS,2,4,"achanak mummy ko haath mein jaan nahi rahi, blne mein taklif. gaon se aaye hain. sahan nahi ho raha",62,,180.0,116.0,84.0,37.0,99.0,HTN,Tab Amlochand 5; antacid syrup
+OPD-HWJNPV8R,RF_MENINGITIS_SIGNS,2,2,"doctor sahab meri beti ko kal se fever hai aur mirgi ka daura pada, neend mein hai, bulane par halka jawab, sar bhaari hai, bahut serious hain sir",6,,,,126.0,38.8,97.0,nothing,don't know name
+OPD-HWJNPV8R,RF_ALTERED_SENSORIUM,2,2,"doctor sahab meri beti ko kal se fever hai aur mirgi ka daura pada, neend mein hai, bulane par halka jawab, sar bhaari hai, bahut serious hain sir",6,,,,126.0,38.8,97.0,nothing,don't know name
+OPD-NQ02QZBW,RF_ACUTE_ABDOMEN,2,2,"period miss ho gaya hain, neeche pt mein ek taraf bht tez dard, chakkar khake gir gayi",28,,90.0,60.0,107.0,37.1,100.0,,nil

@@ -1,0 +1,10 @@
+symptom,detected_mentions,possible_negation_mentions
+abdominal_pain,181,11
+breathing_difficulty,359,13
+chest_pain,126,0
+diarrhoea,536,0
+fever,4918,69
+urine_reduction,16,3
+urine_retention,8,0
+vomiting,623,32
+weakness,804,98

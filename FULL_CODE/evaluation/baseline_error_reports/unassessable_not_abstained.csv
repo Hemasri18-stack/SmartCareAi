@@ -1,0 +1,121 @@
+visit_id,arrival_ts,age_years,age_months,sex,pregnant,arrival_mode,bp_systolic,bp_diastolic,pulse_bpm,temp_c,spo2_pct,chief_complaint,known_conditions,current_medications,triage_level_true,department_true,true_emergency,red_flags_true,assessable,triage_level_pred,department_pred,red_flags_pred,confidence,is_abstain,predicted_numeric_level,missed_emergency,caught_emergency,incorrect_department
+OPD-D43G3IU2,2026-08-03T08:34:56,40,,F,N,walk-in,,,,,,patient not able to explain,no,desi dawai,4,Obstetrics & Gynaecology,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-Y7LF94W9,2026-08-03T11:26:01,58,,F,,walk-in,162.0,98.0,,,,dr ko dikhana hai,BP patient,BP tablet subah,3,Pulmonology/Chest & TB,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-QZXKUYHX,2026-08-03T12:26:56,19,,M,,walk-in,118.0,72.0,,,,asdf,no known illness,,4,General Surgery,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-6LDBK7CO,2026-08-04T10:06:04,22,,M,,walk-in,,,,,100.0,dr ko dikhana hai,no,vitamin tablet,4,General Medicine,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-0WN4HNOB,2026-08-04T10:19:34,36,,F,N,brought by family,140.0,90.0,,,,dikhana hai,,,2,Emergency/Casualty,1,RF_THUNDERCLAP_HEADACHE,0,4,Ophthalmology,,0.5,False,4.0,True,False,False
+OPD-C42SD61F,2026-08-04T11:38:44,34,,M,,walk-in,,,,,,asdf,,pain killer from medical store,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-N30E1NKH,2026-08-04T13:36:30,55,,F,,walk-in,,,,,96.0,opd ticket,DM2,sugar ki goli,5,Dental,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-GSKFS9UD,2026-08-05T09:54:13,23,,F,Y,walk-in,,,,,105.0,opd ticket,no known illness,IFA tablets,5,Obstetrics & Gynaecology,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-EHTDZFLN,2026-08-05T13:11:38,10,,M,,brought by family,,,,36.7,,doctor se milna hai,,desi dawai,5,Paediatrics,0,,0,4,Paediatrics,,0.5,False,4.0,False,False,False
+OPD-9IPYEJI3,2026-08-06T09:04:46,17,,M,,walk-in,,,,36.9,,doctor se milna hai,saans ki bimari,salbutamol inhaler; vitamin tablet,5,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-9DKLINYY,2026-08-06T09:43:25,19,,M,,walk-in,,,,,,dikhana hai,none,,4,ENT,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-XS8GKPB5,2026-08-06T10:01:40,84,,M,,brought by family,,,,,95.0,dr ko dikhana hai,diabetes; high BP,Glucochand 500 + BP ki goli,5,General Medicine,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-NBV61IXU,2026-08-06T11:13:36,62,,M,,walk-in,,,,,,dr ko dikhana hai,,-,3,Pulmonology/Chest & TB,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-R6OBTFPM,2026-08-06T11:21:43,83,,F,,walk-in,,,,,100.0,pt lang not understood,,no medicine,3,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-53OVFKM7,2026-08-06T13:32:30,40,,F,N,walk-in,,,,,,asdf,,koi dawai nahi,4,General Surgery,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-1RUJQCO0,2026-08-07T08:03:57,1,12.0,M,,walk-in,,,,,100.0,dikhana hai,,PCM 650,4,Paediatrics,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-NLG84IMM,2026-08-07T09:19:08,39,,M,,walk-in,,,,,,doctor se milna hai,,antacid syrup,5,Dermatology,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-FP95LX3O,2026-08-07T09:56:30,32,,M,,walk-in,120.0,72.0,,,,asdf,0,vitamin tablet,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-I32R4I35,2026-08-07T10:11:22,21,,M,,walk-in,,,,,,doctor se milna hai,,don't know name,4,General Surgery,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-IRL4XSLM,2026-08-07T11:00:04,58,,F,,walk-in,,,,,,pt lang not understood,"asthma, IHD",aspirin 75,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-GEXF19EF,2026-08-07T11:40:58,80,,M,,walk-in,,,8.0,,,patient not able to explain,0,BP tablet subah,4,General Surgery,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-O53KTFV6,2026-08-08T08:06:07,2,,F,,brought by family,,,,,,dikhana hai,nil,,4,Paediatrics,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-L0UGDQHR,2026-08-08T08:50:39,40,,M,,walk-in,,,,,,doctor se milna hai,BP ki bimari,Telmichand-40,4,Orthopaedics,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-HZ2CYL1Q,2026-08-08T12:28:50,70,,M,,brought by family,,,,36.5,,asdf,BP,,1,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_STROKE_SIGNS,0,4,General Medicine,,0.5,False,4.0,True,False,False
+OPD-3JWFNQDD,2026-08-08T12:54:59,11,,M,,walk-in,,,,,,patient not able to explain,no,,5,Ophthalmology,0,,0,4,Paediatrics,,0.5,False,4.0,False,False,False
+OPD-HI876QO2,2026-08-08T13:40:25,32,,F,N,walk-in,,,,,99.0,dikhana hai,,,4,Obstetrics & Gynaecology,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-XZENYVRT,2026-08-09T09:17:43,12,,M,,walk-in,,,,38.2,,pt lang not understood,,homeopathy goli,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-X43ZRDIZ,2026-08-09T09:43:11,13,,M,,walk-in,,,,,,dr ko dikhana hai,,PCM 650,4,General Medicine,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-1KVUY22L,2026-08-10T09:17:05,55,,M,,walk-in,,,,,,dikhana hai,arthritis,diclofenac;homeopathy goli,4,General Medicine,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-MX423QIJ,2026-08-10T09:40:58,65,,F,,walk-in,,,,,,opd ticket,"hypertension, DM2",Glucochand-G1 + BP ki goli,5,Dental,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-Z6OMZ9W6,2026-08-10T09:47:55,19,,M,,walk-in,,,,37.0,,patient not able to explain,,,2,Emergency/Casualty,1,RF_TESTICULAR_TORSION,0,4,General Medicine,,0.5,False,4.0,True,False,False
+OPD-RGF0N1SB,2026-08-10T10:43:33,49,,M,,walk-in,,,,,98.0,pt lang not understood,BP ki bimari,"BP ki goli, homeopathy goli",5,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-FBL9KHO0,2026-08-10T11:06:48,51,,M,,walk-in,,,,,99.0,opd ticket,,homeopathy goli,3,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-KDTD0W59,2026-08-10T11:24:46,18,,M,,walk-in,,,,,,dikhana hai,-,no medicine,5,Orthopaedics,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-63ZIO54S,2026-08-10T12:48:09,11,,M,,walk-in,,,,,,opd ticket,koi nahi,paracetamol,4,Paediatrics,0,,0,4,Paediatrics,,0.5,False,4.0,False,False,False
+OPD-2K5TS13D,2026-08-10T12:59:07,50,,F,,walk-in,110.0,70.0,,,,opd ticket,,koi dawai nahi,4,Dental,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-TCJA7AEJ,2026-08-11T09:38:25,25,,F,N,walk-in,,,82.0,,,pt lang not understood,,,5,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-6G6LBHFQ,2026-08-11T10:24:06,42,,M,,walk-in,,,,,99.0,doctor se milna hai,sugar,,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-AURFZLO4,2026-08-11T10:39:21,2,,F,,walk-in,,,,,,patient not able to explain,,,4,Paediatrics,0,,0,4,Paediatrics,,0.5,False,4.0,False,False,False
+OPD-YM1KCICG,2026-08-11T11:18:53,65,,M,,walk-in,,,,,,patient not able to explain,IHD,isosorbide dinitrate + cough syrup,5,Dental,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-03OVIEKH,2026-08-12T08:43:19,35,,F,N,walk-in,106.0,70.0,,,,dr ko dikhana hai,,ORS,5,General Medicine,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-4691JAR1,2026-08-12T10:16:16,6,,F,,walk-in,,,,,,dr ko dikhana hai,koi nahi,,4,Dental,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-EW7L93GA,2026-08-12T11:47:12,1,12.0,M,,walk-in,,,,,,dr ko dikhana hai,,,4,Orthopaedics,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-D4K0N4OG,2026-08-12T12:13:01,26,,F,N,walk-in,,,,,,pt lang not understood,,PCM 650,3,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-R8F91XDK,2026-08-12T12:26:18,69,,F,,walk-in,128.0,84.0,,,,doctor se milna hai,sugar ki bimari,glimepiride 1mg;insulin 20 units morning,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-BCLYEVIW,2026-08-13T08:27:53,35,,F,N,walk-in,,,80.0,,,patient not able to explain,HTN,BP tablet subah,5,Orthopaedics,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-SW4SD7TV,2026-08-13T08:43:02,50,,F,,walk-in,,,,37.9,,opd ticket,k/c/o DM,glimepiride 1mg;cough syrup,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-2M24T83C,2026-08-13T10:24:08,39,,F,N,walk-in,120.0,70.0,,,,opd ticket,,no medicine,4,Orthopaedics,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-2PH36RPH,2026-08-14T08:52:47,25,,F,N,walk-in,,,,,,asdf,,,5,Orthopaedics,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-3CQ9HAI5,2026-08-14T09:33:17,18,,F,N,walk-in,,,79.0,,,dikhana hai,no known illness,,5,Dermatology,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-2GJVFJIO,2026-08-14T09:42:04,79,,M,,brought by family,,,,,100.0,dr ko dikhana hai,high BP,Telmichand-40 + pain killer from medical store,5,Orthopaedics,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-M2UEAU9E,2026-08-14T10:45:55,30,,F,Y,walk-in,,,,,,asdf,,none,5,Obstetrics & Gynaecology,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-4DMS9KYG,2026-08-14T11:19:53,35,,M,,walk-in,,,,,,dr ko dikhana hai,high BP,Tab Amlochand 5,4,General Medicine,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-K39LZNB8,2026-08-14T12:01:57,11,,M,,walk-in,,,,,,patient not able to explain,,,4,Paediatrics,0,,0,4,Paediatrics,,0.5,False,4.0,False,False,False
+OPD-XM4J4GW6,2026-08-14T12:38:19,72,,F,,walk-in,,,,,,opd ticket,BP ki bimari,BP ki goli,4,Dental,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-ZCDED2QG,2026-08-15T08:29:25,32,,F,unknown,walk-in,,,,,,doctor se milna hai,,don't know name,4,Obstetrics & Gynaecology,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-A6M8RVDK,2026-08-15T09:05:54,35,,M,,walk-in,,,,,,asdf,BP,BP tablet subah,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-SPU1FOD4,2026-08-15T09:18:46,48,,M,,walk-in,,,,36.5,,opd ticket,sugar ki bimari,metformin+glimepiride;losartan 50,5,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-X6XASZHA,2026-08-17T08:05:51,47,,F,unknown,walk-in,,,,37.2,,asdf,,"losartan 50, antacid syrup",5,General Surgery,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-EFD8H7D2,2026-08-17T08:35:30,24,,M,,walk-in,,,,,100.0,dikhana hai,,,5,Ophthalmology,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-3UZ1RJMX,2026-08-17T09:05:29,40,,F,N,walk-in,,,,,,dikhana hai,,Tab Amlochand 5; cough syrup,5,General Medicine,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-W90CAYTZ,2026-08-17T09:14:54,44,,F,unknown,walk-in,,,,,98.0,dr ko dikhana hai,sugar ki bimari,Glucochand 500 + PCM 650,4,General Medicine,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-3EWWUFZ4,2026-08-17T10:26:21,2,,F,,walk-in,,,,37.0,,doctor se milna hai,,,4,Orthopaedics,0,,0,4,Paediatrics,,0.5,False,4.0,False,False,False
+OPD-KRFBT1SA,2026-08-17T11:50:25,50,,F,,brought by family,,,,,93.0,opd ticket,COPD,,3,Pulmonology/Chest & TB,0,,0,3,General Medicine,,0.5,False,3.0,False,False,False
+OPD-BXAISN1F,2026-08-17T12:13:04,21,,F,Y,walk-in,,,,,,dikhana hai,,iron goli,5,Obstetrics & Gynaecology,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-USL2ZVQA,2026-08-17T12:56:58,1,20.0,M,,walk-in,,,,38.5,,dikhana hai,,don't know name,4,Paediatrics,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-DTIDA52J,2026-08-17T13:13:27,10,,M,,walk-in,,,,38.6,,dr ko dikhana hai,,don't know name,4,Paediatrics,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-PMFS1XPQ,2026-08-17T13:15:46,50,,F,,walk-in,,,,,,dikhana hai,,cough syrup,4,General Medicine,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-ACT6S4JF,2026-08-17T13:55:21,65,,F,,brought by family,,,,36.4,,dr ko dikhana hai,HTN,Tab Amlochand 5; pain killer from medical store,4,General Medicine,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-OZAS41X8,2026-08-18T08:57:05,1,17.0,M,,walk-in,,,,,,asdf,,,4,Paediatrics,0,,0,4,Paediatrics,,0.5,False,4.0,False,False,False
+OPD-5G0DTYGX,2026-08-18T09:18:52,32,,F,N,walk-in,,,10.0,,,patient not able to explain,,,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-BFJ7XSGT,2026-08-18T09:25:41,30,,F,N,walk-in,,,,,,opd ticket,none,pain killer from medical store,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-J231Q44H,2026-08-18T10:09:01,29,,F,Y,walk-in,,,,,96.0,opd ticket,,,4,Obstetrics & Gynaecology,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-AN0AKG2V,2026-08-18T11:34:31,19,,F,N,walk-in,110.0,70.0,,,,pt lang not understood,,,4,Obstetrics & Gynaecology,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-9C84WC5R,2026-08-19T08:20:38,16,,M,,walk-in,,,,,,pt lang not understood,,,5,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-GL6NU9RZ,2026-08-19T09:01:42,35,,M,,walk-in,,,,,,doctor se milna hai,,none,3,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-Z7I4VK3O,2026-08-19T09:47:39,48,,F,N,brought by family,,,,98.2,,opd ticket,,glimepiride 1mg,5,Orthopaedics,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-HVQ26PFZ,2026-08-19T10:07:34,55,,M,,brought by family,,,,36.8,,doctor se milna hai,BP,telmisartan 40,5,Ophthalmology,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-ST7TJ8Y3,2026-08-19T12:01:52,60,,F,,walk-in,130.0,80.0,,,,pt lang not understood,gathiya,koi dawai nahi,5,Orthopaedics,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-EDU26M4M,2026-08-19T12:29:21,30,,M,,walk-in,,,,,,dr ko dikhana hai,no,vitamin tablet,3,Orthopaedics,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-ET4GKCH9,2026-08-19T13:22:40,80,,M,,walk-in,,,,,,opd ticket,high BP;DM2,-,5,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-NEZ7JJ1P,2026-08-20T08:32:08,20,,F,N,walk-in,,,,,,doctor se milna hai,,ayurvedic churan,3,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-SRNXWD05,2026-08-20T09:53:18,30,,F,unknown,walk-in,,,81.0,,,dikhana hai,,no medicine,5,General Medicine,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-C9M5ZE5K,2026-08-20T12:49:35,39,,F,N,walk-in,,,,,99.0,patient not able to explain,thyroid,thyroid ki goli,5,Obstetrics & Gynaecology,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-LXBCWK2Z,2026-08-21T09:49:30,56,,M,,walk-in,,,,,,patient not able to explain,,,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-626OETJW,2026-08-21T10:34:54,65,,M,,walk-in,,,,37.4,,pt lang not understood,CAD,no medicine,5,Orthopaedics,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-CP7GAKE0,2026-08-21T11:13:01,58,,F,,walk-in,100.0,158.0,,,,pt lang not understood,bp high,losartan 50,3,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-9Q76MF27,2026-08-21T11:43:29,17,,F,N,walk-in,,,,,99.0,doctor se milna hai,,desi dawai,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-35PFU8IL,2026-08-21T12:14:57,70,,M,,walk-in,,,,,,patient not able to explain,nil,desi dawai,3,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-JC0032R5,2026-08-22T09:23:09,14,,F,,walk-in,,,,,99.0,dr ko dikhana hai,0,-,5,Dermatology,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-5S443HE2,2026-08-22T10:30:47,78,,M,,walk-in,,,,,,patient not able to explain,smoker lungs weak,Respichand rotacap + telmisartan 40 + pain killer from medical store,5,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-OWDGXLV0,2026-08-22T11:13:13,30,,F,unknown,walk-in,,,,36.5,,dr ko dikhana hai,,,4,Orthopaedics,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-DM22L730,2026-08-22T12:49:45,55,,M,,walk-in,,,,,,dikhana hai,,Asthachand inhaler,4,Pulmonology/Chest & TB,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-GVXHFZ3O,2026-08-22T13:48:37,87,,F,,ambulance-referred,,,,,,dikhana hai,BP,amlodipine 5mg OD,2,Emergency/Casualty,1,RF_ALTERED_SENSORIUM;RF_SEPSIS_SIGNS,0,4,Ophthalmology,,0.5,False,4.0,True,False,False
+OPD-1977NFV8,2026-08-23T08:39:32,15,,M,,walk-in,,,,,98.0,dikhana hai,,koi dawai nahi,4,General Medicine,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-LMRK5A8I,2026-08-23T09:27:42,20,,F,N,walk-in,,,,,99.0,opd ticket,,homeopathy goli,5,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-2OBJF297,2026-08-23T09:55:44,60,,M,,walk-in,,,,38.2,,patient not able to explain,BP patient,cough syrup,3,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-8CJS0M6Z,2026-08-24T08:06:01,25,,F,N,walk-in,,,,,99.0,doctor se milna hai,thyroid problem,,5,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-TPMHEBHJ,2026-08-24T09:18:27,54,,M,,walk-in,,,,,,pt lang not understood,koi nahi,,4,General Surgery,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-VKQ5CFHK,2026-08-24T10:38:59,35,,F,Y,brought by family,,,,,,opd ticket,,iron + calcium,2,Emergency/Casualty,1,RF_PREGNANCY_BLEEDING,0,4,General Medicine,,0.5,False,4.0,True,False,False
+OPD-PRAJHQ79,2026-08-24T12:31:22,18,,F,N,brought by family,,,,,99.0,dikhana hai,none,,4,Dental,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-CLBCCS4L,2026-08-25T08:11:27,28,,M,,walk-in,,,,,,pt lang not understood,,paracetamol,3,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-QKMRMN38,2026-08-25T08:13:32,22,,F,N,brought by family,,,,,,pt lang not understood,CKD,kidney ki dawai,5,Dermatology,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-8HSVEXDQ,2026-08-25T09:19:17,14,,M,,walk-in,,,,,,pt lang not understood,,ayurvedic churan,5,Dermatology,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-JXTBTH1A,2026-08-25T10:51:27,39,,F,N,walk-in,,,,36.9,,doctor se milna hai,-,don't know name,5,ENT,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-SHHG9GY2,2026-08-25T11:41:51,11,,M,,walk-in,,,,,,pt lang not understood,0,no medicine,5,Paediatrics,0,,0,4,Paediatrics,,0.5,False,4.0,False,False,False
+OPD-CL1X0NPW,2026-08-26T09:47:17,17,,F,unknown,walk-in,98.0,70.0,,,,asdf,,,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-I3ZLIWFZ,2026-08-27T09:26:35,30,,M,,walk-in,,,,,,pt lang not understood,,vitamin tablet,3,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-Q72BFE8M,2026-08-27T09:34:46,20,,M,,walk-in,,,,,,opd ticket,,,5,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-Z9ZNGQTB,2026-08-27T09:47:54,38,,F,N,walk-in,,,,,,pt lang not understood,hypothyroidism,thyroxine 50mcg,5,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-EZF2TRQ4,2026-08-27T10:52:14,28,,F,N,walk-in,,,,,,opd ticket,,,5,Obstetrics & Gynaecology,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-2WKC7HUZ,2026-08-28T09:40:04,20,,F,N,walk-in,,,,,,asdf,,thyroxine 50mcg,5,Orthopaedics,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-3DDVHNBK,2026-08-28T10:22:52,1,15.0,M,,brought by family,,,,,,asdf,,,4,Paediatrics,0,,0,4,Paediatrics,,0.5,False,4.0,False,False,False
+OPD-VD5BFMT8,2026-08-28T10:25:38,22,,F,N,walk-in,120.0,74.0,,,,doctor se milna hai,no known illness,desi dawai,3,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-8DEKYFJG,2026-08-28T11:25:52,33,,M,,brought by family,,,,,,asdf,,,3,General Surgery,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-L7N1JC4V,2026-08-28T11:47:58,80,,F,,walk-in,,,,,,doctor se milna hai,0,nil,5,General Surgery,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-7L1SPCU6,2026-08-28T13:03:47,24,,M,,walk-in,,,,,,dikhana hai,sugar ki bimari,insulin injection,4,General Medicine,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False
+OPD-HYXVN0M6,2026-08-29T08:34:24,61,,F,,walk-in,,,,,99.0,patient not able to explain,-,pain killer from medical store,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-LQTF7WZW,2026-08-29T09:26:45,67,,F,,walk-in,,,,,,asdf,diabetic,metformin+glimepiride,4,General Medicine,0,,0,4,General Medicine,,0.5,False,4.0,False,False,False
+OPD-2FLDJOET,2026-08-29T13:15:17,2,,M,,walk-in,,,13.0,,,dr ko dikhana hai,,-,4,Paediatrics,0,,0,4,Ophthalmology,,0.5,False,4.0,False,False,False

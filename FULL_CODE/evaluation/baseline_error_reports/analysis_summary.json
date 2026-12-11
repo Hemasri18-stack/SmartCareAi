@@ -1,0 +1,11 @@
+{
+    "records_analysed": 21455,
+    "true_emergencies": 855,
+    "caught_emergencies": 474,
+    "missed_emergencies": 381,
+    "emergency_recall": 0.5543859649122806,
+    "unassessable_cases": 413,
+    "abstained_cases": 293,
+    "unassessable_not_abstained": 120,
+    "incorrect_department_cases": 7382
+}

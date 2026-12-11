@@ -1,0 +1,394 @@
+visit_id,complaint,symptom,matched_phrase,negation_candidate,candidate_status
+OPD-VL9FGDHV,"mereko 11 din se bukhar utar hi nahi raha, kai din ho gaye aur sar mein dard hai, haath pair mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-Z3OEOVZD,"mujhe raat se tez bukhar utar nahi raha, gaon se aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-K30D1S8S,13 din se kai dinon se bukhar utar nahi raha aur poore sharser mein dard hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-M7TUWDW8,mujhe 1 din se bahut tez fever h bhookh nahi lagti,fever,fever,nahi,POSSIBLY_NEGATED
+OPD-C431RZSE,"body hot, fever + not eatng properly",fever,fever,not,POSSIBLY_NEGATED
+OPD-XXE80OQO,"doctor sahab tez bukhar utar nhi raha, bhookh nahi lagti, laal daane nikle hain",fever,bukhar,nhi,POSSIBLY_NEGATED
+OPD-RTAJZM2H,"humko 9 din se kai dinon se bukhar utar nahi raha, bhookh mar gayi hai, poore shareer mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-Y5VT0G1Z,kal raat se tez bukhar utar nahi raha badan dard hai gaon se bus mein aye hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-OSMHII2P,"mere bete ko tez bukhar utar nahi raha, sir dard hai, badan pe laal laal chitte, haath pair toot rahe hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-ZZKOU2TU,"mujhe raat se tez bukhar utar nahi raha, skin pe laal chakatte",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-PJZ0CV8Y,"mere bete ko paanch din se tez bukhar utar nahi raha, shareer par laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-SSAG6K6W,having v high fever not much small problem only,fever,fever,not,POSSIBLY_NEGATED
+OPD-Z40K5VGU,tez bukhar utar nahi raha aur body pe rashes hain - bardasht nahi ho raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-NCP6VEWF,mereko raat se tez bukhar ugar nhi raha,fever,bukhar,nhi,POSSIBLY_NEGATED
+OPD-75KZ4MF3,bachche ko 2 din se tez bukhar uar nahi raha aur body pe rashes hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-W0C7D306,"sir mujhe 5 din se tez bukhar utar nahi raha, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-PFAT740E,"doctor sahab mere bete ko tez bukhar utar nahi raha, skin pe laal chakatte aur bhookh nahi lag rahi. gaon se bus mein aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-QPCBEY1W,"bhaiya humko do din se tez bukhar utar nahi raha, sar mein dard rehta hai aur bhookh nahi lag rahi, badan dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-UX0V4USM,"mereko 13 din se bukhar utar hi nahi raha, kai din ho gaye, body mein jaan nahi, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-7QW40S9P,"mereko raat se tez bukhar utar nahi raha, kamzori hai, haath pair toot rahe hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-DVFIPDD9,"humko saat din se kai dinon se bukhar utar nhi raha, sar dukh raha hai, badan dard hai 🙏🙏",fever,bukhar,nhi,POSSIBLY_NEGATED
+OPD-OIJT5N28,"mereko raat se tez bukhar utar nahi raha, weakness hai, bhookh nahi lagti",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-RT0FL8CV,"bhai ko 14 din se bukhar utar hi nahi raha, kai din ho gaye air badan dard hai aur bhookh nahin lagti",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-V9UMYOLG,"mere bete ko 9 din se kai dinon se bukhar utar nahi raha, sar mein dard ho raha hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-S3IR0NIO,"3 din se tez bukhar utar nahi raha, bhookh mar gayi hai aur shareer par laal daane nikle hain, kamzori hai, bahut buri halat hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-VN13Q0OQ,humko 12 din se kai dinon se bukhar utar nahi raha aur bhookh mar gayi hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-UMELV7FY,"doctor sahab kal raat se tez bukhar utar nahi raha, bhookhh nahi lag rahi aur kamzori hai aur poore shareer mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-3K674W2D,"bachche ko do din se tez bukhar utar nahi raha, bhookh nahi lag rahi, sar mein dard rehta hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-06RI0OGU,"mereko tez bukhar utar nahi raha, haath pair toot rahe haain, bhookh mar gayi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-92YQ8ESH,my son has fever not going for many days from 10 days + no energy,fever,fever,not,POSSIBLY_NEGATED
+OPD-UG0MVZ35,"mereko 11 din se kai dinon se bukhar utar nahi raha aur badan dard hai, sar mein dard rehta hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-WKR7ZAH8,"bhaiya mujhe paanch din se tez bukhar utar nahi raha, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-BEPDA385,"meri beti ko raat se tez bukhar utar nahi raha, sar mein dard hai, body pain hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-PED3H95M,"i am having fever not going for many days from 13 days + no appetite, head pain",fever,fever,not,POSSIBLY_NEGATED
+OPD-0M8744GF,my girl had seizure attack just now high temperature + not fully awake after fits,fever,temperature,not,POSSIBLY_NEGATED
+OPD-JMTNT5C5,"do din se tez bukhar utar nahi raha aur sar mein dard ho raha hai, thakan rehti hai, daane nikal aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-3M5PW9E5,"humko tez bukhar utar nahi raha, bhookh nai lag rahi, sar mein dard ho raha hai, shareer par laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-R3PPXCK3,"humko tez bukhar utar nahi raha, haath pair mein dard hai, bhookh nai lag rahi, body pe rashes hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-OS48I0IU,"isko kal raat se tez bukhar utar nahi raha, laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-LEIA6V6T,i have pain started near navel now right side lower and not feeling hungry mild fever,fever,fever,not,POSSIBLY_NEGATED
+OPD-NG9Z328K,isko raat se tez bukhar utr nahi raha. bahut serious hai sir,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-YDLJL7VS,"humko tez bukhar utar nahi raha, badan pe laal laal chitte, koi badi baat nahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-11PWQPDM,"didi 14 din se bukhar utar hi nahi raha, kai din ho gaye aur bhookhh nahi lagti, medical store se dawai li, aaram nahi mila",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-0JQNN4FZ,"mujhe raat se tz bukhar utar nahi raha, shareer par laal daane nikle hian, sar duukh raha hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-E8609FHY,"bachchi ko tez bukhar utar nahi raha, bhokh mar gayi hain aur daane nikal aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-RJ5K4PEH,"humko 9 din se kai dinon se bukhar utar nahi raha, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-FET46QM0,"tez bukhar utar nahi raha, daane nikall aaye hain aur sar mein dard ho raha hai, poore shareer mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-6K89LBP6,"bachchi ko 13 din se bukhar utar hi nahi raha, kai din ho gaye aur weakness hai, bhookh nahi lagti",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-6VZT415B,"mereko tez bukhar utar nahi raha, bhookh nahi lag rahi aur sar mein dard ho raha hai, kamzori hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-9FJ7SCFC,"pitaji ko paanch din se tez bukhar utar nahi raha, daane nikal aaye hain aur bhookh mar gayi hai, sar dukh raha hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-A7FWWIAP,bachche ko 3 din se tez bukhar utar nahi raha aur bhookh nahi lagti,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-06ID62LK,"mereko 1 din se tez bukhar utar nhi raha, weakness hai, body pain hai",fever,bukhar,nhi,POSSIBLY_NEGATED
+OPD-00CBRCRD,bacche ko tez bukhar utar nahi raha aur bhookh mar gayi hai aur badan pe laal laal chitte,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-HM5KSF6U,patient has fever not going for many dayys from 7 days and feeling weak and body pain,fever,fever,not,POSSIBLY_NEGATED
+OPD-D22HL637,isko 2 din se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-RUCWA7Z7,mere bete ko tez bukhar utar nahi raha aur daane nikal aaye hain aur bhookh mar gayi hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-XNFLWC27,"13 din se kai dinon se bukhar utar nahi raha, thakan rehti hai, bhookh mar gayi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-Q4N06DOL,"mujhe 9 din se kai dinon se bukhar utar nahi raha aur shareer mein jaan nahi, poore shareer mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-UV02RWP9,12 din se kai dinon se bukhar utar nahi raha sar men dard ho raha hai ghareloo upay kiye fark nahi pada,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-WS0AFA77,mujhe kal raat se tez bukhar utar nahi raha aur badan pe laal laal chitte,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-FAZQJ3H1,"didi humko kal raat se tez bukhar utar nahi raha, body pain hai, bhookh nahi lag rahi. goli khayi par theek nahi hua",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-5GGTMBYL,"bachhi ko kal raat se tez bukhar utar nahi raha, shareer par laal daane nikle hain aur bhookh nhi lag rahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-FTIYUSYJ,mereko 12 din se bukhar utar hi nahi raha kai din ho gaye aur badan dard hai sar mein dard h jaan nikal rahi hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-9LWNLANE,"mereko tez bukhar utar nahi raha, laal daane nikle hzin",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-GRO4BS85,i have fever not going for many days 9 days + no appetite..,fever,fever,not,POSSIBLY_NEGATED
+OPD-1PHFMU17,10 din se kai dinon se bukhar utar nahi raha aur poore shareer mein dard hai aur thakan rehti hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-WG9R7XN9,"isko 13 din se kai dinon se bukhar utar nahi raha, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-QG60BBC6,"humko kal raat se tez bukhar utar nahi raha, sar men dard rehta hai, bhookh nahi lag rahi aur haath pair toot rahe hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-B8EHFKQI,mereko chaar din se tez bukhar utar nahi raha aur bhookh nahi lag rahi aur daane nikal aaye hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-SN08IMPL,"bachchi ko tez bukhar utar nahi raha, laal daane nikle hain aur bhookh nai lag rahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-AOI7S69Z,"humko 14 din se bukhar utar hi nahi raha, kai din ho gaye aur bhookh nahi lagti, body mein jaan nai, bahut serious hai sir",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-8WB0A17P,"mereko 5 din se tez bukhar utar nahi raha, sar meon dard rehta hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-AY14DO5T,"mujhe 4 din se tez bukhar utar nahi raha, body pe rashes hain, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-XN1DVAF7,"mereko tez bukhar utar nahi raha, haath pair toot rahe hain aur sar dukh raha hai, bhookh mar gayi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-8DIKSG7V,"mujhe 5 din se tez bukhar utar nahi raha aru skin pe laal chakatte, haath pair mein dard hai, weakness hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-E15JDAWK,mujhe kal raat se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-383ULNIL,i am having fever not going for many days 9 days and head pain,fever,fever,not,POSSIBLY_NEGATED
+OPD-FN4D0JNT,"c/o child fever not going for many days x 7d, pain in head",fever,fever,not,POSSIBLY_NEGATED
+OPD-XIMCZWVS,"2 din se tez bukhar utar nahi raha, bhookh nahi lag rahi, badan dard hai, weakness hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-GT4LLK4W,i am having high temperature amd no energy + boddy ache. headache,fever,temperature,no,POSSIBLY_NEGATED
+OPD-GPMGRJQ6,"3 din se tez bukhar uyar nahi raha, badan dard hai, laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-RNJGCLZF,humko 6 din se kla ahr takhne mein dard chhal nahi pa rahe bukhar chadh raha hai skin pe laal chakatte,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-MKVRZQWY,humko 2 din se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-K2VJVL0S,tez bukhar utar nahi raha aur haath pair toot rahe hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-8J78YGU1,"tez bukhar utar nahi raha, badan dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-MXOZO0OR,"didi bachche ko raat se tez bukhar utar nahi raha, laal daane nikle hain, khana kam kha raha hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-L3QF13RJ,"behen ko raat se tez bukhar utar nahi raha, thakan hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-0W3MCPJI,tez bukhar utar nahi raha. gaon se aaye hain. sahan nahi ho raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-BDXNWQOS,"bachche ko tez bukhar utar nahi raha aur body pe rashes hain, khana kam kha raha hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-D2RK6EFT,mre bete ko 2 din se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-PBY2NHAH,doctor sahab kal raat se teez bukhar utar nahi raha thakan rehti hain sar mein dard rehta hai aur daane nikal aaye hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-7V3NUGSY,"mujhe 5 din se tez bukhar utar nahi raha aur laal daane nikle hain, badan dard hai aur sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-QTJ0W7AD,humko 10 din se kai dinon se bukhar utar nahi raah kamzori hai dawai li par aaram nahin mila,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-5MHZ4NZO,"mereko kal raat se tez bukhar utar nahi raha, haath pair mein dard hai. medical store se dawai li, aaram nahi mila",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-TFPF5B6D,"humko tez bukhar utar nahi raha, thakan hai. kaam pe jaana hai jaldi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-J2IHURRA,"meri beti ko raat se tez bukhar utar nahi raha, shafeer par laal daane nikle hain, dawai li par aaram nai mila",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-DLLBUPD8,kzl raat se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-AVWRU6CI,isko raat se bhot tz fever hai bhookh nahi lagti laal daane nikle hain,fever,fever,nahi,POSSIBLY_NEGATED
+OPD-FN1IX55C,"maa ko tez bukhar utar nahi raha, bhookh nahi lag rahi aur sir dard hai, body pe rashes hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-X2ZVZTUL,"c/o fever not going for many days x 8d, body ache and headache",fever,fever,not,POSSIBLY_NEGATED
+OPD-2L4YWQX8,"mereko 1 din se tez bukhar utar nahi raha, sar mein dard ho raha hai, thakan rehti hai aur badan pe laall laal chitte",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-WZTKVMC5,mujhe 8 din se kai dinon se bukhar utar nahi raha aur bhookh mar gayi hai ghareloo upay kiye fark nahi pada,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-B017C4XV,"i am having fever not going for many days from 7 days, head ache",fever,fever,not,POSSIBLY_NEGATED
+OPD-ZS2MKTX9,"humko tez bukhar utar nahi raha, bhookh nahi lagti, headache hai, laal daane nikle hain..",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-6C7F5955,"humko tez bukhar utar nahi raha, laal daane nikle hain, sir dard hai. bahut tez dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-09Z4OCBV,"mere pati ko kal raat se tez bukhar utar nahi raha, shareer mein jaan nahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-A7SFW1OR,sir bachchi ko 4 din se tez bukhar utar nahi raha aur khana kam kha rahi hai aur body pe rashes hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-H5DI1RX9,"mereko 8 din se kai dinon se bukhar utar nhi raha aur bhookh mar gayi hai, koi badi baat nahi",fever,bukhar,nhi,POSSIBLY_NEGATED
+OPD-5JBB6PDY,"mujhe 4 din se tez bukhar utar nahi raha aur sar bhaari hai, haath pair mein dard h",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-FKFLXAX2,"sir humko 14 din se bukhar utar hi nahi raha, kai din ho gaye aur bhookh nhi lagti, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-VRTPMAJ6,"isko 1 din se tez bukhar utar nahi raha, skin pe laal chakatte, khana kam kha rahi h",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-FEUKCPNR,"tez bukhar utar nahi raha, kana kam kha rahi hoon aur thakan hai aur haath pair mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-7J8I206N,meri beti ko 4 din se tez bukhar utar nahi raha. goli khayi par theek nahi hua,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-42ZJP1UQ,inko kal se tez bukhar utar nahi raha aur haath pair toot rahe hain badan pe laal laal chitte,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-3H0DDN9H,"8 din se bukhar utar hi nahi raha, kai din ho gaye, badan dard hai, bhookh nahi lagti",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-2MQK8BPC,"mujhe tez bukhar utar nahi raha, khana kam kha raha hoon aur laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-RGHZVB6E,"bachchi ko 1 din se tez bukhar utar nahi raha aur body pe rashes hain, bhookh nahi lagti",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-1RPCNKP8,"doctor sahab inko kal se tez bukhar utar nahi raha, headache hai, khana kam kha rahi hai, kamzori lag rahi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-YSNDZW2E,"mujhe raat se tez bukhar utar nahi raha, haath pair mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-32WT4I0Y,isko tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-JUHNNEVF,bachchi ko raat se tez bukhar utar nahi raha khana kam kha rabi hai skin pe laal chakatte,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-E4TJZM1B,"3 din se tez bukhar utar nahi raha, sar mein dard rehta hai, badan dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-6SRH21MC,"bachche ko 1 din se tez bukhar utar nahi raha, sar bhaari hai, badan dard hai aur kamzori lag rahi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-I1F1MSWW,"humko kal raat se tez bukhar utar nahi raha, shareer par laal daane nikle hain, sar mein dard rehta hai!!",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-BAW3N6UX,"tez bukhar utar nahi raha, headache hai, body mein jaan nahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-JNXPXLOT,humko 12 din se kai dinon se bukhar utar nahi raha aur haath pair toot rahe hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-GS7GPPR7,isko teen din se tez bukhar utar nahi raha aur bhookh nahi lag rahi aur shareer par laal daane nikle hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-BPGF8PPD,"bachche ko 3 din se tez bukhar utar nahi raha, khana kam kha raha hai, body pe rashes hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-CJ1ZJHCN,"sir tez bukhar utar nahi raha, sar mein dard hai aur laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-IHXED2XO,mereko 13 din se kai dinon se bukhar utar nahi raha aur bhookh nahi lag rahi,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-HNLOULD5,mereko 10 din se kai dinon se bukhar utar nhi raha,fever,bukhar,nhi,POSSIBLY_NEGATED
+OPD-4BJLCHRD,"bachchi ko kal raat se tez bukhar utar nahi raha. medical store se dawai li,",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-WGRDWRAY,"7 din se bukhar utar hi nahi raha, kai din ho gaye, weakness hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-6IOPTFAI,isko tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-SGXJOO3Y,"isko tez bukhar utar nahi raha aur badan dard hai, shareer mein jaan nahi aur sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-Z2TSA9I4,mujhe 4 din se tez bukhar utar nahi raha aur sar mein dard hain !!,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-CQLO0L0O,doctor sahaab mujhe raat se tez bukhar utar nahi raha aur skin pe laal chakatte,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-6HCR9FD5,doctor sahab mereko tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-A4JFKFWY,"humko 11 din se bukhar utar hi nahi raha, kai din ho gaye, kamzori lag rahi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-IVMHD8HT,"bhay mujhe kal raat se tez bukhar utar nahi raha, sar mein dard ho raha hain, thakan rehti hai aur bhookh mar gayi h",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-YQB2R4B7,"mereko 2 din se tez bukhar utar nahi raha, shareer par laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-TNBEPX2E,"5 din se tez bukhar utar nahi raha, badan dard h, bhookh mar gayi hain aur badan pe laal laal chitte",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-306AB5W5,meri patni ko kal raat se tez bukhar utar nahi raha aur badan pe laal laal chitte sar mein dard rehta hai bhookh nahi lag rahi,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-SD3R5YG2,child hass very high fever not eating properly and rash on body,fever,fever,not,POSSIBLY_NEGATED
+OPD-V1I5VV6C,"sir inko kal raat se tez bukhar utar nahi raha aur thakan hai, body pain hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-D09L5IYJ,"do din se tez bukhar utar nahi raha, badan pe laal laal chitte aur kamzori hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-DR1ADSNF,"humko 11 din se kai dinon se bukhar utar nahi raha, sir dard h, bhookh nahi lag rahi. koi badi baat nahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-HRJOLDND,"sir pls i have fever not going for many days since 8 days, not feeling hungry + headache",fever,fever,not,POSSIBLY_NEGATED
+OPD-T6GBEGCT,"madam mereko raat se tez bukhar utar nahi raha, medical store se dawai li, aaram nahin mila",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-40L3OUSI,mujhe 12 din se kai dinon se bukhar utar nahi raha aur bhookh mar gayi hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-37ZUG2HH,mujhe 8 din se bukhar utar hi nahi raha kai din ho gaye badan dard hai aur bhookh nahi lag rahi??,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-666IH8GL,mujhe 1 din se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-UC8RV1YT,"mereko 9 din se bukhar utar hi nahi raha, kai din ho gaye, badan dard hai aur sar mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-AU49DFRE,"humko tez bukhar utar nahi raha, thakan h, khana kam kha rahe hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-FETVC0PL,meri beti ko 4 din se tez bukhar utar nahi raha door gaon se aaye hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-1CIDHS4A,my son has fever not going for many days fo,fever,fever,not,POSSIBLY_NEGATED
+OPD-U8QHE2LD,"tez bukhar utar nahi raha aur badan dard hai, laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-5GPTU92F,"tez bukhar utar nahi raha, sar mein dard hai, bhookh nai lag rahi, body pain hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-YFUMTXIC,"doctor sahab bhai ko kal se tez bukhar utar nahi raya, kamzori hai, bhookh nai lag rahi, badan dard hai, gaon se aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-WN51W5CX,"mujhe raat se tez bukhar utar nahi raha, sir dard h aur shareer mein jaan nahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-WFXMX9ZO,i am having fever not going for many days since 14 days + weakness,fever,fever,not,POSSIBLY_NEGATED
+OPD-JKH80GDP,"fever not going for many days since 11 days, body ache. nott eating properly",fever,fever,not,POSSIBLY_NEGATED
+OPD-74G4LEP3,"mereko 9 dn se bukhar utar hi nahi raha, kai din ho gaye, headache hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-4JW5UWAR,"tez bukhar utar nahi raha, daane nikal aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-Q8MS489N,"mujhe do din se tez bukhar utar nahi raha, thakan rehti hai, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-IRZ04MDJ,"mujhe teen din se tez bukhar utar nahi raha, kamzori hai. koi badi baat nahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-13EMN5QW,"tez bukhar utar nhi raha aur bhookh nahi lag rahi, shareer par laal daane nikle hain, poore shareer mein dard hain",fever,bukhar,nhi,POSSIBLY_NEGATED
+OPD-70Z4156E,mereko 10 din se kai dinon se bukhar utar nahi raha aur sar mein dard ho raha hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-H7CEAYV1,mereko khaansi jaati hi nahi shaam ko bukhar chadhta hai bahut buri halat hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-65H9VBXX,"bhaiya isko kal raat se tez bukhar utar nhi raha, shareer mein jaan nahi, badan pe laal laal chitte, sar mein dard rehta hai",fever,bukhar,nhi,POSSIBLY_NEGATED
+OPD-L0AY4MH6,merekoo raat se tez bukhar utar nahi raha aur badan dard hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-2LJXP1GE,"kal raat se tez bukhar utar nahi raha, haath pair toot rahe hain aur kamzori hai aur sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-X2R5YVPY,"meri beti ko do din se tez bukhar utar nahi raha, bhookh nahi lag rahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-MJO6SC32,"bachche ko 9 din se bukhar utar hi nahi raha, kai din ho gaye aur sar bhaari hai, dard se jaan nikal rahi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-MX71W9CL,"mereko 1 din se tez bukhar utar nahi raha, badan dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-NZVFDV7M,"madam mere bete ko 2 din se tez bukhar utar nahi raha, bhookh nahi lag rahi, laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-OBDUCRWE,"bachchi ko tez bukhar utar nahi raha aur badan pe laal laal chitte, sa",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-S7QW6EYZ,"isko 11 din se bukhar utar hi nahi raha, kai din ho gaye, sar mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-WHMO4YGZ,"tez bukhar utar nahi raha, goli khayi parr theek nahi hua",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-5X00RTUO,"humko tez bukhar utar nahi raha, khana kam kha rahe hain, weakness hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-EFF825F0,"kal raat se tez bukhar utar nahi raha, body pe rashes hain, body mein jaan nahi 😢",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-LGUFJR39,"mujhe teen din se tez bukhar utar nahi raha aur sar mein dard rehta hai, thakan rehti hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-NL7ZSLM5,mereko 2 din se tez bukhar utar nahi raha aur kamzori lag rahi hai skin pe laal chakatte,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-IACTT0KZ,"mujhe tez bukhar utar nahi raha, daane nikal aaye hain, sar dukh raha hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-DQS8O50G,having fever not going for many days x 10 days. pain in head,fever,fever,not,POSSIBLY_NEGATED
+OPD-X7GB4ECT,"madam mereko 9 din se bukhar utar hi nahi raha, kai din ho gae aur bhookh nahi lag rahi, te",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-GFJUD9SG,"i have cough not going since weeks, not feeling hungry + fever in evenings",fever,fever,not,POSSIBLY_NEGATED
+OPD-QVY35DVB,mere bete ko 1 din se tez bukhar utar nhi raha,fever,bukhar,nhi,POSSIBLY_NEGATED
+OPD-L0KZYFXF,"mereko 10 din se bukhar utar hi nahi raha, kai din ho gaye aur haath pair mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-W56GPS48,"mujhe raat se tez bukhar utar nahi raha, sir dard hai aur bhookh nahi lag rahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-73MYJ163,"5 dinn se tez bukhar utar nahi raha, sar mein dard ho raha hai aur shareer par laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-NMAJHBQA,"tez bukhar utar nahi raha, body pain hai, bhookh nahi lagti aur body pe rashes hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-3IA0KMH4,5 din se tez bukhar utar nahi raha aur kamzori lag rahi hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-PROGOINU,"mujhe 13 din se kai dinon se bukhar utar nahi raha, badan dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-7HDPWVR7,"inko raat se tez bukhar utar nahi raha, shareer mein jaan nahi aur sar mein dard ho raha hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-89P0T5NL,"mujhe raat se tez bukhar utar nahi raha, body mein jaan nahi !!",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-UPUZ8LXO,"yellow eyes, not feeling hungry andd fever",fever,fever,not,POSSIBLY_NEGATED
+OPD-7H53YN5U,bachchi ko kal raat se tez bukhar uttar nahi raha 😢,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-JMNNBHLF,bachche ko 1 din se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-W4G8ZS0G,"humko 7 din se bukhar utar hi nahi raha, kai din ho gaye, bhookh nahi lagti",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-PX3Q07AW,tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-VV98WBG7,doctor sahab meri beti ko kaal raat se tez bukhar utar nahi raha aur kamzori hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-7JS4D7PG,humko kal se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-MPP0V544,"humko 14 din se bukhar utar hi nahi raha, kai din ho gaye, sir dard hai, body pain hai. bardasht nahi ho raha",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-PS3CUDIQ,"raat se tez bukhar utar nahi raha, kamzori hai 🙏",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-DMXVK10W,"mummy ko raat se tez bukhar utar nahi raha, weakness hai, body pain hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-9QH2R72T,"bachche ko tez bukhar utar nahi raha aur bhookh nahi lag rahi, ek baar dekh lijiye",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-G8VXTEDC,humko kwl raat se bahut tez fever hai bhookh nahi lagti door gaon se aaye hain,fever,fever,nahi,POSSIBLY_NEGATED
+OPD-FCDU9C9A,"isko kal se tez bukhar utar nhi raha aur bhookh nahi lag rahi, shareer par laall daane nikle hain",fever,bukhar,nhi,POSSIBLY_NEGATED
+OPD-ZXV5C1GR,"humko tez bukhar utar nahi raha aur poore shareer mein dard hai, badan pe laal laal cihtte",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-I9NMXSSQ,"11 din se kai dinon se bukhar utar nahi raha aur thakan rehti hai, sar mein dard ho raha hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-B4SNO2GU,"didi bachche ko kal se tez bukhar utar nahi raha, sar mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-IBVPH821,"humko 7 din se bukhar utar hi nahi raha, kai din ho gaye, sar mein dard hai aur bhookh nahi lag rahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-34ISWV11,"12 din se kai dinon se bukhar utar nahi raha, ppore shareer mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-IUMT7737,mereko tez bukhar utar nahi raha aur headache hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-T8DFGSYS,kal raat se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-WZF7WXSA,"bhaiya mereko do din se tez bukhar utar nahi raha, sar mein dard ho raha hai. dawai de dijiye bas",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-LG9K6EGX,"meri beti ko do din se tez bukhar utar nahi raha, daane nikal aaye hain, bhookh mar gayi hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-ARLGOQA0,mummy ko kal raat se tez bukhar utar nahi raha aur sar mein dard ho raha hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-V76JRAQ7,"naabhi se shuru hoke right side mein dard, halki hararat - bardasht nahi ho raha",fever,hararat,nahi,POSSIBLY_NEGATED
+OPD-5Z8YZM27,having fever not going for many days from 13 days. no appetite,fever,fever,not,POSSIBLY_NEGATED
+OPD-DAX5USED,"dadaji ko 2 din se tez bukhar utar nahi raha, sar mein drd hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-SGITA3NY,mereko 8 din se bukhar utar hi nahi raha kai din ho gaye sar mein dard hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-J0A8Q8I5,"raat se tez bukhar utar nahi raha, bhookh nhi lagti aur skin pe laal chakatte, sar mein dard hain, bas dawai de do",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-VRVXCY3N,"4 din se tez bukhar utar nahi raha, khana kam kha rahi hoon, body mein jaan nahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-7OYIE5PV,tez bukhar utar nahi raha. door gaon se aaye hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-ZM8ZMC7J,high fever 103-104 + no appetite and feeling weak + body ache - cannot tolerate at all,fever,fever,no,POSSIBLY_NEGATED
+OPD-YUAMB6TG,2 din se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-FCVXB59F,"humko saat din se kai dinon se bukhar utar nahi raha, thakan rehti hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-0XGDSQEV,"teen din se tez bukhar utar nahi raha, poore shareer me",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-2EI2LNSS,"humko 11 din se kai dinon se bukhar utar nahi raha, sar dukh raah hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-6CQZ7CN4,humko tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-7SS6CVMG,"mereko 5 din se tez bukhar utar nahi raha aur body pe rashes hain, body mein jaan nahi, sir dard hai, dard se jaan nikal rahi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-R7UKS0FH,"isko tez bukhar utar nahi raha, laal daane nikle hain, goli khayi par theek nahi hua",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-BQX6HTP7,"3 dinn se tez bukhar utar nahi raha aur headache hai, body pain hai - jaan nikal rahi hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-PLHB2P0I,doctor sahab humko 2 din se tez bukhar utar nahi raha. goli khayi par theek nahi hua,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-NJ2I7KNA,madam mereko tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-3H7ZDA2S,mujhee raat se tez bukhar utar nahi raha door gaon se aaye hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-8U65QKRI,teen din se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-BR8W1BIR,"inko tez bukhar utar nahi raha, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-JZ9FU5R5,"humko 13 din se kai dinon se bukhar utar nahi raha aur kamzori h, sar duih raha hai, koi badi baat nahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-94C6IFS7,"sir humko tez bukhar utar nahi raha, goli khayi par theek nahi hua",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-5MQCYEU8,bachchi ko sukbi khansi hai halki hararat - bardasht nahi ho raha,fever,hararat,nahi,POSSIBLY_NEGATED
+OPD-4IG2RMMT,"mereko 14 din se kai dinon se bukhar utar nahi raha, shareer mein jaan nahi, bhookh nahi lag rahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-Y58CPRNC,humko tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-QRPHB1A9,"merri beti ko kal raat se tez bukhar utar nahi raha, daane nikal aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-F7VA1LWF,"mujhe raat se tez bukhar utar nahi raha, haath pair mein dard hai, sar mein dard hai, khana kam kha rahi hoon",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-R7Q0H7U1,humko bahut tez bukhar h bhookh nahi lag rahi kamzori hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-2IYSHW4Z,"bhai ko tez bukhar utar nahi raha, sar mein dard rehta hai, poore shareer mein dard hai, bhookh mar gayi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-JWHZQYA1,"dadaji koo do din se tez bukhar utar nahi raha, bhookh nahi lag rahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-Z8YS5BB9,"tez bukhar utar nahi raha aur headache hai, thakan hai aur bhookh nahi lag rahi, dard se jaan nikal rahi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-IZOO90PQ,"tez bukhar utar nahi raha, haath pair mein dard hai, body mein jaan nahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-GQFAUKGU,"humko 8 din se bukhar utar hi nahi raha, kai din ho gaye, bhookh nahi lagti",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-8OUVFOIN,kal raat se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-KFHOJXFO,"dkdi mujhe raat se tez bukhar utar nahi raha, khana kam kha raha hoon aur haath pair mein dard hai, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-GPY0SXMG,bachche ko kal raat se fever h bhookh nahi lagti laal daane nikle hain,fever,fever,nahi,POSSIBLY_NEGATED
+OPD-8I7H3MVM,mujhe tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-DELTQ5NY,"mereko raat se tez bukhar utar nahi raha. ghareloo upay kiye, fark nahi pada",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-2UGUUWUZ,"inko 4 din se tez bukhar utar nahi raha, gaon se bus mein aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-UZI8TQ6L,"bhai ko 13 din se kai dinon se bukhar utar nahi raha, haath pair toot rahe hain, sahan nahi ho raha",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-K7NA1DU3,"humko tez bukhar utar nahi raha, kamzori hain aur sar dukh raha hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-M3OABFDM,doctor sahab humko 9 din se kai dinon se bukhar utar nahi raha aur thakan rehti hai aur bhookh nahi lag rahi,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-FI7Q98W6,"meri beti ko raat se tez bukhar utr nahi rha, bhookh mar gayi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-K0M5YKGN,mujhe 104 fever hai bhookh nhi lag rahi sir dard hai aur skin pe laal chakatte,fever,fever,nhi,POSSIBLY_NEGATED
+OPD-TMK1QG70,mjhe kal raat se fever hai bhookh nahi lagti,fever,fever,nahi,POSSIBLY_NEGATED
+OPD-YJTYGQ7Z,"humko raat se tez bukhar utar nahi raha, badan dard hai aur bhookh nahi lagg rahi. dard sahan nai ho raha??",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-SNGJU559,"having fever not going for many days x 12 days, pain all over body, pain is kiling me..",fever,fever,not,POSSIBLY_NEGATED
+OPD-WPJ12HOG,"tez bukhar utar nahi raha, body mein jaan nahi, badan dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-YDKEHVPI,"mujhe kal raat se tez bukhar utar nahi raha aur thakan rehti hai, bhookh mar gayi h",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-EBU6W4FJ,"isko 5 din se tez bukhar utar nahi raha, laal daane nikle hain, khana kam kha rahi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-FLD119E5,"mujhe 4 din se tez bukhar utar nahi raha, sar bhaari hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-G32KFZ0D,meri beti ko tez bukhar utar nhi raha badan pe laal laal chitte bhookh mar gayi hai,fever,bukhar,nhi,POSSIBLY_NEGATED
+OPD-TYQ3AC8B,"kal raat se tez bukhar utar nahi raha, sar mein dard rehta h",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-1VTEMYSJ,bachche ko kal se tez bukhar utar nahi raha aur sar mein dard ho raha hai aur bhookh mar gayi hai aur shareer mein jaan nahi,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-WI9YXY0R,humko 5 din se tez bukhar utar nahi raha. zyada kuch nahi hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-2DBIJBWQ,humko tez bukhar utar nahi raha dawai li par aaram nahi mila,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-6TC224PM,"madam isko 14 din se bukhar utar hi nahi raha, kai din ho gaye, bhookh nahi lagti, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-ELAFXIPG,bhaiya mujhee 8 din se kai dinon se bukhar utar nahi raha aur poore shareer mein dard hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-YMJ6UPTG,isko teen din se tez bukhar utar nahi raha. koi badi baat nahi,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-T4MW4QYW,madam mujhe 4 din se tez bukhar utar nahi raha. tension ho rahi thi isliye aaye,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-OEH780XC,"mereko tez bukhar utar nahi raha, sir dard hai, body pe rashes hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-WKGZ7G3K,"mereko tez bukhar utar nahi raha, badan pe laal laal chitte",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-0Z2OCBRY,pitaji ko chaar din se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-P0FCL7LK,mujne kal raat se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-Y7HEBOC6,"bachchi ko raat se tez bukhar utar nahi raha, bhookh mar gayi hai, ek baar dekh lijiye",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-TJ463POH,"mujhe 13 din se kai dinon se bukhar utar nahi raha, sar mein dard ho raha hai aur bhookh nhi lag rahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-84WEPVRG,mereko 5 din se tez bukhar uatr nahi raha bhookh nahi lagti laal daane nikle hain aur haath pair mein dard hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-FKEA5JDD,"bete ko kal raat se tez bukhar utar nahi raha, shareer par laal daane nikle hain, bhookh mwr gayi hai, sar dukh raha h, gaon se aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-79TIH9CL,"bhayia dadi ko kal raat se tez bukhar utar nahi raha aur bhookh nahi lag rahi, thakan rehti hai, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-9CPIU5FR,"humko saat din se kai dinon se bukhar utar nahi raha, thakan rehti hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-RP00EPUJ,"raat se tez bukhar utar nahi raha, goli khayi par theek nahi hua",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-U0UCKNFO,"chaar din se tez bukhar utar nahi raha, daane nikal aaye hain, bhookh nahi lag rahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-XXJG3QKY,tez bukhar utar nahi raha haath pair toot rahe hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-MUCL0BI7,"mujhe 13 din se kai dinon se bukhar utar nahi raha, bhookh nahi lag rahi aur thakan rehti hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-KCL8ROV2,paanch din se tez bukhar utar nahi raha. koi badi baat nai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-BPLSDYPV,"mujhe kal raat se tez bukhar utar nahi raha, bhookh nahi lagti",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-WGZJ7OUF,"humko 7 din se bukhar utar hi nahi raha, kai din ho gaye, badan dard h, bardasht nahi ho raha",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-BUPVKG48,"8 din se kai dinon se bukhar utar nahi raha, bhookh nahi lag rahi aur badan dard h",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-JWQ03MI3,mereko raat se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-UEUSJDUA,"mujhe 14 din se kai dinon se bukhar utar nahi raha, shareer mein jaan nahi aur sar mein dard hoo raha h - sahan nhi ho raha",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-6U43VLYV,"sir pls having vry high fever + no energy, pain in head",fever,fever,no,POSSIBLY_NEGATED
+OPD-YJZG09BL,"isko 7 din se bukhar utar hi nahi raha, kai din ho gaye, khana kam kha rahi hai, kamzori lag rahi hai - bahut serious hai sir",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-LH5MY4UL,"mere bete ko kal raat se tez bukhar utar nahi raha, laal daane niklee hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-GVZ8B46B,meri beti ko do din se tez bukhar utar nahi raha aur haath pair toot rahe hain aur thakan rehti hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-W64DX1DA,"inko 8 din se bukhar utar hi nahi raha, kai din ho gaye, sar bhaari hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-TIE6YC2M,doctor sahab mereo chaar din se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-KFSRVA7I,"mereko 4 din se tez bukhar utar nahi raha aur kamzori lag rahi hai, body pe rashes hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-TPWFODTC,"2 din se tez bukhar utar nahi raha, bhookh nahi lag rahi, isliye dikhane aaye hain - bahut buri halat hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-JAK9GOOW,"mujhe raat se tez bukhar utar nahi raha, badan pe laal laal chitte",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-0KY2FFKY,"humko kal raat se tez bukhar utar nahi raha, laal daane nikle hain, bhookh nhi lag rahi aur body mein jaan nahi??",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-QRGFC5G8,"humko tez bukhar utar nahi raha, badan dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-R0OY2B4B,"mereko kal raat se tez bukhar utar nahi raha, bhookh mar gayi hai, badan pe laal laal chitte, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-A3V9YLIA,"inko tez bukhar utar nahi raha, headache hai!!",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-OW6N4L1G,mujhe tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-J5F0GO8K,"humko 11 din se kai dinon se bukhar utar nahi raha, poore shareer mein dard hai aur sar mein dard ho raha h",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-IYG9X4SL,5 din se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-1T664QQQ,"mereko kal se tez bukhar utar nahi raha aur haath pair toot rahe hain, sarr dukh raha hai, daane nikal aqye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-CPLWC8M7,"12 din se kai dinon se bukhar utar nahi raha, badan dard hai, bhookh mar gayi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-7S2FWDWI,"humko kal se tez bukhar utar nahi raha, laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-NSXYM5KY,"humko tez bukhar utar nahi raha aur skin pe laal chakatte, bhookh nahi lagti",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-5SW42UG2,tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-74990SPT,mujhe tez bukhar utar nahi raha haath pair mein dard hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-NEPZEOLI,"mujjhe tez bukhar utar nahi raha aur bhookh nahi lag rahi, badan pe laal laal chittee",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-1DDEAV70,"humko raat se tez bukhar utar nahi raha, bodyy pain hai, thakan hai, laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-6X38XSK6,"mujhe kal raat se tez bukhar utar nahi raha, body pe rashes hain, badan dard hai a",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-AAM5BBNN,"mujhe 14 din se bukhar utar hi nahi raha, kai din ho gaye aur weakness hai, headache hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-KNPAAMU3,"bachchi ko 2 din se tez bukhar utar nahi raha, bhookh nahi lag rahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-EJ99RWF3,mujhe 5 din se tez bukhar utar nahi raha aur haath pair mein dard hai. ek baar dikha do,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-W1ORLPNH,"humko kal raat se tez bukhar utar nahi raha aur khana kam kha rahe hain, body pain hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-VWTW0TIN,"isko tez bukhar utar nahi raha, bhookh mar gayi hain, badan dard hai aur sar mein dard ho raha hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-3XHYPBYD,"humko kal se tez bukhar utar nahi raha. ghar pe nuskhe kiye, koi fark nahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-U6DA7TZ6,mere bete ko 11 din se kai dinon se bukhar utar nahi raha thakan rehti hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-N4KSWPTO,mujhe bukhar hai bhookh nahi lagti,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-CWWI6EGA,madam mujhe 3 din se tez bukhar utar nahi raha weakness hai sar mein dard hai laal daane nikle hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-IJ9C1UO8,mereko 7 din se bukhar utar hi nahi raha kai din ho gaye thakan hai sir dard hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-7V6IZGRL,"mereko raat se tez bukhar utar nahi raha, kamzori hai, bhookh nhi lag rahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-AZDWL2BD,"bachche ko kal se tez bukhar utar nahi raha, gaon se aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-936RXTCE,doctor sahab baby ko kal raat se tez bukhar utar nahi raha aur bhookh mar gayi hai aur daane nikal aaye hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-LVXZFQZS,i have body hot fever no appetite red spots on skin very s,fever,fever,no,POSSIBLY_NEGATED
+OPD-ASDL21A1,"patient has fever not going for many days for 10 dasy, n",fever,fever,not,POSSIBLY_NEGATED
+OPD-0RP3KDX2,"bachchi ko 3 din se tez bukhar utar nahi raha, badan pe laal laal chitte, bhookh nahi lag rahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-LSQ5ULCE,"inko kall raat se tez bukhar utar nahi raha aur poore shareer mein dard hai, sir dard hai, thakan rehti hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-8P2MLWYX,"humko tez bukhar utar nahi raha aur bhookh nahin lagti, sar mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-USP1ZJHH,didi mereko temperature hai bhookh nahi lag rahi kamzori lag rahi hai,fever,temperature,nahi,POSSIBLY_NEGATED
+OPD-3CP9B277,humko tez bukhar utar nahi raha bhookh nahi lag rahi,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-2PNU2YQ6,"bachchi ko raat se tez bukhar utar nahi raha, body pain hai, headache hai aur skin pe laal chakatte",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-D5B74IAO,"mujhe saat din se kai dinon se bukhar utar nahi raha, poore shareer mein dard hai 😢😢",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-CMP1NFXF,"humko 3 din se tez bukhar utar nahi raha, badan dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-BZ2TGH12,mujhe tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-Y7INNL09,"kal raat se tez bukhar utar nahi raha aur haatth pair toot rahe hain, daane nikall aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-D57AYNKQ,"mereko raat se tez bukhar utar nahi raha, khana kam kha rahi hoon, body pe rashes hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-R8Z52M3P,"mereko raat se tez bukhar utar nahi raha, bhookh nahi lag rahi aur sar mein dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-Q0EL72QJ,"i have fever not going for many days from 13 days, head pain + feeling weak, can manage, have to go to work",fever,fever,not,POSSIBLY_NEGATED
+OPD-95NDUAQP,isko 2 din se tez bukhar utar nhi raha,fever,bukhar,nhi,POSSIBLY_NEGATED
+OPD-BUBZE378,isko kal raat se temperature hai bhookh nahi lag rahi,fever,temperature,nahi,POSSIBLY_NEGATED
+OPD-WHN8R5E8,"mereko 1 din se tez bukhar utar nahi raha, haath pair toot rahe hain aur sharer par laal daane nikle hain aur sir dard hai !!",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-2RBWAVMZ,"my daughter has fever not going for many days from 7 days, headache",fever,fever,not,POSSIBLY_NEGATED
+OPD-PRSY7G7X,"meri beti ko kal se tez bukhar utar nahi raha, thakan hai, khana kam kha rahi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-TN5IN49Z,"11 din se kai dinon se bukhar utar nahi raha, bhookh mar gayi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-S21Y0CPM,"humko kal raat se tez bukhar utar nahi raha, haath pair mein dard hai, khana kam kha rahe hain, sar bhaari hai - baardasht nahi ho raha",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-N4DGFPXD,i have very high fever + not feeling hungry. nothing serious i think,fever,fever,not,POSSIBLY_NEGATED
+OPD-941R7COC,jaundice and fever + not feeling hungry,fever,fever,not,POSSIBLY_NEGATED
+OPD-QXDD9Z8U,"humko 11 din se bukhar utar hi nahi raha, kai din ho gaye, body mein jaan nahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-990O4GHW,"humko kal raat se tez bukhar utar nahi raha, isliye dikhane aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-M13EKENR,mujhe 5 din se tez bukhar utar nahi raha aur headache hai aur bhookh nahi lag rahi aur thakan hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-PMTPFIBL,mujhe tez bukhar utar nahi raha aur thakan hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-BQVG3YEO,peshab peela aa raha hain fever hai bhookh nahi lag rahi,fever,fever,nahi,POSSIBLY_NEGATED
+OPD-Z8L00CXV,mereko 2 din se tez bukhar utar nahi raha poore shareer mein dard hai aur bhookh mar gayi hai shareer par laal daane nikle hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-MAQC8HEX,"bachchi ko tez bukhar utar nahi raha, weakness hain, skin pe laal chakatte",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-NP56KVQA,"humko 13 din se bukhar utar hi nahi raha, kai din ho gaye, kamzori lag rahi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-QLAZ40MS,3 din se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-10KBKJ4M,"do din se tez bukhar utar nahi raha, shareer par laal daane nikle hain, sar mein dard ho raha hai, shareer mein jaan nahi",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-6LB5LW9R,"bhaiya mujhe 11 din se kai dinon se bukhar utar nahi raha, badan dard hai. sahan nahi ho raha",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-J0HPHGN7,tez bukhar utar nahi raha aur daane nikal aaye hain aur haath pair toot rahe hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-KOFJ1T1H,"tez bukhar utar nahi raha. ghareloo upay kiye, fark nahi pda, bas thodi si takleef hai !! 😢",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-8NCII44P,"raat se tez bukhar utar nahi raha, shareer par laal daane nikle hain aur kamzori h, bhookh mar gayi hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-O58MA76A,"isko 5 din se teez bukhar utar nahi raha, medical store se dawai li, aaram nahi mila",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-Q91M2OH6,"tez bukhar utar nahi raha, body pe rashes hain aur weakness hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-I605D5DA,5 din se tez bukhar utar nahi raah aur badan dard hai aur sar bhaari hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-GT7WKZB0,"mereko 4 din se tez bukhar utar nahi raha, kamzori lagg rahi hai, zyada kuch nahi hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-6SGKYR23,"humko kal raat se tez bukhar utar nahi raha, headache hai, bhookh nahi lagti",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-DMEUQPX5,fever not going for many days for 12 days and not eating properly,fever,fever,not,POSSIBLY_NEGATED
+OPD-J5DQBF7C,"mereko tez bukhar utar nahi raha, daane nikal aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-Z7WQ55SD,"2 din se tez bukhar utar nahi raha, sar mein dard ho rahaa hai, daane nikal aaye hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-NBQ1KI0A,"mereko 13 din se kai dinon se bukhar utar nahi raha, badan dard hai, sar dukh raha hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-PSQ8NKVB,mereko kal raat se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-DFHERMRH,"humko tez bukhar utar nahi raha, sir dard hai",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-OY7795L4,"mujhe kal se tez bukhar utar nahi raha, kamzori lag rahi hai, laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-N3IVK1W5,"mujhe 3 din se tez bukhar utar nahi raha, badan pe laal laal chitte",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-CLZAOP59,"mujhe 12 din se kai dinon se bukhar utar nahi raha, haath pair toot rahe hain. dawai de dijiye bas",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-48GET2J4,mereko raat se tez bukhar utar nahi raha,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-815S1QWQ,mujhe tez bukhar utar nahi raha sir dard hain kamzori lag rahi hai khana kam kha rahi hoon,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-Z051GUCT,"14 din se kai dinon se bukhar utar nahi raha, bhookh mar gayi hai. koi badi baat nahi",fever,bukhar,nahi,POSSIBLY_NEGATED

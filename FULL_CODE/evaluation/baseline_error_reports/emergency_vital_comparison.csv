@@ -1,0 +1,6 @@
+vital,missed_emergency_count,missed_emergency_median,caught_emergency_count,caught_emergency_median
+bp_systolic,291,122.0,354,124.0
+bp_diastolic,291,80.0,354,80.0
+pulse_bpm,343,94.0,430,103.0
+temp_c,338,37.0,416,37.0
+spo2_pct,338,99.0,417,98.0

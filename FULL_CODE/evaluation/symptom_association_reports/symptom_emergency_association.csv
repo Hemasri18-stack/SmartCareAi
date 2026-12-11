@@ -1,0 +1,10 @@
+symptom,detected_visits,emergency_visits_detected,emergency_rate_detected_pct,not_detected_visits,emergency_visits_not_detected,emergency_rate_not_detected_pct,rate_difference_percentage_points
+urine_reduction,16,16,100.0,21439,839,3.913,96.087
+chest_pain,126,29,23.016,21329,826,3.873,19.143
+vomiting,623,102,16.372,20832,753,3.615,12.758
+breathing_difficulty,359,40,11.142,21096,815,3.863,7.279
+abdominal_pain,181,16,8.84,21274,839,3.944,4.896
+diarrhoea,536,32,5.97,20919,823,3.934,2.036
+weakness,804,30,3.731,20651,825,3.995,-0.264
+fever,4918,116,2.359,16537,739,4.469,-2.11
+urine_retention,8,0,0.0,21447,855,3.987,-3.987

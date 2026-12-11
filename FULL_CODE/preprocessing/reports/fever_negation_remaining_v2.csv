@@ -1,0 +1,52 @@
+visit_id,complaint,symptom,matched_phrase,negation_candidate,candidate_status
+OPD-M7TUWDW8,mujhe 1 din se bahut tez fever h bhookh nahi lagti,fever,fever,nahi,POSSIBLY_NEGATED
+OPD-C431RZSE,"body hot, fever + not eatng properly",fever,fever,not,POSSIBLY_NEGATED
+OPD-SSAG6K6W,having v high fever not much small problem only,fever,fever,not,POSSIBLY_NEGATED
+OPD-NCP6VEWF,mereko raat se tez bukhar ugar nhi raha,fever,bukhar,nhi,POSSIBLY_NEGATED
+OPD-75KZ4MF3,bachche ko 2 din se tez bukhar uar nahi raha aur body pe rashes hain,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-92YQ8ESH,my son has fever not going for many days from 10 days + no energy,fever,fever,not,POSSIBLY_NEGATED
+OPD-PED3H95M,"i am having fever not going for many days from 13 days + no appetite, head pain",fever,fever,not,POSSIBLY_NEGATED
+OPD-0M8744GF,my girl had seizure attack just now high temperature + not fully awake after fits,fever,temperature,not,POSSIBLY_NEGATED
+OPD-LEIA6V6T,i have pain started near navel now right side lower and not feeling hungry mild fever,fever,fever,not,POSSIBLY_NEGATED
+OPD-HM5KSF6U,patient has fever not going for many dayys from 7 days and feeling weak and body pain,fever,fever,not,POSSIBLY_NEGATED
+OPD-GRO4BS85,i have fever not going for many days 9 days + no appetite..,fever,fever,not,POSSIBLY_NEGATED
+OPD-383ULNIL,i am having fever not going for many days 9 days and head pain,fever,fever,not,POSSIBLY_NEGATED
+OPD-FN4D0JNT,"c/o child fever not going for many days x 7d, pain in head",fever,fever,not,POSSIBLY_NEGATED
+OPD-GT4LLK4W,i am having high temperature amd no energy + boddy ache. headache,fever,temperature,no,POSSIBLY_NEGATED
+OPD-GPMGRJQ6,"3 din se tez bukhar uyar nahi raha, badan dard hai, laal daane nikle hain",fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-RNJGCLZF,humko 6 din se kla ahr takhne mein dard chhal nahi pa rahe bukhar chadh raha hai skin pe laal chakatte,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-AVWRU6CI,isko raat se bhot tz fever hai bhookh nahi lagti laal daane nikle hain,fever,fever,nahi,POSSIBLY_NEGATED
+OPD-X2ZVZTUL,"c/o fever not going for many days x 8d, body ache and headache",fever,fever,not,POSSIBLY_NEGATED
+OPD-B017C4XV,"i am having fever not going for many days from 7 days, head ache",fever,fever,not,POSSIBLY_NEGATED
+OPD-SD3R5YG2,child hass very high fever not eating properly and rash on body,fever,fever,not,POSSIBLY_NEGATED
+OPD-HRJOLDND,"sir pls i have fever not going for many days since 8 days, not feeling hungry + headache",fever,fever,not,POSSIBLY_NEGATED
+OPD-1CIDHS4A,my son has fever not going for many days fo,fever,fever,not,POSSIBLY_NEGATED
+OPD-WFXMX9ZO,i am having fever not going for many days since 14 days + weakness,fever,fever,not,POSSIBLY_NEGATED
+OPD-JKH80GDP,"fever not going for many days since 11 days, body ache. nott eating properly",fever,fever,not,POSSIBLY_NEGATED
+OPD-H7CEAYV1,mereko khaansi jaati hi nahi shaam ko bukhar chadhta hai bahut buri halat hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-DQS8O50G,having fever not going for many days x 10 days. pain in head,fever,fever,not,POSSIBLY_NEGATED
+OPD-GFJUD9SG,"i have cough not going since weeks, not feeling hungry + fever in evenings",fever,fever,not,POSSIBLY_NEGATED
+OPD-UPUZ8LXO,"yellow eyes, not feeling hungry andd fever",fever,fever,not,POSSIBLY_NEGATED
+OPD-G8VXTEDC,humko kwl raat se bahut tez fever hai bhookh nahi lagti door gaon se aaye hain,fever,fever,nahi,POSSIBLY_NEGATED
+OPD-V76JRAQ7,"naabhi se shuru hoke right side mein dard, halki hararat - bardasht nahi ho raha",fever,hararat,nahi,POSSIBLY_NEGATED
+OPD-5Z8YZM27,having fever not going for many days from 13 days. no appetite,fever,fever,not,POSSIBLY_NEGATED
+OPD-ZM8ZMC7J,high fever 103-104 + no appetite and feeling weak + body ache - cannot tolerate at all,fever,fever,no,POSSIBLY_NEGATED
+OPD-5MQCYEU8,bachchi ko sukbi khansi hai halki hararat - bardasht nahi ho raha,fever,hararat,nahi,POSSIBLY_NEGATED
+OPD-R7Q0H7U1,humko bahut tez bukhar h bhookh nahi lag rahi kamzori hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-GPY0SXMG,bachche ko kal raat se fever h bhookh nahi lagti laal daane nikle hain,fever,fever,nahi,POSSIBLY_NEGATED
+OPD-K0M5YKGN,mujhe 104 fever hai bhookh nhi lag rahi sir dard hai aur skin pe laal chakatte,fever,fever,nhi,POSSIBLY_NEGATED
+OPD-TMK1QG70,mjhe kal raat se fever hai bhookh nahi lagti,fever,fever,nahi,POSSIBLY_NEGATED
+OPD-SNGJU559,"having fever not going for many days x 12 days, pain all over body, pain is kiling me..",fever,fever,not,POSSIBLY_NEGATED
+OPD-84WEPVRG,mereko 5 din se tez bukhar uatr nahi raha bhookh nahi lagti laal daane nikle hain aur haath pair mein dard hai,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-6U43VLYV,"sir pls having vry high fever + no energy, pain in head",fever,fever,no,POSSIBLY_NEGATED
+OPD-N4KSWPTO,mujhe bukhar hai bhookh nahi lagti,fever,bukhar,nahi,POSSIBLY_NEGATED
+OPD-LVXZFQZS,i have body hot fever no appetite red spots on skin very s,fever,fever,no,POSSIBLY_NEGATED
+OPD-ASDL21A1,"patient has fever not going for many days for 10 dasy, n",fever,fever,not,POSSIBLY_NEGATED
+OPD-USP1ZJHH,didi mereko temperature hai bhookh nahi lag rahi kamzori lag rahi hai,fever,temperature,nahi,POSSIBLY_NEGATED
+OPD-Q0EL72QJ,"i have fever not going for many days from 13 days, head pain + feeling weak, can manage, have to go to work",fever,fever,not,POSSIBLY_NEGATED
+OPD-BUBZE378,isko kal raat se temperature hai bhookh nahi lag rahi,fever,temperature,nahi,POSSIBLY_NEGATED
+OPD-2RBWAVMZ,"my daughter has fever not going for many days from 7 days, headache",fever,fever,not,POSSIBLY_NEGATED
+OPD-N4DGFPXD,i have very high fever + not feeling hungry. nothing serious i think,fever,fever,not,POSSIBLY_NEGATED
+OPD-941R7COC,jaundice and fever + not feeling hungry,fever,fever,not,POSSIBLY_NEGATED
+OPD-BQVG3YEO,peshab peela aa raha hain fever hai bhookh nahi lag rahi,fever,fever,nahi,POSSIBLY_NEGATED
+OPD-DMEUQPX5,fever not going for many days for 12 days and not eating properly,fever,fever,not,POSSIBLY_NEGATED

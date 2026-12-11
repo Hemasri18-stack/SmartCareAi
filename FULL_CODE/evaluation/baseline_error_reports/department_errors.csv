@@ -1,0 +1,97 @@
+department_true,department_pred,error_count
+General Surgery,General Medicine,1026
+Orthopaedics,General Medicine,769
+Pulmonology/Chest & TB,General Medicine,733
+General Medicine,Dermatology,542
+Obstetrics & Gynaecology,General Medicine,386
+General Medicine,ENT,323
+General Medicine,Ophthalmology,254
+Paediatrics,Dermatology,227
+General Medicine,Emergency/Casualty,218
+Emergency/Casualty,General Medicine,214
+Ophthalmology,General Medicine,202
+Cardiology,General Medicine,137
+General Medicine,Pulmonology/Chest & TB,136
+Paediatrics,Ophthalmology,129
+General Medicine,Obstetrics & Gynaecology,126
+General Medicine,Psychiatry,126
+Dermatology,General Medicine,121
+ENT,General Medicine,109
+Orthopaedics,Paediatrics,107
+Psychiatry,ENT,93
+General Surgery,Paediatrics,87
+Paediatrics,ENT,87
+Dental,General Medicine,75
+Psychiatry,General Medicine,67
+General Surgery,ENT,65
+Orthopaedics,ENT,62
+General Surgery,Ophthalmology,49
+ENT,Paediatrics,47
+Emergency/Casualty,Paediatrics,44
+Orthopaedics,Ophthalmology,43
+General Surgery,Dental,43
+Obstetrics & Gynaecology,Emergency/Casualty,42
+Ophthalmology,ENT,41
+General Surgery,Orthopaedics,37
+Emergency/Casualty,Obstetrics & Gynaecology,34
+Orthopaedics,Emergency/Casualty,31
+Ophthalmology,Obstetrics & Gynaecology,29
+Pulmonology/Chest & TB,Ophthalmology,26
+Ophthalmology,Paediatrics,23
+General Medicine,Dental,20
+General Surgery,Emergency/Casualty,20
+Obstetrics & Gynaecology,Dermatology,20
+Obstetrics & Gynaecology,ENT,19
+Pulmonology/Chest & TB,ENT,19
+Emergency/Casualty,Psychiatry,19
+Emergency/Casualty,ENT,17
+Emergency/Casualty,Ophthalmology,17
+General Medicine,Orthopaedics,17
+Cardiology,Pulmonology/Chest & TB,15
+Dermatology,Paediatrics,15
+Dermatology,ENT,14
+General Surgery,Obstetrics & Gynaecology,13
+Dermatology,Ophthalmology,13
+ENT,Ophthalmology,12
+Cardiology,ENT,12
+Emergency/Casualty,Dental,11
+General Surgery,Psychiatry,11
+Orthopaedics,Psychiatry,11
+Dental,Pulmonology/Chest & TB,10
+Pulmonology/Chest & TB,Psychiatry,10
+Orthopaedics,Pulmonology/Chest & TB,10
+Paediatrics,Obstetrics & Gynaecology,10
+Pulmonology/Chest & TB,Obstetrics & Gynaecology,9
+Emergency/Casualty,General Surgery,9
+Dental,Obstetrics & Gynaecology,7
+Dental,Paediatrics,7
+Dental,Emergency/Casualty,7
+Cardiology,Obstetrics & Gynaecology,6
+Paediatrics,Psychiatry,6
+General Surgery,Pulmonology/Chest & TB,6
+Pulmonology/Chest & TB,Emergency/Casualty,5
+Obstetrics & Gynaecology,Orthopaedics,5
+Emergency/Casualty,Orthopaedics,5
+Dermatology,Obstetrics & Gynaecology,5
+Dermatology,Emergency/Casualty,5
+Obstetrics & Gynaecology,Ophthalmology,5
+Psychiatry,Pulmonology/Chest & TB,5
+Emergency/Casualty,Dermatology,4
+Obstetrics & Gynaecology,Dental,4
+Orthopaedics,Obstetrics & Gynaecology,4
+Psychiatry,Obstetrics & Gynaecology,3
+Psychiatry,Emergency/Casualty,3
+Obstetrics & Gynaecology,Pulmonology/Chest & TB,3
+Cardiology,Psychiatry,3
+Dental,ENT,2
+Cardiology,Ophthalmology,2
+Dental,Ophthalmology,2
+ENT,Emergency/Casualty,2
+Obstetrics & Gynaecology,Psychiatry,2
+Ophthalmology,Emergency/Casualty,2
+ENT,Obstetrics & Gynaecology,2
+Emergency/Casualty,Pulmonology/Chest & TB,2
+Psychiatry,Ophthalmology,2
+Dermatology,Pulmonology/Chest & TB,1
+Dermatology,Psychiatry,1
+Ophthalmology,Psychiatry,1

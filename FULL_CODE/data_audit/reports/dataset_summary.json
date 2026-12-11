@@ -1,0 +1,11 @@
+{
+    "training_records": 21455,
+    "test_records": 8872,
+    "label_records": 21455,
+    "training_features": 15,
+    "test_features": 15,
+    "emergency_records": 855,
+    "emergency_percentage": 3.9850850617571663,
+    "assessable_records": 21042,
+    "unassessable_records": 413
+}

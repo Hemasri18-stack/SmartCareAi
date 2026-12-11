@@ -1,0 +1,16 @@
+column,missing_count,missing_percentage
+age_months,8562,96.5058611361587
+pregnant,6107,68.83453561767358
+known_conditions,4384,49.413886384129846
+current_medications,3121,35.17808836789901
+bp_systolic,1882,21.212804328223626
+bp_diastolic,1882,21.212804328223626
+spo2_pct,1057,11.913886384129848
+temp_c,941,10.606402164111813
+pulse_bpm,833,9.389089269612263
+chief_complaint,51,0.5748422001803427
+arrival_mode,0,0.0
+visit_id,0,0.0
+sex,0,0.0
+arrival_ts,0,0.0
+age_years,0,0.0
