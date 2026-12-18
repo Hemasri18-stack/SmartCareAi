@@ -1,7 +1,44 @@
+# Python cache
 __pycache__/
 *.py[cod]
+
+# Virtual environments
 .venv/
 venv/
+
+# Environment secrets
 .env
+.env.*
+!.env.example
+
+# Logs
 *.log
+
+# OS files
 .DS_Store
+Thumbs.db
+
+# Local databases and backups
+smartcare.db
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+
+# Node dependencies
+node_modules/
+
+# Frontend build output
+dist/
+
+# Temporary files
+*.tmp
+# Separate Zenith research scripts
+/FULL_CODE/models/
+
+# Generated NLP reports and manual-review data
+/FULL_CODE/nlp/reports/
+
+# Local prediction and submission outputs
+/baseline_train_predictions.csv
+/submission/

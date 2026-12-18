@@ -1,0 +1,17 @@
+.triage-emergency-callout{display:flex;align-items:center;gap:14px;padding:20px;border:2px solid #98121d;border-radius:13px;background:#a50e19;color:#fff;box-shadow:0 8px 26px #a50e1933}
+.triage-emergency-callout svg{flex:0 0 auto}
+.triage-emergency-callout strong{display:block;font-size:clamp(18px,2.4vw,25px);letter-spacing:.025em}
+.triage-emergency-callout p{margin:5px 0 0;color:#fff;font-size:14px;font-weight:650;line-height:1.5}
+.triage-red-flags{padding:16px;border:2px solid #ce2531;border-radius:12px;background:#fff0f0;color:#82121a}
+.triage-red-flags-heading{display:flex;align-items:center;gap:10px}
+.triage-red-flags-heading strong{display:block;font-size:20px;letter-spacing:.035em}
+.triage-red-flags-heading span{display:block;margin-top:3px;font-size:12px;font-weight:700}
+.triage-red-flags ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px;margin:12px 0 0;padding-left:22px}
+.triage-red-flags li{font-size:13px;font-weight:750;line-height:1.4}
+.predicted-level-emergency{border:2px solid #b21b27;background:#fff1f1}
+.predicted-level-emergency small,.predicted-level-emergency b,.predicted-level-emergency span{color:#8e131d}
+.result-emergency{border:2px solid #c7333d}
+.triage-urgent-callout{display:flex;align-items:center;gap:12px;padding:15px;border:2px solid #c27b12;border-radius:12px;background:#fff5df;color:#714208}
+.triage-urgent-callout strong{font-size:18px}
+.triage-urgent-callout p{margin:4px 0 0}
+@media(max-width:700px){.triage-emergency-callout{align-items:flex-start;padding:14px}.triage-emergency-callout p{font-size:12px}.triage-red-flags ul{grid-template-columns:1fr}.triage-red-flags-heading strong{font-size:17px}.triage-red-flags-heading span{font-size:11px}}

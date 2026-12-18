@@ -1,0 +1,13 @@
+{
+  "patients_scored": 21455,
+  "current_fcfs_mean_wait_minutes": 34.718,
+  "priority_scheduling_mean_wait_minutes": 34.698,
+  "estimated_mean_wait_reduction_minutes": 0.02,
+  "estimated_mean_wait_reduction_percent": 0.06,
+  "method": "Two-doctor priority simulation using labelled training visits and the baseline triage predictions.",
+  "limitations": [
+    "Scheduling estimate is synthetic.",
+    "It uses baseline predictions rather than hidden test labels.",
+    "It does not prove real-hospital wait-time improvement."
+  ]
+}
