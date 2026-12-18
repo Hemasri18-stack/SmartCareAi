@@ -5,6 +5,8 @@ import tempfile
 import unittest
 from contextlib import contextmanager
 from datetime import datetime, timedelta
+from unittest.mock import patch
+from uuid import uuid4
 
 from fastapi.testclient import TestClient
 import main
@@ -18,9 +20,46 @@ class NurseAlertTests(unittest.TestCase):
         main.DB_PATH = os.path.join(self.temp_dir.name, "alerts.db")
         main.db = self.temporary_db
         main.init_db()
+        self.oidc_config_override = patch.object(main, "OIDC_CONFIGURATION_COMPLETE", True)
+        self.oidc_config_override.start()
+        self.auth_override = patch.object(
+            main,
+            "authenticate_oidc_bearer",
+            return_value={
+                "sub": "synthetic-staff",
+                "role": "doctor",
+                "patient_id": None,
+                "name": "Synthetic Staff",
+                "email": "staff@example.test",
+            },
+        )
+        self.auth_override.start()
         self.client = TestClient(main.app)
+        self.client.headers.update({"Authorization": "Bearer synthetic-test-token"})
+
+    def predict(self, payload, assessment_id=None):
+        return self.client.post(
+            "/predict",
+            json=payload,
+            headers={"Idempotency-Key": assessment_id or str(uuid4())},
+        )
+
+    def test_predict_requires_uuid_idempotency_key(self):
+        payload = {"age_years": 40, "chief_complaint": "doctor ko dikhana hai"}
+        missing = self.client.post("/predict", json=payload)
+        invalid = self.client.post(
+            "/predict",
+            json=payload,
+            headers={"Idempotency-Key": "not-a-uuid"},
+        )
+
+        self.assertEqual(missing.status_code, 422)
+        self.assertEqual(invalid.status_code, 422)
+        self.assertEqual(main.list_nurse_alerts(), [])
 
     def tearDown(self):
+        self.auth_override.stop()
+        self.oidc_config_override.stop()
         main.DB_PATH = self.original_db_path
         main.db = self.original_db
         self.temp_dir.cleanup()
@@ -126,9 +165,16 @@ class NurseAlertTests(unittest.TestCase):
         self.assertIn("patient_id", columns)
         self.assertEqual(row, ("legacy-alert", None))
         self.assertIn("idx_nurse_alerts_active_patient", indexes)
+        connection = sqlite3.connect(legacy_path)
+        tables = {row[0] for row in connection.execute(
+            "SELECT name FROM sqlite_master WHERE type='table'"
+        )}
+        connection.close()
+        self.assertIn("nurse_alert_assessments", tables)
+        self.assertIn("nurse_alert_association_events", tables)
 
     def test_predict_returns_abstention_fields_and_creates_persistent_alert(self):
-        response = self.client.post("/predict", json={
+        response = self.predict({
             "age_years": 40,
             "chief_complaint": "doctor ko dikhana hai",
         })
@@ -144,13 +190,250 @@ class NurseAlertTests(unittest.TestCase):
             "Insufficient usable clinical information",
         )
         self.assertEqual(assessment["nurse_alert"]["urgency"], "review")
+        self.assertEqual(assessment["association_status"], "unlinked")
+        self.assertTrue(assessment["is_anonymous"])
+        self.assertEqual(
+            assessment["nurse_alert"]["assessment_ids"],
+            [assessment["assessment_id"]],
+        )
         alerts = main.list_nurse_alerts()
         self.assertEqual(len(alerts), 1)
         self.assertEqual(assessment["nurse_alert"]["id"], alerts[0]["id"])
         self.assertEqual(alerts[0]["urgency"], "review")
         self.assertEqual(alerts[0]["reason"], assessment["abstention_reason"])
         self.assertIsNone(alerts[0]["patient_id"])
+        self.assertEqual(alerts[0]["association_status"], "unlinked")
 
+    def test_unsupported_telugu_triage_input_returns_review_and_persists_original_text(self):
+        original = "తెలుగు లక్షణ వివరణ"
+        response = self.predict({
+            "age_years": 40,
+            "language": "Telugu",
+            "chief_complaint": original,
+        })
+
+        self.assertEqual(response.status_code, 200, response.text)
+        assessment = response.json()
+        self.assertEqual(assessment["triage_level"], "ABSTAIN")
+        self.assertTrue(assessment["requires_nurse_assessment"])
+        self.assertEqual(assessment["language_processing"]["original_text"], original)
+        self.assertEqual(assessment["nurse_alert"]["complaint"], original)
+        self.assertEqual(assessment["nurse_alert"]["urgency"], "review")
+        self.assertEqual(assessment["nurse_alert"]["association_status"], "unlinked")
+
+    def test_provisional_telugu_marker_without_language_declaration_persists_review(self):
+        original = "appat nunchi mattuga undi"
+        response = self.predict({
+            "age_years": 40,
+            "chief_complaint": original,
+        })
+        self.assertEqual(response.status_code, 200, response.text)
+        assessment = response.json()
+        self.assertEqual(assessment["triage_level"], "ABSTAIN")
+        self.assertEqual(assessment["nurse_alert"]["urgency"], "review")
+        self.assertEqual(assessment["nurse_alert"]["complaint"], original)
+        self.assertEqual(assessment["nurse_alert"]["association_status"], "unlinked")
+
+    def test_telugu_english_mixed_red_flag_is_not_lost(self):
+        response = self.predict({
+            "age_years": 40,
+            "language": "Telugu",
+            "chief_complaint": "తెలుగు వివరాలు; chest pain with shortness of breath",
+        })
+
+        self.assertEqual(response.status_code, 200, response.text)
+        assessment = response.json()
+        self.assertEqual(assessment["triage_level"], 2)
+        self.assertIn("RF_CHEST_PAIN_CARDIAC", assessment["red_flags"])
+        self.assertIn("RF_RESP_DISTRESS", assessment["red_flags"])
+        self.assertEqual(assessment["nurse_alert"]["urgency"], "emergency")
+
+    def test_existing_romanised_telugu_emergency_indicator_is_preserved(self):
+        response = self.predict({
+            "age_years": 40,
+            "language": "Telugu",
+            "chief_complaint": "spruha ledu",
+        })
+        self.assertEqual(response.status_code, 200, response.text)
+        assessment = response.json()
+        self.assertEqual(assessment["triage_level"], 2)
+        self.assertIn("RF_ALTERED_SENSORIUM", assessment["red_flags"])
+        self.assertEqual(assessment["nurse_alert"]["urgency"], "emergency")
+
+    def test_unsupported_declared_language_routes_ordinary_complaint_to_review(self):
+        response = self.predict({
+            "age_years": 40,
+            "language": "Bengali",
+            "chief_complaint": "ordinary discomfort",
+        })
+        self.assertEqual(response.status_code, 200, response.text)
+        self.assertEqual(response.json()["triage_level"], "ABSTAIN")
+        self.assertEqual(response.json()["nurse_alert"]["urgency"], "review")
+
+    def test_unsupported_declared_language_preserves_critical_vital_emergency(self):
+        response = self.predict({
+            "age_years": 40,
+            "language": "Bengali",
+            "chief_complaint": "ordinary discomfort",
+            "spo2_pct": 84,
+        })
+        self.assertEqual(response.status_code, 200, response.text)
+        self.assertEqual(response.json()["triage_level"], 1)
+        self.assertEqual(response.json()["nurse_alert"]["urgency"], "emergency")
+
+    def test_english_negated_emergency_terms_do_not_escalate(self):
+        response = self.predict({
+            "age_years": 40,
+            "language": "English",
+            "chief_complaint": "No chest pain and no difficulty breathing",
+        })
+        self.assertEqual(response.status_code, 200, response.text)
+        assessment = response.json()
+        self.assertNotIn("RF_CHEST_PAIN_CARDIAC", assessment["red_flags"])
+        self.assertNotIn("RF_RESP_DISTRESS", assessment["red_flags"])
+        self.assertGreater(assessment["triage_level"], 2)
+        self.assertIsNone(assessment.get("nurse_alert"))
+
+    def test_telugu_fallback_retry_with_same_idempotency_key_has_one_alert(self):
+        assessment_id = str(uuid4())
+        payload = {
+            "age_years": 40,
+            "language": "Telugu",
+            "chief_complaint": "తెలుగు లక్షణ వివరణ",
+        }
+        first = self.predict(payload, assessment_id)
+        repeated = self.predict(payload, assessment_id)
+        self.assertEqual(first.status_code, 200, first.text)
+        self.assertEqual(repeated.status_code, 200, repeated.text)
+        self.assertEqual(first.json()["nurse_alert"]["id"], repeated.json()["nurse_alert"]["id"])
+        self.assertEqual(len(main.list_nurse_alerts()), 1)
+
+    def test_predict_surfaces_reversed_blood_pressure_for_manual_review(self):
+        response = self.predict({
+            "age_years": 40,
+            "chief_complaint": "cough",
+            "bp_systolic": 80,
+            "bp_diastolic": 120,
+        })
+
+        self.assertEqual(response.status_code, 200)
+        assessment = response.json()
+        self.assertEqual(assessment["triage_level"], 2)
+        self.assertFalse(assessment["data_quality"]["critical_vital_override"])
+        self.assertTrue(assessment["data_quality"]["measurement_verification_required"])
+        self.assertEqual(
+            assessment["data_quality"]["invalid_vitals"][0]["name"],
+            "blood_pressure",
+        )
+
+    def test_anonymous_emergency_assessment_creates_visible_unlinked_alert(self):
+        response = self.predict({
+            "age_years": 40,
+            "chief_complaint": "chest pain with shortness of breath",
+        })
+
+        self.assertEqual(response.status_code, 200, response.text)
+        body = response.json()
+        self.assertEqual(body["triage_level"], 2)
+        self.assertEqual(body["association_status"], "unlinked")
+        self.assertIsNone(body["patient_id"])
+        self.assertEqual(body["nurse_alert"]["urgency"], "emergency")
+        self.assertIsNone(body["nurse_alert"]["patient_id"])
+        self.assertEqual(body["nurse_alert"]["association_status"], "unlinked")
+        self.assertEqual(
+            [alert["id"] for alert in self.client.get("/nurse-alerts").json()],
+            [body["nurse_alert"]["id"]],
+        )
+        with main.db() as connection:
+            self.assertEqual(connection.execute("SELECT COUNT(*) FROM patients").fetchone()[0], 0)
+
+    def test_same_idempotency_key_cannot_be_reused_for_different_assessment(self):
+        assessment_id = str(uuid4())
+        first = self.predict({
+            "age_years": 40,
+            "chief_complaint": "doctor ko dikhana hai",
+        }, assessment_id)
+        conflict = self.predict({
+            "age_years": 40,
+            "chief_complaint": "chest pain with shortness of breath",
+        }, assessment_id)
+
+        self.assertEqual(first.status_code, 200)
+        self.assertEqual(conflict.status_code, 409)
+        self.assertEqual(len(main.list_nurse_alerts()), 1)
+
+    def test_invalid_visit_id_is_not_silently_left_unlinked(self):
+        response = self.predict({
+            "visit_id": "OPD-NOT-REGISTERED",
+            "age_years": 40,
+            "chief_complaint": "doctor ko dikhana hai",
+        })
+
+        self.assertEqual(response.status_code, 404)
+        self.assertEqual(main.list_nurse_alerts(), [])
+
+    def test_staff_can_link_unlinked_alert_with_auditable_patient_association(self):
+        assessment = self.predict({
+            "age_years": 40,
+            "chief_complaint": "doctor ko dikhana hai",
+        }).json()
+        registration = self.client.post("/patients", json={
+            "name": "Synthetic linked patient",
+            "age_years": 40,
+            "chief_complaint": "mild headache",
+        })
+        self.assertEqual(registration.status_code, 201)
+        patient_id = registration.json()["patient"]["id"]
+
+        linked = self.client.patch(
+            f"/nurse-alerts/{assessment['nurse_alert']['id']}/link",
+            json={"patient_id": patient_id},
+        )
+
+        self.assertEqual(linked.status_code, 200, linked.text)
+        body = linked.json()
+        self.assertEqual(body["patient_id"], patient_id)
+        self.assertEqual(body["association_status"], "linked")
+        self.assertEqual(len(body["association_history"]), 1)
+        self.assertEqual(body["association_history"][0]["linked_by_sub"], "synthetic-staff")
+        self.assertEqual(body["association_history"][0]["linked_by_role"], "doctor")
+        self.assertEqual(body["association_history"][0]["source"], "staff_link")
+
+        repeated = self.client.patch(
+            f"/nurse-alerts/{assessment['nurse_alert']['id']}/link",
+            json={"patient_id": patient_id},
+        )
+        self.assertEqual(repeated.status_code, 200)
+        self.assertEqual(len(repeated.json()["association_history"]), 1)
+
+    def test_same_assessment_can_be_linked_later_by_its_idempotency_key(self):
+        assessment_id = str(uuid4())
+        payload = {
+            "age_years": 40,
+            "chief_complaint": "doctor ko dikhana hai",
+        }
+        first = self.predict(payload, assessment_id)
+        patient = self.client.post("/patients", json={
+            "name": "Synthetic later-linked patient",
+            "age_years": 40,
+            "chief_complaint": "mild headache",
+        }).json()["patient"]
+
+        linked = self.predict(
+            {**payload, "visit_id": patient["id"]},
+            assessment_id,
+        )
+
+        self.assertEqual(first.status_code, 200)
+        self.assertEqual(linked.status_code, 200, linked.text)
+        body = linked.json()
+        self.assertEqual(body["patient_id"], patient["id"])
+        self.assertEqual(body["association_status"], "linked")
+        self.assertEqual(body["nurse_alert"]["id"], first.json()["nurse_alert"]["id"])
+        self.assertEqual(
+            body["nurse_alert"]["association_history"][0]["source"],
+            "assessment_retry",
+        )
     def test_normal_patient_creation_does_not_create_nurse_alert(self):
         response = self.client.post("/patients", json={
             "name": "Routine patient",
@@ -200,7 +483,7 @@ class NurseAlertTests(unittest.TestCase):
             "chief_complaint": "doctor ko dikhana hai",
         }
 
-        first = self.client.post("/predict", json=payload)
+        first = self.predict(payload)
         self.assertEqual(first.status_code, 200)
         first_alert_response = first.json()["nurse_alert"]
         first_alert = next(
@@ -208,9 +491,13 @@ class NurseAlertTests(unittest.TestCase):
             if alert["patient_id"] == patient_id
         )
         self.assertEqual(first_alert_response["id"], first_alert["id"])
-        second = self.client.post("/predict", json=payload)
+        second = self.predict(payload)
         self.assertEqual(second.status_code, 200)
-        patient = next(patient for patient in main.list_patients() if patient["id"] == patient_id)
+        patient = next(
+            patient
+            for patient in self.client.get("/patients").json()
+            if patient["id"] == patient_id
+        )
         active_alerts = [
             alert for alert in main.list_nurse_alerts()
             if alert["patient_id"] == patient_id
@@ -221,22 +508,20 @@ class NurseAlertTests(unittest.TestCase):
         self.assertEqual(len(active_alerts), 1)
         self.assertEqual(active_alerts[0]["id"], first_alert["id"])
         self.assertEqual(second.json()["nurse_alert"]["id"], first_alert["id"])
+        self.assertEqual(len(active_alerts[0]["assessment_ids"]), 2)
 
-    def test_repeated_voice_assessments_reuse_the_returned_anonymous_alert(self):
+    def test_same_anonymous_assessment_retry_reuses_alert_without_patient_link(self):
         payload = {
             "age_years": 40,
             "chief_complaint": "doctor ko dikhana hai",
         }
-        response = self.client.post("/predict", json=payload)
+        assessment_id = str(uuid4())
+        response = self.predict(payload, assessment_id)
         self.assertEqual(response.status_code, 200)
         alert_id = response.json()["nurse_alert"]["id"]
 
-        for complaint in ("doctor ko dikhana hai", "doctor ko dikhana hai"):
-            response = self.client.post("/predict", json={
-                **payload,
-                "chief_complaint": complaint,
-                "nurse_alert_id": alert_id,
-            })
+        for _ in range(2):
+            response = self.predict(payload, assessment_id)
             self.assertEqual(response.status_code, 200)
             self.assertEqual(response.json()["nurse_alert"]["id"], alert_id)
 
@@ -245,19 +530,36 @@ class NurseAlertTests(unittest.TestCase):
         self.assertEqual(alerts[0]["id"], alert_id)
         self.assertIsNone(alerts[0]["patient_id"])
         self.assertEqual(alerts[0]["complaint"], "doctor ko dikhana hai")
+        self.assertEqual(alerts[0]["assessment_ids"], [assessment_id])
+
+    def test_retry_after_acknowledgement_does_not_reopen_same_assessment_alert(self):
+        assessment_id = str(uuid4())
+        payload = {
+            "age_years": 40,
+            "chief_complaint": "doctor ko dikhana hai",
+        }
+        first = self.predict(payload, assessment_id)
+        alert_id = first.json()["nurse_alert"]["id"]
+        main.acknowledge_nurse_alert(alert_id)
+
+        retry = self.predict(payload, assessment_id)
+
+        self.assertEqual(retry.status_code, 200)
+        self.assertEqual(retry.json()["nurse_alert"]["id"], alert_id)
+        self.assertIsNotNone(retry.json()["nurse_alert"]["acknowledged_at"])
+        self.assertEqual(main.list_nurse_alerts(), [])
 
     def test_acknowledged_anonymous_alert_is_replaced_on_later_abstention(self):
-        first = self.client.post("/predict", json={
+        first = self.predict({
             "age_years": 40,
             "chief_complaint": "doctor ko dikhana hai",
         })
         old_alert_id = first.json()["nurse_alert"]["id"]
         main.acknowledge_nurse_alert(old_alert_id)
 
-        response = self.client.post("/predict", json={
+        response = self.predict({
             "age_years": 40,
             "chief_complaint": "doctor ko dikhana hai",
-            "nurse_alert_id": old_alert_id,
         })
 
         self.assertEqual(response.status_code, 200)
@@ -282,7 +584,7 @@ class NurseAlertTests(unittest.TestCase):
             alert["patient_id"] == patient_id for alert in main.list_nurse_alerts()
         ))
 
-        self.client.post("/predict", json={
+        self.predict({
             "visit_id": patient_id,
             "age_years": 40,
             "chief_complaint": "doctor ko dikhana hai",

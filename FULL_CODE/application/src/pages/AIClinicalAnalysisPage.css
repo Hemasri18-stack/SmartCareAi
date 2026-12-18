@@ -1,0 +1,31 @@
+.clinical-analysis-page{max-width:1440px}
+.clinical-analysis-select{display:grid;gap:6px;max-width:520px;color:#526b77;font-size:11px;font-weight:650}
+.clinical-analysis-select select{min-height:42px;padding:9px 11px;border:1px solid #dfe7ea;border-radius:9px;background:#fff;color:#344d59;font:500 12px 'DM Sans',sans-serif}
+.clinical-analytics-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.clinical-analytics-card{display:grid;grid-template-columns:25px 1fr;align-items:center;gap:4px 8px;padding:14px}
+.clinical-analytics-card>svg{grid-row:1/3;color:#478d88}
+.clinical-analytics-card>span{color:#7a8a91;font-size:10px}
+.clinical-analytics-card>b{grid-column:2;color:#344e59;font:800 21px Manrope,sans-serif}
+.clinical-analytics-card>small{grid-column:1/-1;color:#96a1a5;font-size:8px}
+.clinical-priority-summary{padding-bottom:18px}
+.clinical-priority-bars{display:grid;gap:9px}
+.clinical-priority-bars>div{display:grid;grid-template-columns:72px minmax(80px,1fr) 28px;align-items:center;gap:9px;color:#687b84;font-size:10px}
+.clinical-priority-bars i{height:9px;overflow:hidden;border-radius:9px;background:#eef2f3}
+.clinical-priority-bars i b{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#85c8be,#4e9e9a)}
+.clinical-priority-bars strong{text-align:right;color:#4f6974}
+.clinical-analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.clinical-triage-result{min-width:0}
+.clinical-priority-result{display:grid;gap:4px;margin:0 0 13px;padding:14px;border:1px solid #dcebe8;border-radius:10px;background:#f4faf8;color:#487d76}
+.clinical-priority-result.is-high-priority{border-color:#df9da0;background:#fff5f5;color:#a5222e}
+.clinical-priority-result>span,.clinical-priority-result>small{font-size:10px}
+.clinical-priority-result>strong{font:800 20px Manrope,sans-serif}
+.clinical-evidence{margin-top:13px;padding:14px;border:1px solid #e8eef0;border-radius:10px;background:#fbfcfc}
+.clinical-evidence h3{margin:0;color:#465e69;font-size:12px}
+.clinical-evidence p{margin:5px 0;color:#87959b;font-size:9px;line-height:1.5}
+.clinical-evidence ul{display:grid;gap:7px;margin:10px 0 0;padding-left:17px;color:#62757d;font-size:10px;line-height:1.5}
+.clinical-token-visual{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 10px;margin-top:14px;padding:13px;border:1px solid #e0ece9;border-radius:10px;background:#f6faf9}
+.clinical-token-visual span{color:#607780;font-size:10px;font-weight:700}
+.clinical-token-visual>b{grid-column:2;grid-row:1/3;color:#388782;font:800 20px Manrope,sans-serif}
+.clinical-token-visual small{color:#8a989d;font-size:9px;line-height:1.45}
+@media(max-width:800px){.clinical-analytics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.clinical-analysis-grid{grid-template-columns:1fr}.clinical-analytics-card{padding:12px}.clinical-priority-bars>div{grid-template-columns:60px minmax(55px,1fr) 24px}.clinical-token-visual{grid-template-columns:1fr}.clinical-token-visual>b{grid-column:1;grid-row:auto}}

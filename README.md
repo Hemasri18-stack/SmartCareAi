@@ -1,5 +1,7 @@
 # H1 — OPD Triage Assistant for an Overloaded Government Hospital
 
+> This repository also contains the MedQ React/FastAPI demonstration application. Its actual setup, API configuration, tests, and limitations are documented in [FULL_CODE/application/README.md](FULL_CODE/application/README.md) and [FULL_CODE/backend/README.md](FULL_CODE/backend/README.md). The live triage service uses deterministic safety rules and keyword matching; the separate Random Forest research scripts are not loaded by the application.
+
 **Chandrapuri District Hospital** (a fictional government district hospital) sees about 800 walk-ins a day in its outpatient department (OPD). Two doctors work at the first-contact desk. Patients are seen first-come-first-served (in order of arrival). So a person with chest pain waits behind 40 people with a mild fever. Today an overworked nurse makes the triage decision in about 30 seconds. (Triage means deciding how urgently each patient needs a doctor.)
 
 **Your task:** for each patient you get a short intake form and a free-text complaint. From these, your system must **safely**:

@@ -1,6 +1,6 @@
 # FULL_CODE file architecture and usage
 
-File-by-file inventory of 326 files under `FULL_CODE/` (excluding regenerable `node_modules/`, `dist/`, Python caches and virtual environments). It covers source, synthetic datasets, and report artifacts.
+File-by-file inventory of 327 files under `FULL_CODE/` (excluding regenerable `node_modules/`, `dist/`, Python caches and virtual environments). It covers source, synthetic datasets, and report artifacts.
 
 ## Live application flow
 
@@ -9,23 +9,31 @@ Browser
   -> application/src/main.jsx
   -> application/src/App.jsx
        /triage       full-input clinical assessment and report
-       /conversation separate scripted patient voice chat
+       /conversation persistent scripted patient assessment
   -> application/src/services/api.js
-  -> backend/main.py
+  -> backend/main.py (OIDC bearer verification and role/ownership guards)
+       /assessment-sessions persistent session and question-limit API
+       /predict existing full-form assessment API
   -> backend/triage_engine.py
-  -> backend/smartcare.db (patient records and nurse alerts)
+  -> backend/SQLite database (patients, alerts, assessment sessions; SMARTCARE_DB)
 ```
 
-The full assessment is the primary workflow. It sends visit context, symptoms, history, and measured vital signs to `POST /predict`; the backend returns level, department, red flags, override reasons and data-quality warnings. Emergency/red-flag results can also create in-app nurse alerts. Voice chat is a separate page that uses scripted prompts and browser speech APIs; it is not a loaded generative model.
+The full assessment is the primary workflow. It sends visit context, symptoms, history, and measured vital signs to `POST /predict` with a UUID idempotency key; the backend returns level, department, red flags, override reasons and data-quality warnings. Emergency, urgent, abstention, and verification-required results can create persisted in-app nurse alerts. Assessments without a verified patient record are explicitly unlinked; staff can later associate an alert with an existing patient record, with actor and timestamp audit history. The separate conversation page stores its scripted questions and answers in an `assessment_sessions` table. Its API counts the opening complaint prompt, enforces a maximum of 10 issued questions, and interrupts on existing Level 1/2 safety results. It uses no generative model. The backend selects from the existing complaint-oriented question sequences and excludes previously issued/answered questions; free-text answer meaning does not reorder or suppress danger-sign questions. Clinician-reviewed answer-conditioned branching remains incomplete.
+
+The live complaint rules normalize Unicode/case/contractions, use boundary-aware phrase matching, and apply limited clause-level negation, history, and patient-subject checks. This is deterministic keyword logic rather than general NLP. Invalid reversed blood-pressure readings are not reordered: they are excluded and escalated to Level 2 for manual verification. Negative ages are not treated as infants and are returned with an age-verification warning.
+
+OIDC bearer-token validation and API role/ownership guards are present, but no provider is configured in the repository. Protected API routes fail closed until the provider issuer, API audience, JWKS endpoint, role mapping, and patient-ID claim are configured. The backend reads authorization claims from the validated access token; the frontend checks its validated ID-token subject against the subject returned by protected `GET /auth/me`. The frontend uses demo records unless the API URL and frontend OIDC settings are present; it distinguishes a reachable but authentication-locked backend from a usable protected API. The frontend demo login is not API authentication, and provider sign-in and patient portal history have not been verified or implemented, respectively.
 
 ## Which files are active
 
 - **Web runtime:** `application/src/`, `application/index.html`, `application/vite.config.js`.
 - **Assessment runtime:** `backend/main.py` and `backend/triage_engine.py`.
-- **Local configuration/storage:** `application/.env` (value deliberately omitted), `backend/smartcare.db`.
-- **Tests:** `backend/test_*.py`; run explicitly with unittest.
+- **Local configuration/storage:** `application/.env.local` (copy from `.env.example`), backend SQLite database selected by `SMARTCARE_DB` (patients, nurse alerts, and assessment sessions).
+- **Tests:** `backend/test_*.py`; run with unittest after installing `backend/requirements-dev.txt`. API/database tests use temporary SQLite files.
 - **Offline/research:** `nlp/`, `models/`, `preprocessing/`, `evaluation/`, `data_audit/`, and `safety/`. These are not run on normal web requests.
 - **Generated/review artifacts:** CSV/JSON/TXT files in report directories and serialized experiment files. These are outputs or review inputs, not services.
+
+The backend initializes or migrates its configured database at application startup. Importing `backend/main.py` has no database side effect. Setup commands and the implemented-feature limitations are maintained in the application and backend READMEs.
 
 ## Folder guide
 
@@ -61,11 +69,11 @@ Descriptions distinguish runtime use from offline analysis.
 | `application/src/App.jsx` | Application routes, staff layout/sidebar, full assessment form/report, nurse alert banner, and other dashboard pages. |
 | `application/src/components/ClinicalHero.jsx` | Decorative clinician illustration used by the sign-in experience. |
 | `application/src/components/ConversationalTriage.css` | Voice-chat, speech status, and conversation layout styles. |
-| `application/src/components/ConversationalTriage.jsx` | Separate scripted patient voice-chat screen; browser speech APIs plus triage and nurse-alert API calls. |
+| `application/src/components/ConversationalTriage.jsx` | Scripted, persistent patient conversation; API-enforced question cap, interrupt handling, and editable on-device speech transcripts. |
 | `application/src/data/demo.js` | Fictional browser-demo patients and chart/department seed values. |
 | `application/src/main.jsx` | React entry point; mounts the application and global stylesheet. |
 | `application/src/pages/AuthScreen.jsx` | Demo sign-in, role selection, and account-preview UI. |
-| `application/src/services/api.js` | Axios client and endpoint wrappers for health, triage, patient, queue, analytics and alerts. |
+| `application/src/services/api.js` | Axios client and endpoint wrappers for triage, assessment sessions, patients, queue, analytics and alerts. |
 | `application/src/styles.css` | Shared app, layout, form, dashboard, and responsive styles. |
 | `application/src/triage-results.css` | High-contrast emergency and red-flag report styles. |
 | `application/vite.config.js` | Vite development/build configuration. |
@@ -74,10 +82,11 @@ Descriptions distinguish runtime use from offline analysis.
 | File | What it contains / how it is used |
 |---|---|
 | `backend/evaluate_rule_engine.py` | Offline chronological holdout evaluation for the deterministic rule engine. |
-| `backend/main.py` | FastAPI endpoints, SQLite setup, patient normalization/CRUD, predictions, analytics, queue and nurse alerts. |
+| `backend/main.py` | FastAPI endpoints, SQLite setup, patient normalization/CRUD, persistent conversation sessions, predictions, analytics, queue and nurse alerts. |
 | `backend/README.md` | Backend setup, endpoints, rule-engine behavior, evaluation, and safety limitations. |
 | `backend/requirements.txt` | Python dependencies for the FastAPI service. |
-| `backend/smartcare.db` | Local SQLite database used by the running API for patient records and nurse alerts. |
+| `backend/smartcare.db` | Local SQLite database used by the API for patient records, nurse alerts and conversation sessions. |
+| `backend/test_conversational_sessions.py` | Temporary-database tests for session access, restart persistence, idempotency, question limits, and emergency interruption. |
 | `backend/test_nurse_alerts.py` | Unit tests for nurse-alert storage, urgency order, escalation and acknowledgement. |
 | `backend/test_patient_normalization.py` | Unit tests for patient-input alias and normalization behavior. |
 | `backend/test_triage_engine.py` | Unit tests for escalation, vital validation, red flags and abstention. |
@@ -410,6 +419,8 @@ Descriptions distinguish runtime use from offline analysis.
 
 - This is an academic demonstration, not clinically validated and not a replacement for qualified clinical staff.
 - The active backend uses deterministic rules and keyword matching; it does not load an XGBoost or generative AI model. Confidence is not calibrated.
-- Browser speech depends on support and locally installed language packs.
+- Conversation prompts are automated only in English, Hindi, and Hinglish. Other listed language choices create a nurse/interpreter referral.
+- Assessment-session tokens are temporary capabilities, not patient authentication; they supplement implemented OIDC role authorization and patient ownership checks.
+- Browser speech depends on support and locally installed language packs; recognized transcripts require patient confirmation before submission.
 - Nurse alerts are in-app notifications, not SMS, paging, or a guaranteed alarm channel.
 - Research files document experiments and audits; their presence does not mean an experiment is active in production.

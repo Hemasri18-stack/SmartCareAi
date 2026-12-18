@@ -91,6 +91,58 @@ class TriageEngineSafetyTests(unittest.TestCase):
         self.assertNotEqual(result["triage_level"], "ABSTAIN")
         self.assertEqual(result["data_quality"]["usable_vitals"], 0)
 
+    def test_native_telugu_complaint_is_preserved_and_routed_for_human_review(self):
+        original = "తెలుగు లక్షణ వివరణ"
+        result = assess_payload({
+            "age_years": 40,
+            "language": "Telugu",
+            "chief_complaint": original,
+        })
+        self.assertEqual(result["triage_level"], "ABSTAIN")
+        self.assertTrue(result["requires_nurse_assessment"])
+        self.assertEqual(result["language_processing"]["original_text"], original)
+        self.assertEqual(
+            result["language_processing"]["interpretation_status"],
+            "unsupported_needs_human_review",
+        )
+
+    def test_known_romanised_telugu_marker_does_not_silently_become_routine(self):
+        result = assess_payload({
+            "age_years": 40,
+            "chief_complaint": "naaku jwaram",
+        })
+        self.assertEqual(result["triage_level"], "ABSTAIN")
+        self.assertTrue(result["requires_nurse_assessment"])
+        self.assertIn("Romanised Telugu", result["abstention_reason"])
+
+    def test_provisional_telugu_marker_routes_to_review_without_language_declaration(self):
+        result = assess_payload({
+            "age_years": 40,
+            "chief_complaint": "appat nunchi mattuga undi",
+        })
+        self.assertEqual(result["triage_level"], "ABSTAIN")
+        self.assertTrue(result["requires_nurse_assessment"])
+        self.assertEqual(result["language_processing"]["declared_language"], "Unknown")
+
+    def test_telugu_marker_overrides_incorrect_english_language_declaration_safely(self):
+        result = assess_payload({
+            "age_years": 40,
+            "language": "English",
+            "chief_complaint": "appat nunchi mattuga undi",
+        })
+        self.assertEqual(result["triage_level"], "ABSTAIN")
+        self.assertIn("Romanised Telugu", result["abstention_reason"])
+
+    def test_critical_vital_override_is_preserved_for_unsupported_language(self):
+        result = assess_payload({
+            "age_years": 40,
+            "language": "Telugu",
+            "chief_complaint": "తెలుగు లక్షణ వివరణ",
+            "spo2_pct": 84,
+        })
+        self.assertEqual(result["triage_level"], 1)
+        self.assertEqual(result["safety_status"], "EMERGENCY")
+
     def test_critical_vital_override_precedes_abstention(self):
         result = assess_payload({
             "age_years": 40,
@@ -134,7 +186,7 @@ class TriageEngineSafetyTests(unittest.TestCase):
     def test_red_flag_is_level2(self):
         result = assess_payload({
             "age_years": 50,
-            "chief_complaint": "sunken eyes and unable to drink",
+            "chief_complaint": "diarrhea with sunken eyes and unable to drink",
         })
         self.assertEqual(result["triage_level"], 2)
         self.assertIn("RF_SEVERE_DEHYDRATION", result["red_flags"])
@@ -178,6 +230,22 @@ class TriageEngineSafetyTests(unittest.TestCase):
         self.assertTrue(result["data_quality"]["measurement_verification_required"])
         self.assertEqual(result["triage_level"], 2)
 
+    def test_reversed_blood_pressure_is_excluded_and_escalated(self):
+        result = assess_payload({
+            "age_years": 40,
+            "chief_complaint": "cough",
+            "bp_systolic": 80,
+            "bp_diastolic": 120,
+        })
+        self.assertNotIn("blood_pressure", result["data_quality"]["usable_vital_names"])
+        self.assertIsNone(result["data_quality"]["systolic_mmhg"])
+        self.assertIsNone(result["data_quality"]["diastolic_mmhg"])
+        self.assertEqual(result["triage_level"], 2)
+        self.assertTrue(result["data_quality"]["measurement_verification_required"])
+        self.assertFalse(result["data_quality"]["critical_vital_override"])
+        self.assertIn("reversed", result["warnings"][0].lower())
+        self.assertTrue(any("reversed" in warning.lower() for warning in result["warnings"]))
+
     def test_zero_primary_value_is_not_replaced_by_alias(self):
         result = assess_payload({
             "age_years": 40,
@@ -193,8 +261,67 @@ class TriageEngineSafetyTests(unittest.TestCase):
     def test_age_months_takes_precedence_for_infant(self):
         self.assertAlmostEqual(resolve_age({"age_years": 0, "age_months": 2}), 2 / 12)
 
+    def test_negative_age_is_not_clamped_to_infant(self):
+        payload = {
+            "age_years": -3,
+            "chief_complaint": "fever",
+            "temp_c": 38,
+        }
+        result = assess_payload(payload)
+        self.assertIsNone(resolve_age(payload))
+        self.assertNotIn("RF_HIGH_FEVER_INFANT", result["red_flags"])
+        self.assertEqual(result["triage_level"], 4)
+        self.assertTrue(result["data_quality"]["age_verification_required"])
+        self.assertTrue(any("age" in warning.lower() for warning in result["warnings"]))
+
     def test_nan_is_missing_not_zero_or_a_valid_measurement(self):
         self.assertIsNone(number(float("nan")))
+
+    def test_adult_vital_threshold_boundaries(self):
+        cases = [
+            ({"spo2_pct": 84}, 1),
+            ({"spo2_pct": 85}, 2),
+            ({"spo2_pct": 91}, 2),
+            ({"spo2_pct": 92}, 3),
+            ({"spo2_pct": 94}, 4),
+            ({"temp_c": 35}, 2),
+            ({"temp_c": 35.1}, 4),
+            ({"temp_c": 39.1}, 3),
+            ({"pulse_bpm": 40}, 2),
+            ({"pulse_bpm": 41}, 4),
+            ({"pulse_bpm": 130}, 3),
+            ({"pulse_bpm": 131}, 2),
+            ({"bp_systolic": 90, "bp_diastolic": 60}, 2),
+            ({"bp_systolic": 91, "bp_diastolic": 60}, 4),
+        ]
+        for vital, expected_level in cases:
+            with self.subTest(vital=vital):
+                result = assess_payload({
+                    "age_years": 40,
+                    "chief_complaint": "cough",
+                    **vital,
+                })
+                self.assertEqual(result["triage_level"], expected_level)
+
+    def test_pregnancy_blood_pressure_threshold_boundaries(self):
+        cases = [
+            (160, 90, 2),
+            (159, 109, 3),
+            (139, 89, 4),
+            (140, 89, 3),
+            (139, 90, 3),
+            (139, 110, 2),
+        ]
+        for systolic, diastolic, expected_level in cases:
+            with self.subTest(systolic=systolic, diastolic=diastolic):
+                result = assess_payload({
+                    "age_years": 30,
+                    "pregnant": "Y",
+                    "chief_complaint": "pregnancy check",
+                    "bp_systolic": systolic,
+                    "bp_diastolic": diastolic,
+                })
+                self.assertEqual(result["triage_level"], expected_level)
 
     def test_all_five_levels_are_reachable(self):
         cases = [

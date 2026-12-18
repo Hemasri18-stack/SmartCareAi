@@ -1,48 +1,58 @@
 # MedQ frontend
 
-Responsive React/Vite interface for the MedQ OPD triage project.
+React/Vite interface for the MedQ OPD triage demonstration. The UI distinguishes browser demo seed data from records loaded from the connected FastAPI service.
 
-## Run locally
+## Requirements and installation
 
-```sh
-npm install
-npm run dev
-```
-
-For a production bundle, run `npm run build`.
-
-## Connected backend
-
-Start the included FastAPI backend:
+Use Node.js 18 or newer. From the repository root:
 
 ```sh
-cd ../backend
-python -m pip install -r requirements.txt
-python -m uvicorn main:app --host 127.0.0.1 --port 8001
+cd FULL_CODE/application
+npm ci
+cp .env.example .env.local
 ```
 
-The frontend is configured in `.env` to use `http://localhost:8001`. It provides `/health`, `/predict`, `/patients`, `/queue`, `/analytics`, `/safety-policy`, `/evaluation`, and patient-status endpoints. Patient records are persisted in SQLite.
+The example configures `VITE_API_BASE_URL=http://127.0.0.1:8001` and leaves the OIDC authority and client ID blank. Edit `.env.local` if the backend uses another URL. Protected API workflows are enabled only when the API URL and frontend OIDC settings are present; Vite reads these values at startup, so changing them requires restarting the frontend. `.env.local` is ignored by Git.
 
-The `/triage` route is the primary full-input AI-assisted assessment: enter visit context, complaint, health history, and observed vital signs to generate the report with level, department, detected red flags, safety overrides, data quality, and warnings. Emergency and red-flag results are shown in a prominent alert and sent to the in-app nurse alert queue when connected. The `/conversation` route keeps the separate patient voice conversation available from the sidebar; it speaks scripted prompts and listens for patient answers when browser on-device speech is available. If the browser reports that its local language pack is missing, the page offers an install action; otherwise, patients can use the text fallback. To send and persist alerts, run the backend and configure `VITE_API_BASE_URL` to `http://localhost:8001`; active alerts appear in the staff banner and can be acknowledged there. This is an in-app notification only, not SMS, paging, or a guaranteed real-time alarm. If the API is disconnected, the interface explicitly says that no nurse was notified.
+## Start the application
 
-The conversational flow is scripted and uses the same deterministic rules plus keyword matching as the backend; it is **not a generative AI model** and does not provide verified translations for every language. English, Hindi, and Hinglish prompts are available; other selected languages immediately request human review/interpreter support. Speech recognition is requested in on-device mode; supported browser and installed language services are required. Never delay urgent care to finish the conversation.
+In one terminal, start the backend following [the backend setup guide](../backend/README.md). Then start Vite from `FULL_CODE/application`:
 
-The triage result view shows returned vital-quality details, verification requirements, red flags, override reasons, and assessment method. The backend has no trained or calibrated confidence model, so confidence and class-probability values are not presented as calibrated metrics. **Model insights** shows a chronological labelled holdout score for the updated rule engine when its report has been generated. This is not hidden-test or clinical validation.
+```sh
+npm run dev -- --host 127.0.0.1
+```
 
-The patient examples and chart series in `src/data/demo.js` are fictional interface seed data. Registration drafts and demo records use this browser's local storage. Login and role switching are session-only previews; passwords are not stored, and these are not secure accounts. A real login, account creation, or role authorization system requires a backend identity provider. Model insights describe the synthetic-data context; detailed metrics are not presented unless explicitly loaded from verified evaluation artifacts.
+Open the URL Vite prints (normally `http://127.0.0.1:5173`). If the API URL or frontend OIDC settings are missing, the interface uses clearly labelled demo data and does not send protected workflow requests. The public health check still reports when the backend is reachable but OIDC setup is required. With OIDC unconfigured, protected backend endpoints fail closed with `503`; demo sign-in does not authenticate API requests.
 
-The sign-in page includes an animated original SVG clinician illustration and motion elements as a fallback. The connected Spline editor was unavailable while this scene was being authored, so no Spline scene is embedded yet.
+Build and preview the production bundle:
 
-## Routes
+```sh
+npm run build
+npm run preview -- --host 127.0.0.1
+```
 
-- `/` Overview dashboard
-- `/register` Patient registration
-- `/patients` Patient records
-- `/triage` Full AI-assisted patient assessment
-- `/conversation` Patient voice conversation
-- `/queue` Priority-aware demo queue
-- `/departments` Department overview
-- `/analytics` Analytics and CSV export
-- `/insights` Model insights
-- `/system` System monitoring
-- `/settings` Browser preferences
+## Implemented screens and connected behavior
+
+- `/` overview dashboard
+- `/register` patient intake; persists through `POST /patients` after authenticated OIDC sign-in
+- `/patients` patient directory
+- `/triage` full assessment form; sends `POST /predict`, displays safety status, data quality, flags, and warnings
+- `/conversation` persistent scripted assessment with backend-selected complaint-specific prompts, a backend-enforced 10-question ceiling, and browser speech APIs where supported; answer-conditioned clinical branching is not implemented
+- `/queue` connected queue and nurse-alert list, with refresh, active-patient status updates, alert acknowledgement, and linking of unlinked alerts to an existing patient record
+- `/departments`, `/analytics`, `/insights`, `/system`, `/settings`
+
+Registration and the assessment form expose loading/error states. A failed backend registration keeps the form values available for correction or retry. Assessments for a saved patient refresh the local patient list and queue. The triage form sends a stable UUID `Idempotency-Key` for retries; the backend owns alert creation so a browser retry does not create a second alert for the same assessment. An assessment without a verified patient record is marked unlinked, and any urgent alert remains visible in the staff queue. Authorized staff can link it to an existing patient record; the backend records the linking actor, role, time, and source. The dashboard does not calculate average wait time; historical queue timing is not a live operational metric in this demo.
+
+The frontend uses the same deterministic triage engine through the API. It does not contain or invoke a trained ML model. The conversation stores questions and answers in SQLite and restores the active session after a page refresh. The opening complaint question counts toward the backend-enforced maximum of 10. Level 1/2 results interrupt routine questioning and create a persistent nurse alert; this remains a deterministic demonstration, not a diagnosis.
+
+Conversation prompts are implemented in English, Hindi, and Hinglish only. Other listed language choices create a nurse/interpreter referral rather than an automated assessment. Browser voice recognition is restricted to local processing where supported. Recognized speech is shown in an editable response field and is not submitted until the patient confirms it. Voice features depend on browser support and locally installed speech packs.
+
+## Demo data and limitations
+
+`src/data/demo.js` contains fictional example patients, charts, departments, and queue stages. When protected API access is unavailable, these values are clearly identified as demo data; they are not backend records. Connected patient data is stored in the backend SQLite database and kept only in application memory, not copied into the browser's demo-data storage. Demo records use a separate browser-storage key. Some dashboard arrival charts and department overview values remain illustrative demo data even when backend totals are connected.
+
+The OIDC client uses Authorization Code with PKCE and stores tokens in tab-scoped `sessionStorage`. Configure `VITE_API_BASE_URL`, `VITE_OIDC_AUTHORITY`, `VITE_OIDC_CLIENT_ID`, and provider-approved `VITE_OIDC_SCOPE` after registering the exact callback URL (`/auth/callback`) and logout URL (`/login`). Set `VITE_OIDC_PROVIDER=keycloak` to enable the hosted Keycloak registration action. The MedQ page never collects passwords: login, password confirmation and policy, email verification, and password reset remain on the identity provider. The OIDC library validates the ID token for sign-in; the backend independently validates the API access token and returns the canonical MedQ role and patient link through `GET /auth/me`. The role and patient-link claims are required in the access token only, and the frontend verifies that its ID-token subject matches the API-validated subject. Backend claim mapping and CORS origins are documented in [the backend setup guide](../backend/README.md). No provider is configured, so live account authentication remains unavailable. Patient history and reports are not implemented. Nurse notifications are in-app only and are not paging/SMS or guaranteed real-time escalation. All included patient datasets are synthetic. This academic demo is not clinically validated and must not be used to make real-care decisions.
+
+## MedQ frontend demonstration access
+
+The frontend login is a demonstration-only gate. Any nonempty email and password opens the existing dashboard in local React state; the values are not sent to an authentication API and are not saved as a real account. This is not secure authentication. Do not enter a real password or use this mode to protect sensitive data. Dashboard data remains demonstration data because backend API integration is disabled in this frontend mode.
