@@ -1,3 +1,4 @@
+
 # Python cache
 __pycache__/
 *.py[cod]
@@ -11,10 +12,15 @@ venv/
 .env.*
 !.env.example
 
-# Logs
-*.log
+# IDE settings
+.vscode/
+.idea/
 
-# OS files
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
 .DS_Store
 Thumbs.db
 
@@ -24,6 +30,7 @@ smartcare.db
 *.sqlite
 *.sqlite3
 *.bak
+backup_*/
 
 # Node dependencies
 node_modules/
@@ -31,8 +38,10 @@ node_modules/
 # Frontend build output
 dist/
 
-# Temporary files
-*.tmp
+# Model artifacts
+*.joblib
+*.pkl
+
 # Separate Zenith research scripts
 /FULL_CODE/models/
 

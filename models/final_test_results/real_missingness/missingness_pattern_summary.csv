@@ -1,0 +1,8 @@
+missingness_pattern,Patient_Count,Mean_Acuity,Percentage
+Complete,14535,3.217,90.84
+systolic_bp + diastolic_bp,767,4.327,4.79
+respiratory_rate,516,4.341,3.22
+temperature_c,94,5.0,0.59
+systolic_bp + diastolic_bp + respiratory_rate,67,4.269,0.42
+respiratory_rate + temperature_c,12,5.0,0.08
+systolic_bp + diastolic_bp + temperature_c,9,5.0,0.06

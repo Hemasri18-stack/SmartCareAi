@@ -1,0 +1,8 @@
+Feature,Missing_Count,Missing_Percentage
+systolic_bp,843,5.27
+diastolic_bp,843,5.27
+heart_rate,0,0.0
+respiratory_rate,595,3.72
+temperature_c,115,0.72
+spo2,0,0.0
+gcs_total,0,0.0

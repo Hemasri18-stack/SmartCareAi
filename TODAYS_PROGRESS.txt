@@ -1,0 +1,41 @@
+# SmartCare AI – Progress Report
+Date: 10 December 2026
+
+## Completed
+1. Random Forest triage model development.
+2. Probability calibration.
+3. Ordinal and directional error evaluation.
+4. Language subgroup analysis.
+5. Missing-feature robustness experiments.
+6. Natural missingness analysis.
+7. Chi-square association testing.
+8. Missingness-target dependency analysis.
+9. Missingness-indicator ablation.
+10. Complete versus incomplete subgroup evaluation.
+11. High-acuity missingness stress testing.
+12. Preliminary safety-gate development.
+13. Safety-gate coverage evaluation.
+
+## Important findings
+- Safety-gate assessment allowed: 87.97%.
+- Clinical review required: 12.03%.
+- Artificially removing respiratory rate reduced accuracy to 57.91%.
+- Artificially removing blood pressure reduced accuracy to 50.37%.
+- Removing all seven critical measurements reduced accuracy to 26.70%.
+- Undertriage reached 65.46% when all critical measurements were removed.
+- High-acuity recall fell to 0% in that scenario.
+
+## Pending
+1. Analyse 413 inconsistent blood-pressure records.
+2. Refine safety-gate validation.
+3. Integrate safety gate with the prediction pipeline.
+4. Develop human-in-the-loop workflow.
+5. Evaluate the integrated system.
+6. Obtain independent external validation.
+7. Prepare research documentation.
+
+## Important limitation
+All current experimental findings are based on a synthetic dataset. Clinical validity and real-world generalisation have not been established.
+
+## Next session
+Continue with safety_gate_issue_analysis.py.
